@@ -1,0 +1,59 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-4ISTR323.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["HttpTestingController","provideHttpClientTesting"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+
+
+// src/app/api.spec.ts
+
+
+
+describe("Api", () => {
+	let service;
+	let httpMock;
+	beforeEach(() => {
+		__vite_ssr_import_4__.TestBed.configureTestingModule({ providers: [(0,__vite_ssr_import_2__.provideHttpClient)(), (0,__vite_ssr_import_3__.provideHttpClientTesting)()] });
+		service = __vite_ssr_import_4__.TestBed.inject((0,__vite_ssr_import_0__.Api));
+		httpMock = __vite_ssr_import_4__.TestBed.inject((0,__vite_ssr_import_3__.HttpTestingController));
+	});
+	afterEach(() => {
+		httpMock.verify();
+	});
+	it("should be created", () => {
+		expect(service).toBeTruthy();
+	});
+	it("should fetch products and single product by id", () => {
+		service.getProducts().subscribe((items) => {
+			expect(items.length).toBe(1);
+		});
+		const listReq = httpMock.expectOne("https://fakestoreapi.com/products");
+		expect(listReq.request.method).toBe("GET");
+		listReq.flush([{
+			id: 1,
+			title: "Item 1",
+			price: 10,
+			description: "Desc",
+			category: "electronics",
+			image: "img.png"
+		}]);
+		service.getProductById(1).subscribe((item) => {
+			expect(item.id).toBe(1);
+		});
+		const itemReq = httpMock.expectOne("https://fakestoreapi.com/products/1");
+		expect(itemReq.request.method).toBe("GET");
+		itemReq.flush({
+			id: 1,
+			title: "Item 1",
+			price: 10,
+			description: "Desc",
+			category: "electronics",
+			image: "img.png"
+		});
+	});
+});
+//# debugId=00435e9e-b81a-5a84-80a0-fc4bedad11c9
+//# sourceMappingURL=spec-app-api.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL2FwaS5zcGVjLnRzIix7InVybHMiOiI1IiwiaWRzIjoiNiJ9LFsiNyIsIjgiLCI5IiwiMTAiLCIxMSJdLFtdLFsiNyIsIjgiLCI5IiwiMTAiLCIxMSJdLHt9LCIvY2h1bmstNElTVFIzMjMuanMiLCIvY2h1bmstQ0daQlY2QkQuanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvbW1vbi9mZXNtMjAyMi9odHRwLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29tbW9uL2Zlc20yMDIyL2h0dHAtdGVzdGluZy5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvdGVzdGluZy5tanMiXQ==
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;AAAA;AACA;AACA;;;;;;;AAGA,SAAS,aAAa;CACpB,IAAI;CACJ,IAAI;CAEJ,iBAAiB;EACf,8BAAQ,uBAAuB,EAC7B,WAAW,CAAC,6CAAkB,EAAG,oDAA0B,EAC7D,CAAC;EACD,UAAU,8BAAQ,UAAO,0BAAG;EAC5B,WAAW,8BAAQ,UAAO,4CAAqB;CACjD,CAAC;CAED,gBAAgB;EACd,SAAS,OAAO;CAClB,CAAC;CAED,GAAG,2BAA2B;EAC5B,OAAO,OAAO,EAAE,WAAW;CAC7B,CAAC;CAED,GAAG,wDAAwD;EACzD,QAAQ,YAAY,EAAE,WAAW,UAAU;GACzC,OAAO,MAAM,MAAM,EAAE,KAAK,CAAC;EAC7B,CAAC;EACD,MAAM,UAAU,SAAS,UAAU,mCAAmC;EACtE,OAAO,QAAQ,QAAQ,MAAM,EAAE,KAAK,KAAK;EACzC,QAAQ,MAAM,CACZ;GACE,IAAI;GACJ,OAAO;GACP,OAAO;GACP,aAAa;GACb,UAAU;GACV,OAAO;EACT,CACF,CAAC;EAED,QAAQ,eAAe,CAAC,EAAE,WAAW,SAAS;GAC5C,OAAO,KAAK,EAAE,EAAE,KAAK,CAAC;EACxB,CAAC;EACD,MAAM,UAAU,SAAS,UAAU,qCAAqC;EACxE,OAAO,QAAQ,QAAQ,MAAM,EAAE,KAAK,KAAK;EACzC,QAAQ,MAAM;GACZ,IAAI;GACJ,OAAO;GACP,OAAO;GACP,aAAa;GACb,UAAU;GACV,OAAO;EACT,CAAC;CACH,CAAC;AACH,CAAC","names":[],"ignoreList":[],"sources":["api.spec.ts"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';\nimport { TestBed } from '@angular/core/testing';\nimport { Api } from './api';\n\ndescribe('Api', () => {\n  let service: Api;\n  let httpMock: HttpTestingController;\n\n  beforeEach(() => {\n    TestBed.configureTestingModule({\n      providers: [provideHttpClient(), provideHttpClientTesting()],\n    });\n    service = TestBed.inject(Api);\n    httpMock = TestBed.inject(HttpTestingController);\n  });\n\n  afterEach(() => {\n    httpMock.verify();\n  });\n\n  it('should be created', () => {\n    expect(service).toBeTruthy();\n  });\n\n  it('should fetch products and single product by id', () => {\n    service.getProducts().subscribe((items) => {\n      expect(items.length).toBe(1);\n    });\n    const listReq = httpMock.expectOne('https://fakestoreapi.com/products');\n    expect(listReq.request.method).toBe('GET');\n    listReq.flush([\n      {\n        id: 1,\n        title: 'Item 1',\n        price: 10,\n        description: 'Desc',\n        category: 'electronics',\n        image: 'img.png',\n      },\n    ]);\n\n    service.getProductById(1).subscribe((item) => {\n      expect(item.id).toBe(1);\n    });\n    const itemReq = httpMock.expectOne('https://fakestoreapi.com/products/1');\n    expect(itemReq.request.method).toBe('GET');\n    itemReq.flush({\n      id: 1,\n      title: 'Item 1',\n      price: 10,\n      description: 'Desc',\n      category: 'electronics',\n      image: 'img.png',\n    });\n  });\n});\n"],"file":"/src/app/api.spec.ts"}

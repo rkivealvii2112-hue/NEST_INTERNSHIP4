@@ -1,0 +1,508 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-4ISTR323.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["HttpTestingController","provideHttpClientTesting"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","computed","signal"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/product/product.spec.ts
+
+
+
+
+// src/app/product/product.ts
+
+
+
+var _c0 = (a0) => ["/products", a0];
+var _forTrack0 = ($index, $item) => $item.id;
+function Product_Conditional_7_For_2_Template(rf, ctx) {
+	if (rf & 1) {
+		const _r1 = __vite_ssr_import_8__.ɵɵgetCurrentView();
+		__vite_ssr_import_8__.ɵɵelementStart(0, "button", 9);
+		__vite_ssr_import_8__.ɵɵlistener("click", function Product_Conditional_7_For_2_Template_button_click_0_listener() {
+			const cat_r2 = __vite_ssr_import_8__.ɵɵrestoreView(_r1).$implicit;
+			const ctx_r2 = __vite_ssr_import_8__.ɵɵnextContext(2);
+			return __vite_ssr_import_8__.ɵɵresetView(ctx_r2.selectCategory(cat_r2));
+		});
+		__vite_ssr_import_8__.ɵɵtext(1);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+	};
+	if (rf & 2) {
+		const cat_r2 = ctx.$implicit;
+		const ctx_r2 = __vite_ssr_import_8__.ɵɵnextContext(2);
+		__vite_ssr_import_8__.ɵɵclassProp("btn-dark", ctx_r2.selectedCategory() === cat_r2)("btn-outline-secondary", ctx_r2.selectedCategory() !== cat_r2);
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", cat_r2, " ");
+	}
+}
+function Product_Conditional_7_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 4);
+		__vite_ssr_import_8__.ɵɵrepeaterCreate(1, Product_Conditional_7_For_2_Template, 2, 5, "button", 8, __vite_ssr_import_8__.ɵɵrepeaterTrackByIdentity);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+	};
+	if (rf & 2) {
+		const ctx_r2 = __vite_ssr_import_8__.ɵɵnextContext();
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵrepeater(ctx_r2.categories());
+	}
+}
+function Product_Conditional_8_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 5)(1, "div", 10)(2, "span", 11);
+		__vite_ssr_import_8__.ɵɵtext(3, "Loading products...");
+		__vite_ssr_import_8__.ɵɵelementEnd()();
+		__vite_ssr_import_8__.ɵɵelementStart(4, "p", 12);
+		__vite_ssr_import_8__.ɵɵtext(5, "Loading products...");
+		__vite_ssr_import_8__.ɵɵelementEnd()();
+	}
+}
+function Product_Conditional_9_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 6);
+		__vite_ssr_import_8__.ɵɵtext(1);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+	};
+	if (rf & 2) {
+		const ctx_r2 = __vite_ssr_import_8__.ɵɵnextContext();
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", ctx_r2.error(), " ");
+	}
+}
+function Product_Conditional_10_For_2_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 13)(1, "div", 14)(2, "a", 15);
+		__vite_ssr_import_8__.ɵɵelement(3, "img", 16);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(4, "div", 17)(5, "span", 18);
+		__vite_ssr_import_8__.ɵɵtext(6);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(7, "h5", 19)(8, "a", 20);
+		__vite_ssr_import_8__.ɵɵtext(9);
+		__vite_ssr_import_8__.ɵɵelementEnd()();
+		__vite_ssr_import_8__.ɵɵelementStart(10, "p", 21);
+		__vite_ssr_import_8__.ɵɵtext(11);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(12, "div", 22)(13, "p", 23);
+		__vite_ssr_import_8__.ɵɵtext(14);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(15, "a", 24);
+		__vite_ssr_import_8__.ɵɵtext(16, " View Details ");
+		__vite_ssr_import_8__.ɵɵelementEnd()()()()();
+	};
+	if (rf & 2) {
+		const item_r4 = ctx.$implicit;
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", __vite_ssr_import_8__.ɵɵpureFunction1(9, _c0, item_r4.id));
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵproperty("src", item_r4.image)("alt", item_r4.title);
+		__vite_ssr_import_8__.ɵɵadvance(3);
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", item_r4.category, " ");
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", __vite_ssr_import_8__.ɵɵpureFunction1(11, _c0, item_r4.id));
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", item_r4.title, " ");
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵtextInterpolate(item_r4.description);
+		__vite_ssr_import_8__.ɵɵadvance(3);
+		__vite_ssr_import_8__.ɵɵtextInterpolate1("$", item_r4.price);
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", __vite_ssr_import_8__.ɵɵpureFunction1(13, _c0, item_r4.id));
+	}
+}
+function Product_Conditional_10_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 7);
+		__vite_ssr_import_8__.ɵɵrepeaterCreate(1, Product_Conditional_10_For_2_Template, 17, 15, "div", 13, _forTrack0);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+	};
+	if (rf & 2) {
+		const ctx_r2 = __vite_ssr_import_8__.ɵɵnextContext();
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵrepeater(ctx_r2.filteredCards());
+	}
+}
+var Product = class _Product {
+	constructor(apiService) {
+		this.apiService = apiService;
+	}
+	apiService;
+	cards = (0,__vite_ssr_import_6__.signal)([], ...ngDevMode ? [{ debugName: "cards" }] : 
+	/* istanbul ignore next */
+	[]);
+	selectedCategory = (0,__vite_ssr_import_6__.signal)("all", ...ngDevMode ? [{ debugName: "selectedCategory" }] : 
+	/* istanbul ignore next */
+	[]);
+	loading = (0,__vite_ssr_import_6__.signal)(true, ...ngDevMode ? [{ debugName: "loading" }] : 
+	/* istanbul ignore next */
+	[]);
+	error = (0,__vite_ssr_import_6__.signal)(null, ...ngDevMode ? [{ debugName: "error" }] : 
+	/* istanbul ignore next */
+	[]);
+	categories = (0,__vite_ssr_import_6__.computed)(() => {
+		const unique = new Set(this.cards().map((item) => item.category));
+		return ["all", ...Array.from(unique)];
+	}, ...ngDevMode ? [{ debugName: "categories" }] : 
+	/* istanbul ignore next */
+	[]);
+	filteredCards = (0,__vite_ssr_import_6__.computed)(() => {
+		const category = this.selectedCategory();
+		if (category === "all") {
+			return this.cards();
+		};
+		return this.cards().filter((item) => item.category === category);
+	}, ...ngDevMode ? [{ debugName: "filteredCards" }] : 
+	/* istanbul ignore next */
+	[]);
+	ngOnInit() {
+		this.apiService.getProducts().subscribe({
+			next: (res) => {
+				this.cards.set(res);
+				this.loading.set(false);
+			},
+			error: () => {
+				this.error.set("Unable to load products right now. Please try again shortly.");
+				this.loading.set(false);
+			}
+		});
+	}
+	selectCategory(category) {
+		this.selectedCategory.set(category);
+	}
+	static ɵfac = function Product_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Product)(__vite_ssr_import_8__.ɵɵdirectiveInject((0,__vite_ssr_import_0__.Api)));
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_8__.ɵɵdefineComponent({
+		type: _Product,
+		selectors: [["app-product"]],
+		decls: 11,
+		vars: 2,
+		consts: [
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				1,
+				"d-flex",
+				"flex-column",
+				"flex-md-row",
+				"justify-content-between",
+				"align-items-md-center",
+				"gap-3",
+				"mb-4"
+			],
+			[
+				1,
+				"h2",
+				"fw-bold",
+				"mb-1"
+			],
+			[
+				1,
+				"text-muted",
+				"mb-0"
+			],
+			[
+				1,
+				"d-flex",
+				"flex-wrap",
+				"gap-2"
+			],
+			[
+				1,
+				"text-center",
+				"py-5"
+			],
+			[
+				"role",
+				"alert",
+				1,
+				"alert",
+				"alert-warning"
+			],
+			[
+				1,
+				"row",
+				"row-cols-1",
+				"row-cols-sm-2",
+				"row-cols-md-3",
+				"row-cols-lg-4",
+				"g-4"
+			],
+			[
+				"type",
+				"button",
+				1,
+				"btn",
+				"btn-sm",
+				"text-capitalize",
+				3,
+				"btn-dark",
+				"btn-outline-secondary"
+			],
+			[
+				"type",
+				"button",
+				1,
+				"btn",
+				"btn-sm",
+				"text-capitalize",
+				3,
+				"click"
+			],
+			[
+				"role",
+				"status",
+				1,
+				"spinner-border",
+				"text-dark"
+			],
+			[1, "visually-hidden"],
+			[
+				1,
+				"text-muted",
+				"mt-3",
+				"mb-0"
+			],
+			[1, "col"],
+			[
+				1,
+				"card",
+				"h-100",
+				"shadow-sm",
+				"border-0",
+				"product-card"
+			],
+			[
+				1,
+				"text-decoration-none",
+				3,
+				"routerLink"
+			],
+			[
+				1,
+				"card-img-top",
+				"p-3",
+				3,
+				"src",
+				"alt"
+			],
+			[
+				1,
+				"card-body",
+				"d-flex",
+				"flex-column"
+			],
+			[
+				1,
+				"badge",
+				"bg-light",
+				"text-secondary",
+				"text-capitalize",
+				"align-self-start",
+				"mb-2"
+			],
+			[
+				1,
+				"card-title",
+				"fs-6",
+				"fw-semibold"
+			],
+			[
+				1,
+				"text-dark",
+				"text-decoration-none",
+				3,
+				"routerLink"
+			],
+			[
+				1,
+				"card-text",
+				"text-muted",
+				"small"
+			],
+			[
+				1,
+				"mt-auto",
+				"pt-2"
+			],
+			[
+				1,
+				"fw-bold",
+				"mb-2",
+				"fs-5",
+				"text-dark"
+			],
+			[
+				1,
+				"btn",
+				"btn-dark",
+				"btn-sm",
+				"w-100",
+				"fw-semibold",
+				3,
+				"routerLink"
+			]
+		],
+		template: function Product_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_8__.ɵɵelementStart(0, "div", 0)(1, "div", 1)(2, "div")(3, "h1", 2);
+				__vite_ssr_import_8__.ɵɵtext(4, "All Products");
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(5, "p", 3);
+				__vite_ssr_import_8__.ɵɵtext(6, "Explore our curated catalog and select any item for full details.");
+				__vite_ssr_import_8__.ɵɵelementEnd()();
+				__vite_ssr_import_8__.ɵɵconditionalCreate(7, Product_Conditional_7_Template, 3, 0, "div", 4);
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵconditionalCreate(8, Product_Conditional_8_Template, 6, 0, "div", 5)(9, Product_Conditional_9_Template, 2, 1, "div", 6)(10, Product_Conditional_10_Template, 3, 0, "div", 7);
+				__vite_ssr_import_8__.ɵɵelementEnd();
+			};
+			if (rf & 2) {
+				__vite_ssr_import_8__.ɵɵadvance(7);
+				__vite_ssr_import_8__.ɵɵconditional(ctx.categories().length > 1 ? 7 : -1);
+				__vite_ssr_import_8__.ɵɵadvance();
+				__vite_ssr_import_8__.ɵɵconditional(ctx.loading() ? 8 : ctx.error() ? 9 : 10);
+			}
+		},
+		dependencies: [__vite_ssr_import_7__.RouterLink],
+		styles: ["\n.card-img-top[_ngcontent-%COMP%] {\n  height: 200px;\n  object-fit: contain;\n}\n.card-text[_ngcontent-%COMP%] {\n  display: -webkit-box;\n  -webkit-line-clamp: 3;\n  -webkit-box-orient: vertical;\n  overflow: hidden;\n}\n.product-card[_ngcontent-%COMP%] {\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n.product-card[_ngcontent-%COMP%]:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.ɵsetClassMetadata(Product, [{
+		type: __vite_ssr_import_6__.Component,
+		args: [{
+			imports: [__vite_ssr_import_7__.RouterLink],
+			selector: "app-product",
+			template: `<div class="container my-5">
+  <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
+    <div>
+      <h1 class="h2 fw-bold mb-1">All Products</h1>
+      <p class="text-muted mb-0">Explore our curated catalog and select any item for full details.</p>
+    </div>
+
+    @if (categories().length > 1) {
+      <div class="d-flex flex-wrap gap-2">
+        @for (cat of categories(); track cat) {
+          <button
+            type="button"
+            class="btn btn-sm text-capitalize"
+            [class.btn-dark]="selectedCategory() === cat"
+            [class.btn-outline-secondary]="selectedCategory() !== cat"
+            (click)="selectCategory(cat)"
+          >
+            {{ cat }}
+          </button>
+        }
+      </div>
+    }
+  </div>
+
+  @if (loading()) {
+    <div class="text-center py-5">
+      <div class="spinner-border text-dark" role="status">
+        <span class="visually-hidden">Loading products...</span>
+      </div>
+      <p class="text-muted mt-3 mb-0">Loading products...</p>
+    </div>
+  } @else if (error()) {
+    <div class="alert alert-warning" role="alert">
+      {{ error() }}
+    </div>
+  } @else {
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+      @for (item of filteredCards(); track item.id) {
+        <div class="col">
+          <div class="card h-100 shadow-sm border-0 product-card">
+            <a [routerLink]="['/products', item.id]" class="text-decoration-none">
+              <img [src]="item.image" class="card-img-top p-3" [alt]="item.title" />
+            </a>
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-light text-secondary text-capitalize align-self-start mb-2">
+                {{ item.category }}
+              </span>
+              <h5 class="card-title fs-6 fw-semibold">
+                <a
+                  [routerLink]="['/products', item.id]"
+                  class="text-dark text-decoration-none"
+                >
+                  {{ item.title }}
+                </a>
+              </h5>
+              <p class="card-text text-muted small">{{ item.description }}</p>
+              <div class="mt-auto pt-2">
+                <p class="fw-bold mb-2 fs-5 text-dark">\${{ item.price }}</p>
+                <a
+                  [routerLink]="['/products', item.id]"
+                  class="btn btn-dark btn-sm w-100 fw-semibold"
+                >
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  }
+</div>
+`,
+			styles: ["/* src/app/product/product.css */\n.card-img-top {\n  height: 200px;\n  object-fit: contain;\n}\n.card-text {\n  display: -webkit-box;\n  -webkit-line-clamp: 3;\n  -webkit-box-orient: vertical;\n  overflow: hidden;\n}\n.product-card {\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n.product-card:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;\n}\n"]
+		}]
+	}], () => [{ type: __vite_ssr_import_0__.Api }], null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.ɵsetClassDebugInfo(Product, {
+		className: "Product",
+		filePath: "src/app/product/product.ts",
+		lineNumber: 11
+	});
+})();
+// src/app/product/product.spec.ts
+describe("Product", () => {
+	let component;
+	let fixture;
+	let httpMock;
+	beforeEach(async () => {
+		await __vite_ssr_import_4__.TestBed.configureTestingModule({
+			imports: [Product],
+			providers: [
+				(0,__vite_ssr_import_2__.provideHttpClient)(),
+				(0,__vite_ssr_import_3__.provideHttpClientTesting)(),
+				(0,__vite_ssr_import_5__.provideRouter)([])
+			]
+		}).compileComponents();
+		httpMock = __vite_ssr_import_4__.TestBed.inject((0,__vite_ssr_import_3__.HttpTestingController));
+		fixture = __vite_ssr_import_4__.TestBed.createComponent(Product);
+		component = fixture.componentInstance;
+		fixture.detectChanges();
+	});
+	it("should create and render a View Details button for each product", () => {
+		const req = httpMock.expectOne("https://fakestoreapi.com/products");
+		req.flush([{
+			id: 7,
+			title: "Test Ring",
+			price: 9.99,
+			description: "Silver ring",
+			category: "jewelery",
+			image: "https://example.com/ring.png"
+		}]);
+		fixture.detectChanges();
+		expect(component).toBeTruthy();
+		const compiled = fixture.nativeElement;
+		const detailBtn = compiled.querySelector("a.btn[href=\"/products/7\"]");
+		expect(detailBtn?.textContent?.trim()).toBe("View Details");
+	});
+});
+//# debugId=49048532-abee-5c2b-b1f9-f0384be49874
+//# sourceMappingURL=spec-app-product-product.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL3Byb2R1Y3QvcHJvZHVjdC5zcGVjLnRzIix7InVybHMiOiI1IiwiaWRzIjoiNiJ9LFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIiwiMTMiXSxbXSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiIsIjEzIl0se30sIi9jaHVuay00SVNUUjMyMy5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29tbW9uL2Zlc20yMDIyL2h0dHAubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb21tb24vZmVzbTIwMjIvaHR0cC10ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiXQ==
+//# vitestSourceMap={"version":3,"mappings":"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","names":["\\u0275\\u0275elementStart","\\u0275\\u0275listener","\\u0275\\u0275restoreView","\\u0275\\u0275nextContext","\\u0275\\u0275resetView","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275classProp","\\u0275\\u0275advance","\\u0275\\u0275textInterpolate1","\\u0275\\u0275repeaterCreate","\\u0275\\u0275repeaterTrackByIdentity","\\u0275\\u0275repeater","\\u0275\\u0275element","\\u0275\\u0275property","\\u0275\\u0275pureFunction1","\\u0275\\u0275textInterpolate","\\u0275\\u0275directiveInject","\\u0275\\u0275conditionalCreate","\\u0275\\u0275conditional"],"ignoreList":[],"sources":["product.spec.ts","product.ts","product.html"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';\nimport { ComponentFixture, TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { Product } from './product';\n\ndescribe('Product', () => {\n  let component: Product;\n  let fixture: ComponentFixture<Product>;\n  let httpMock: HttpTestingController;\n\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [Product],\n      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],\n    }).compileComponents();\n\n    httpMock = TestBed.inject(HttpTestingController);\n    fixture = TestBed.createComponent(Product);\n    component = fixture.componentInstance;\n    fixture.detectChanges();\n  });\n\n  it('should create and render a View Details button for each product', () => {\n    const req = httpMock.expectOne('https://fakestoreapi.com/products');\n    req.flush([\n      {\n        id: 7,\n        title: 'Test Ring',\n        price: 9.99,\n        description: 'Silver ring',\n        category: 'jewelery',\n        image: 'https://example.com/ring.png',\n      },\n    ]);\n    fixture.detectChanges();\n\n    expect(component).toBeTruthy();\n    const compiled = fixture.nativeElement as HTMLElement;\n    const detailBtn = compiled.querySelector('a.btn[href=\"/products/7\"]');\n    expect(detailBtn?.textContent?.trim()).toBe('View Details');\n  });\n});\n","import { Component, OnInit, computed, signal } from '@angular/core';\nimport { RouterLink } from '@angular/router';\nimport { Api, ProductItem } from '../api';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-product',\n  styleUrl: './product.css',\n  templateUrl: './product.html',\n})\nexport class Product implements OnInit {\n  cards = signal<ProductItem[]>([]);\n  selectedCategory = signal<string>('all');\n  loading = signal<boolean>(true);\n  error = signal<string | null>(null);\n\n  categories = computed(() => {\n    const unique = new Set(this.cards().map((item) => item.category));\n    return ['all', ...Array.from(unique)];\n  });\n\n  filteredCards = computed(() => {\n    const category = this.selectedCategory();\n    if (category === 'all') {\n      return this.cards();\n    }\n    return this.cards().filter((item) => item.category === category);\n  });\n\n  constructor(private apiService: Api) {}\n\n  ngOnInit() {\n    this.apiService.getProducts().subscribe({\n      next: (res) => {\n        this.cards.set(res);\n        this.loading.set(false);\n      },\n      error: () => {\n        this.error.set('Unable to load products right now. Please try again shortly.');\n        this.loading.set(false);\n      },\n    });\n  }\n\n  selectCategory(category: string) {\n    this.selectedCategory.set(category);\n  }\n}\n","<div class=\"container my-5\">\n  <div class=\"d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4\">\n    <div>\n      <h1 class=\"h2 fw-bold mb-1\">All Products</h1>\n      <p class=\"text-muted mb-0\">Explore our curated catalog and select any item for full details.</p>\n    </div>\n\n    @if (categories().length > 1) {\n      <div class=\"d-flex flex-wrap gap-2\">\n        @for (cat of categories(); track cat) {\n          <button\n            type=\"button\"\n            class=\"btn btn-sm text-capitalize\"\n            [class.btn-dark]=\"selectedCategory() === cat\"\n            [class.btn-outline-secondary]=\"selectedCategory() !== cat\"\n            (click)=\"selectCategory(cat)\"\n          >\n            {{ cat }}\n          </button>\n        }\n      </div>\n    }\n  </div>\n\n  @if (loading()) {\n    <div class=\"text-center py-5\">\n      <div class=\"spinner-border text-dark\" role=\"status\">\n        <span class=\"visually-hidden\">Loading products...</span>\n      </div>\n      <p class=\"text-muted mt-3 mb-0\">Loading products...</p>\n    </div>\n  } @else if (error()) {\n    <div class=\"alert alert-warning\" role=\"alert\">\n      {{ error() }}\n    </div>\n  } @else {\n    <div class=\"row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4\">\n      @for (item of filteredCards(); track item.id) {\n        <div class=\"col\">\n          <div class=\"card h-100 shadow-sm border-0 product-card\">\n            <a [routerLink]=\"['/products', item.id]\" class=\"text-decoration-none\">\n              <img [src]=\"item.image\" class=\"card-img-top p-3\" [alt]=\"item.title\" />\n            </a>\n            <div class=\"card-body d-flex flex-column\">\n              <span class=\"badge bg-light text-secondary text-capitalize align-self-start mb-2\">\n                {{ item.category }}\n              </span>\n              <h5 class=\"card-title fs-6 fw-semibold\">\n                <a\n                  [routerLink]=\"['/products', item.id]\"\n                  class=\"text-dark text-decoration-none\"\n                >\n                  {{ item.title }}\n                </a>\n              </h5>\n              <p class=\"card-text text-muted small\">{{ item.description }}</p>\n              <div class=\"mt-auto pt-2\">\n                <p class=\"fw-bold mb-2 fs-5 text-dark\">${{ item.price }}</p>\n                <a\n                  [routerLink]=\"['/products', item.id]\"\n                  class=\"btn btn-dark btn-sm w-100 fw-semibold\"\n                >\n                  View Details\n                </a>\n              </div>\n            </div>\n          </div>\n        </div>\n      }\n    </div>\n  }\n</div>\n"],"file":"/src/app/product/product.spec.ts"}

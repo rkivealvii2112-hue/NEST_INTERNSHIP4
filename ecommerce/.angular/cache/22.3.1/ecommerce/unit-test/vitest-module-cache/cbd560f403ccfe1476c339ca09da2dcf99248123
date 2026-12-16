@@ -1,0 +1,43 @@
+__vite_ssr_exportName__("Api", () => { try { return Api } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["HttpClient"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Injectable"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+// src/app/api.ts
+
+
+
+var Api = class _Api {
+  constructor(http) {
+    this.http = http;
+  }
+  http;
+  baseUrl = "https://fakestoreapi.com/products";
+  getProducts() {
+    return this.http.get(this.baseUrl);
+  }
+  getProductById(id) {
+    return this.http.get(`${this.baseUrl}/${id}`);
+  }
+  getCategories() {
+    return this.http.get(`${this.baseUrl}/categories`);
+  }
+  static \u0275fac = function Api_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Api)(__vite_ssr_import_2__.\u0275\u0275inject((0,__vite_ssr_import_0__.HttpClient)));
+  };
+  static \u0275prov = /* @__PURE__ */ __vite_ssr_import_2__.\u0275\u0275defineInjectable({ token: _Api, factory: _Api.\u0275fac, providedIn: "root" });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_2__.\u0275setClassMetadata(Api, [{
+    type: __vite_ssr_import_1__.Injectable,
+    args: [{
+      providedIn: "root"
+    }]
+  }], () => [{ type: __vite_ssr_import_0__.HttpClient }], null);
+})();
+
+
+//# debugId=6a805b1d-9928-5243-93ba-92e5939a4646
+//# sourceMappingURL=chunk-4ISTR323.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9jaHVuay00SVNUUjMyMy5qcyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4Il0sW10sWyI3IiwiOCJdLHt9LCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvbW1vbi9mZXNtMjAyMi9odHRwLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi9jb3JlLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;AACA;;;;;;AAqBM,IAAO,MAAP,MAAO,KAAG;EAGd,YAAoB,MAAgB;AAAhB;EAAmB;EAAnB;EAFH,UAAU;EAI3B,cAAwC;AACtC,WAAO,KAAK,KAAK,IAAmB,KAAK,OAAO;EAClD;EAEA,eAAe,IAA6C;AAC1D,WAAO,KAAK,KAAK,IAAiB,GAAG,KAAK,OAAO,IAAI,EAAE,EAAE;EAC3D;EAEA,gBAAqC;AACnC,WAAO,KAAK,KAAK,IAAc,GAAG,KAAK,OAAO,aAAa;EAC7D;;qCAfW,MAAG;EAAA;kGAAH,MAAG,SAAH,KAAG,uBAFF,OAAM;;;kGAEP,KAAG;UAHf;WAAW;MACV,YAAY;KACb","names":[],"ignoreList":[],"sources":["src/app/api.ts"],"sourcesContent":["import { HttpClient } from '@angular/common/http';\nimport { Injectable } from '@angular/core';\nimport { Observable } from 'rxjs';\n\nexport interface ProductRating {\n  rate: number;\n  count: number;\n}\n\nexport interface ProductItem {\n  id: number;\n  title: string;\n  price: number;\n  description: string;\n  category: string;\n  image: string;\n  rating?: ProductRating;\n}\n\n@Injectable({\n  providedIn: 'root',\n})\nexport class Api {\n  private readonly baseUrl = 'https://fakestoreapi.com/products';\n\n  constructor(private http: HttpClient) {}\n\n  getProducts(): Observable<ProductItem[]> {\n    return this.http.get<ProductItem[]>(this.baseUrl);\n  }\n\n  getProductById(id: string | number): Observable<ProductItem> {\n    return this.http.get<ProductItem>(`${this.baseUrl}/${id}`);\n  }\n\n  getCategories(): Observable<string[]> {\n    return this.http.get<string[]>(`${this.baseUrl}/categories`);\n  }\n}\n"],"file":"/chunk-4ISTR323.js"}

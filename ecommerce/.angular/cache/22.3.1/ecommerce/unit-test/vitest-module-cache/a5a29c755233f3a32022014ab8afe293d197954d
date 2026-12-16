@@ -1,0 +1,903 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-4ISTR323.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["provideHttpClientTesting","HttpTestingController"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["ActivatedRoute","convertToParamMap","provideRouter"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/rxjs/dist/cjs/index.js", {"importedNames":["of"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","DestroyRef","inject","signal"]});
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/rxjs-interop.mjs", {"importedNames":["takeUntilDestroyed"]});
+const __vite_ssr_import_9__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["ActivatedRoute","RouterLink"]});
+const __vite_ssr_import_10__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/product-details/product-details.spec.ts
+
+
+
+
+
+// src/app/product-details/product-details.ts
+
+
+
+
+var _c0 = (a0) => ["/products", a0];
+var _forTrack0 = ($index, $item) => $item.id;
+function ProductDetails_Conditional_1_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "div", 1)(1, "div", 3)(2, "span", 4);
+		__vite_ssr_import_10__.ɵɵtext(3, "Loading product details...");
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵelementStart(4, "p", 5);
+		__vite_ssr_import_10__.ɵɵtext(5, "Loading product details...");
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+	}
+}
+function ProductDetails_Conditional_2_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "div", 2)(1, "span");
+		__vite_ssr_import_10__.ɵɵtext(2);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(3, "a", 6);
+		__vite_ssr_import_10__.ɵɵtext(4, "Back to Products");
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+	};
+	if (rf & 2) {
+		const ctx_r0 = __vite_ssr_import_10__.ɵɵnextContext();
+		__vite_ssr_import_10__.ɵɵadvance(2);
+		__vite_ssr_import_10__.ɵɵtextInterpolate(ctx_r0.error());
+	}
+}
+function ProductDetails_Conditional_3_Conditional_19_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "div", 19)(1, "span", 39);
+		__vite_ssr_import_10__.ɵɵelement(2, "i", 40);
+		__vite_ssr_import_10__.ɵɵtext(3);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(4, "span", 41);
+		__vite_ssr_import_10__.ɵɵtext(5);
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+	};
+	if (rf & 2) {
+		const item_r3 = __vite_ssr_import_10__.ɵɵnextContext();
+		__vite_ssr_import_10__.ɵɵadvance(3);
+		__vite_ssr_import_10__.ɵɵtextInterpolate1("", item_r3.rating.rate, " ");
+		__vite_ssr_import_10__.ɵɵadvance(2);
+		__vite_ssr_import_10__.ɵɵtextInterpolate1("(", item_r3.rating.count, " customer reviews)");
+	}
+}
+function ProductDetails_Conditional_3_Conditional_39_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "div", 32);
+		__vite_ssr_import_10__.ɵɵelement(1, "i", 42);
+		__vite_ssr_import_10__.ɵɵelementStart(2, "span");
+		__vite_ssr_import_10__.ɵɵtext(3);
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+	};
+	if (rf & 2) {
+		const item_r3 = __vite_ssr_import_10__.ɵɵnextContext();
+		const ctx_r0 = __vite_ssr_import_10__.ɵɵnextContext();
+		__vite_ssr_import_10__.ɵɵadvance(3);
+		__vite_ssr_import_10__.ɵɵtextInterpolate2("Added ", ctx_r0.quantity(), " × \"", item_r3.title, "\" to your cart.");
+	}
+}
+function ProductDetails_Conditional_3_Conditional_48_For_5_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "div", 45)(1, "div", 46);
+		__vite_ssr_import_10__.ɵɵelement(2, "img", 47);
+		__vite_ssr_import_10__.ɵɵelementStart(3, "div", 48)(4, "h5", 49)(5, "a", 50);
+		__vite_ssr_import_10__.ɵɵtext(6);
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵelementStart(7, "div", 51)(8, "p", 52);
+		__vite_ssr_import_10__.ɵɵtext(9);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(10, "a", 53);
+		__vite_ssr_import_10__.ɵɵtext(11, " View Details ");
+		__vite_ssr_import_10__.ɵɵelementEnd()()()()();
+	};
+	if (rf & 2) {
+		const rel_r4 = ctx.$implicit;
+		__vite_ssr_import_10__.ɵɵadvance(2);
+		__vite_ssr_import_10__.ɵɵproperty("src", rel_r4.image)("alt", rel_r4.title);
+		__vite_ssr_import_10__.ɵɵadvance(3);
+		__vite_ssr_import_10__.ɵɵproperty("routerLink", __vite_ssr_import_10__.ɵɵpureFunction1(6, _c0, rel_r4.id));
+		__vite_ssr_import_10__.ɵɵadvance();
+		__vite_ssr_import_10__.ɵɵtextInterpolate1(" ", rel_r4.title, " ");
+		__vite_ssr_import_10__.ɵɵadvance(3);
+		__vite_ssr_import_10__.ɵɵtextInterpolate1("$", rel_r4.price);
+		__vite_ssr_import_10__.ɵɵadvance();
+		__vite_ssr_import_10__.ɵɵproperty("routerLink", __vite_ssr_import_10__.ɵɵpureFunction1(8, _c0, rel_r4.id));
+	}
+}
+function ProductDetails_Conditional_3_Conditional_48_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "section", 38)(1, "h2", 43);
+		__vite_ssr_import_10__.ɵɵtext(2, "Related Products");
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(3, "div", 44);
+		__vite_ssr_import_10__.ɵɵrepeaterCreate(4, ProductDetails_Conditional_3_Conditional_48_For_5_Template, 12, 10, "div", 45, _forTrack0);
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+	};
+	if (rf & 2) {
+		const ctx_r0 = __vite_ssr_import_10__.ɵɵnextContext(2);
+		__vite_ssr_import_10__.ɵɵadvance(4);
+		__vite_ssr_import_10__.ɵɵrepeater(ctx_r0.relatedProducts());
+	}
+}
+function ProductDetails_Conditional_3_Template(rf, ctx) {
+	if (rf & 1) {
+		const _r2 = __vite_ssr_import_10__.ɵɵgetCurrentView();
+		__vite_ssr_import_10__.ɵɵelementStart(0, "nav", 7)(1, "ol", 8)(2, "li", 9)(3, "a", 10);
+		__vite_ssr_import_10__.ɵɵtext(4, "Home");
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵelementStart(5, "li", 9)(6, "a", 11);
+		__vite_ssr_import_10__.ɵɵtext(7, "Products");
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵelementStart(8, "li", 12);
+		__vite_ssr_import_10__.ɵɵtext(9);
+		__vite_ssr_import_10__.ɵɵelementEnd()()();
+		__vite_ssr_import_10__.ɵɵelementStart(10, "div", 13)(11, "div", 14)(12, "div", 15);
+		__vite_ssr_import_10__.ɵɵelement(13, "img", 16);
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵelementStart(14, "div", 14)(15, "span", 17);
+		__vite_ssr_import_10__.ɵɵtext(16);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(17, "h1", 18);
+		__vite_ssr_import_10__.ɵɵtext(18);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵconditionalCreate(19, ProductDetails_Conditional_3_Conditional_19_Template, 6, 2, "div", 19);
+		__vite_ssr_import_10__.ɵɵelementStart(20, "div", 20)(21, "span", 21);
+		__vite_ssr_import_10__.ɵɵtext(22);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(23, "span", 22);
+		__vite_ssr_import_10__.ɵɵtext(24, " In Stock ");
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵelementStart(25, "p", 23);
+		__vite_ssr_import_10__.ɵɵtext(26);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(27, "div", 24)(28, "div", 25)(29, "button", 26);
+		__vite_ssr_import_10__.ɵɵlistener("click", function ProductDetails_Conditional_3_Template_button_click_29_listener() {
+			__vite_ssr_import_10__.ɵɵrestoreView(_r2);
+			const ctx_r0 = __vite_ssr_import_10__.ɵɵnextContext();
+			return __vite_ssr_import_10__.ɵɵresetView(ctx_r0.decrementQty());
+		});
+		__vite_ssr_import_10__.ɵɵtext(30, " − ");
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelement(31, "input", 27);
+		__vite_ssr_import_10__.ɵɵelementStart(32, "button", 28);
+		__vite_ssr_import_10__.ɵɵlistener("click", function ProductDetails_Conditional_3_Template_button_click_32_listener() {
+			__vite_ssr_import_10__.ɵɵrestoreView(_r2);
+			const ctx_r0 = __vite_ssr_import_10__.ɵɵnextContext();
+			return __vite_ssr_import_10__.ɵɵresetView(ctx_r0.incrementQty());
+		});
+		__vite_ssr_import_10__.ɵɵtext(33, " + ");
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵelementStart(34, "button", 29);
+		__vite_ssr_import_10__.ɵɵlistener("click", function ProductDetails_Conditional_3_Template_button_click_34_listener() {
+			__vite_ssr_import_10__.ɵɵrestoreView(_r2);
+			const ctx_r0 = __vite_ssr_import_10__.ɵɵnextContext();
+			return __vite_ssr_import_10__.ɵɵresetView(ctx_r0.addToCart());
+		});
+		__vite_ssr_import_10__.ɵɵelement(35, "i", 30);
+		__vite_ssr_import_10__.ɵɵtext(36, "Add to Cart ");
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(37, "a", 31);
+		__vite_ssr_import_10__.ɵɵtext(38, " Back to Products ");
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵconditionalCreate(39, ProductDetails_Conditional_3_Conditional_39_Template, 4, 2, "div", 32);
+		__vite_ssr_import_10__.ɵɵelement(40, "hr", 33);
+		__vite_ssr_import_10__.ɵɵelementStart(41, "div", 34)(42, "div", 35);
+		__vite_ssr_import_10__.ɵɵelement(43, "i", 36);
+		__vite_ssr_import_10__.ɵɵtext(44, "Free standard delivery over $50 ");
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(45, "div", 35);
+		__vite_ssr_import_10__.ɵɵelement(46, "i", 37);
+		__vite_ssr_import_10__.ɵɵtext(47, "30-day return guarantee ");
+		__vite_ssr_import_10__.ɵɵelementEnd()()()();
+		__vite_ssr_import_10__.ɵɵconditionalCreate(48, ProductDetails_Conditional_3_Conditional_48_Template, 6, 0, "section", 38);
+	};
+	if (rf & 2) {
+		const item_r3 = ctx;
+		const ctx_r0 = __vite_ssr_import_10__.ɵɵnextContext();
+		__vite_ssr_import_10__.ɵɵadvance(9);
+		__vite_ssr_import_10__.ɵɵtextInterpolate1(" ", item_r3.title, " ");
+		__vite_ssr_import_10__.ɵɵadvance(4);
+		__vite_ssr_import_10__.ɵɵproperty("src", item_r3.image)("alt", item_r3.title);
+		__vite_ssr_import_10__.ɵɵadvance(3);
+		__vite_ssr_import_10__.ɵɵtextInterpolate1(" ", item_r3.category, " ");
+		__vite_ssr_import_10__.ɵɵadvance(2);
+		__vite_ssr_import_10__.ɵɵtextInterpolate(item_r3.title);
+		__vite_ssr_import_10__.ɵɵadvance();
+		__vite_ssr_import_10__.ɵɵconditional(item_r3.rating ? 19 : -1);
+		__vite_ssr_import_10__.ɵɵadvance(3);
+		__vite_ssr_import_10__.ɵɵtextInterpolate1("$", item_r3.price);
+		__vite_ssr_import_10__.ɵɵadvance(4);
+		__vite_ssr_import_10__.ɵɵtextInterpolate(item_r3.description);
+		__vite_ssr_import_10__.ɵɵadvance(5);
+		__vite_ssr_import_10__.ɵɵproperty("value", ctx_r0.quantity());
+		__vite_ssr_import_10__.ɵɵadvance(8);
+		__vite_ssr_import_10__.ɵɵconditional(ctx_r0.addedToCart() ? 39 : -1);
+		__vite_ssr_import_10__.ɵɵadvance(9);
+		__vite_ssr_import_10__.ɵɵconditional(ctx_r0.relatedProducts().length > 0 ? 48 : -1);
+	}
+}
+var ProductDetails = class _ProductDetails {
+	route = (0,__vite_ssr_import_7__.inject)((0,__vite_ssr_import_9__.ActivatedRoute));
+	apiService = (0,__vite_ssr_import_7__.inject)((0,__vite_ssr_import_0__.Api));
+	destroyRef = (0,__vite_ssr_import_7__.inject)((0,__vite_ssr_import_7__.DestroyRef));
+	product = (0,__vite_ssr_import_7__.signal)(null, ...ngDevMode ? [{ debugName: "product" }] : 
+	/* istanbul ignore next */
+	[]);
+	relatedProducts = (0,__vite_ssr_import_7__.signal)([], ...ngDevMode ? [{ debugName: "relatedProducts" }] : 
+	/* istanbul ignore next */
+	[]);
+	loading = (0,__vite_ssr_import_7__.signal)(true, ...ngDevMode ? [{ debugName: "loading" }] : 
+	/* istanbul ignore next */
+	[]);
+	error = (0,__vite_ssr_import_7__.signal)(null, ...ngDevMode ? [{ debugName: "error" }] : 
+	/* istanbul ignore next */
+	[]);
+	quantity = (0,__vite_ssr_import_7__.signal)(1, ...ngDevMode ? [{ debugName: "quantity" }] : 
+	/* istanbul ignore next */
+	[]);
+	addedToCart = (0,__vite_ssr_import_7__.signal)(false, ...ngDevMode ? [{ debugName: "addedToCart" }] : 
+	/* istanbul ignore next */
+	[]);
+	ngOnInit() {
+		this.route.paramMap.pipe((0,__vite_ssr_import_8__.takeUntilDestroyed)(this.destroyRef)).subscribe((params) => {
+			const id = params.get("id");
+			if (!id) {
+				this.error.set("Product not found.");
+				this.loading.set(false);
+				return;
+			};
+			this.loadProduct(id);
+		});
+	}
+	loadProduct(id) {
+		this.loading.set(true);
+		this.error.set(null);
+		this.quantity.set(1);
+		this.addedToCart.set(false);
+		this.apiService.getProductById(id).subscribe({
+			next: (item) => {
+				if (!item) {
+					this.error.set("Product not found.");
+					this.loading.set(false);
+					return;
+				};
+				this.product.set(item);
+				this.loading.set(false);
+				this.loadRelatedProducts(item);
+			},
+			error: () => {
+				this.error.set("Unable to load product details. Please try again later.");
+				this.loading.set(false);
+			}
+		});
+	}
+	loadRelatedProducts(current) {
+		this.apiService.getProducts().subscribe({
+			next: (all) => {
+				const related = all.filter((p) => p.category === current.category && p.id !== current.id).slice(0, 4);
+				this.relatedProducts.set(related);
+			},
+			error: () => {
+				this.relatedProducts.set([]);
+			}
+		});
+	}
+	decrementQty() {
+		this.quantity.update((q) => Math.max(1, q - 1));
+	}
+	incrementQty() {
+		this.quantity.update((q) => q + 1);
+	}
+	addToCart() {
+		this.addedToCart.set(true);
+	}
+	static ɵfac = function ProductDetails_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _ProductDetails)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_10__.ɵɵdefineComponent({
+		type: _ProductDetails,
+		selectors: [["app-product-details"]],
+		decls: 4,
+		vars: 1,
+		consts: [
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				1,
+				"text-center",
+				"py-5"
+			],
+			[
+				"role",
+				"alert",
+				1,
+				"alert",
+				"alert-warning",
+				"d-flex",
+				"justify-content-between",
+				"align-items-center"
+			],
+			[
+				"role",
+				"status",
+				1,
+				"spinner-border",
+				"text-dark"
+			],
+			[1, "visually-hidden"],
+			[
+				1,
+				"text-muted",
+				"mt-3",
+				"mb-0"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"btn",
+				"btn-sm",
+				"btn-outline-dark"
+			],
+			[
+				"aria-label",
+				"breadcrumb",
+				1,
+				"mb-4"
+			],
+			[1, "breadcrumb"],
+			[1, "breadcrumb-item"],
+			[
+				"routerLink",
+				"/",
+				1,
+				"text-decoration-none"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"text-decoration-none"
+			],
+			[
+				"aria-current",
+				"page",
+				1,
+				"breadcrumb-item",
+				"active",
+				"text-truncate",
+				2,
+				"max-width",
+				"280px"
+			],
+			[
+				1,
+				"row",
+				"g-5",
+				"align-items-start"
+			],
+			[1, "col-lg-6"],
+			[
+				1,
+				"card",
+				"border-0",
+				"shadow-sm",
+				"p-4",
+				"p-md-5",
+				"text-center",
+				"bg-white"
+			],
+			[
+				1,
+				"detail-image",
+				"img-fluid",
+				"mx-auto",
+				3,
+				"src",
+				"alt"
+			],
+			[
+				1,
+				"badge",
+				"bg-dark",
+				"text-warning",
+				"text-uppercase",
+				"px-3",
+				"py-2",
+				"mb-3"
+			],
+			[
+				1,
+				"h2",
+				"fw-bold",
+				"mb-3"
+			],
+			[
+				1,
+				"d-flex",
+				"align-items-center",
+				"gap-2",
+				"mb-3"
+			],
+			[
+				1,
+				"d-flex",
+				"align-items-center",
+				"gap-3",
+				"mb-4"
+			],
+			[
+				1,
+				"display-6",
+				"fw-bold",
+				"text-dark"
+			],
+			[
+				1,
+				"badge",
+				"bg-success-subtle",
+				"text-success",
+				"border",
+				"border-success-subtle"
+			],
+			[
+				1,
+				"text-muted",
+				"lh-lg",
+				"mb-4"
+			],
+			[
+				1,
+				"d-flex",
+				"flex-wrap",
+				"align-items-center",
+				"gap-3",
+				"mb-4"
+			],
+			[
+				1,
+				"input-group",
+				2,
+				"width",
+				"130px"
+			],
+			[
+				"type",
+				"button",
+				"aria-label",
+				"Decrease quantity",
+				1,
+				"btn",
+				"btn-outline-secondary",
+				3,
+				"click"
+			],
+			[
+				"type",
+				"text",
+				"readonly",
+				"",
+				"aria-label",
+				"Quantity",
+				1,
+				"form-control",
+				"text-center",
+				"fw-semibold",
+				3,
+				"value"
+			],
+			[
+				"type",
+				"button",
+				"aria-label",
+				"Increase quantity",
+				1,
+				"btn",
+				"btn-outline-secondary",
+				3,
+				"click"
+			],
+			[
+				"type",
+				"button",
+				1,
+				"btn",
+				"btn-dark",
+				"btn-lg",
+				"px-4",
+				3,
+				"click"
+			],
+			[
+				1,
+				"bi",
+				"bi-cart-plus",
+				"me-2"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"btn",
+				"btn-outline-secondary",
+				"btn-lg"
+			],
+			[
+				1,
+				"alert",
+				"alert-success",
+				"py-2",
+				"px-3",
+				"d-inline-flex",
+				"align-items-center",
+				"gap-2"
+			],
+			[1, "my-4"],
+			[
+				1,
+				"row",
+				"g-3",
+				"small",
+				"text-muted"
+			],
+			[1, "col-sm-6"],
+			[
+				1,
+				"bi",
+				"bi-truck",
+				"me-2",
+				"text-dark"
+			],
+			[
+				1,
+				"bi",
+				"bi-shield-check",
+				"me-2",
+				"text-dark"
+			],
+			[
+				1,
+				"mt-5",
+				"pt-4",
+				"border-top"
+			],
+			[
+				1,
+				"badge",
+				"bg-warning",
+				"text-dark"
+			],
+			[
+				1,
+				"bi",
+				"bi-star-fill",
+				"me-1"
+			],
+			[
+				1,
+				"text-muted",
+				"small"
+			],
+			[
+				1,
+				"bi",
+				"bi-check-circle-fill"
+			],
+			[
+				1,
+				"h4",
+				"fw-bold",
+				"mb-4"
+			],
+			[
+				1,
+				"row",
+				"row-cols-1",
+				"row-cols-sm-2",
+				"row-cols-lg-4",
+				"g-4"
+			],
+			[1, "col"],
+			[
+				1,
+				"card",
+				"h-100",
+				"border-0",
+				"shadow-sm",
+				"related-card"
+			],
+			[
+				1,
+				"card-img-top",
+				"p-3",
+				3,
+				"src",
+				"alt"
+			],
+			[
+				1,
+				"card-body",
+				"d-flex",
+				"flex-column"
+			],
+			[
+				1,
+				"card-title",
+				"fs-6",
+				"fw-semibold"
+			],
+			[
+				1,
+				"text-dark",
+				"text-decoration-none",
+				3,
+				"routerLink"
+			],
+			[
+				1,
+				"mt-auto",
+				"pt-2"
+			],
+			[
+				1,
+				"fw-bold",
+				"mb-2"
+			],
+			[
+				1,
+				"btn",
+				"btn-outline-dark",
+				"btn-sm",
+				"w-100",
+				"fw-semibold",
+				3,
+				"routerLink"
+			]
+		],
+		template: function ProductDetails_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_10__.ɵɵelementStart(0, "div", 0);
+				__vite_ssr_import_10__.ɵɵconditionalCreate(1, ProductDetails_Conditional_1_Template, 6, 0, "div", 1)(2, ProductDetails_Conditional_2_Template, 5, 1, "div", 2)(3, ProductDetails_Conditional_3_Template, 49, 11);
+				__vite_ssr_import_10__.ɵɵelementEnd();
+			};
+			if (rf & 2) {
+				let tmp_0_0;
+				__vite_ssr_import_10__.ɵɵadvance();
+				__vite_ssr_import_10__.ɵɵconditional(ctx.loading() ? 1 : ctx.error() ? 2 : (tmp_0_0 = ctx.product()) ? 3 : -1, tmp_0_0);
+			}
+		},
+		dependencies: [__vite_ssr_import_9__.RouterLink],
+		styles: ["\n.detail-image[_ngcontent-%COMP%] {\n  max-height: 420px;\n  object-fit: contain;\n}\n.card-img-top[_ngcontent-%COMP%] {\n  height: 180px;\n  object-fit: contain;\n}\n.related-card[_ngcontent-%COMP%] {\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n.related-card[_ngcontent-%COMP%]:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_10__.ɵsetClassMetadata(ProductDetails, [{
+		type: __vite_ssr_import_7__.Component,
+		args: [{
+			imports: [__vite_ssr_import_9__.RouterLink],
+			selector: "app-product-details",
+			template: `<div class="container my-5">
+  @if (loading()) {
+    <div class="text-center py-5">
+      <div class="spinner-border text-dark" role="status">
+        <span class="visually-hidden">Loading product details...</span>
+      </div>
+      <p class="text-muted mt-3 mb-0">Loading product details...</p>
+    </div>
+  } @else if (error()) {
+    <div class="alert alert-warning d-flex justify-content-between align-items-center" role="alert">
+      <span>{{ error() }}</span>
+      <a routerLink="/products" class="btn btn-sm btn-outline-dark">Back to Products</a>
+    </div>
+  } @else if (product(); as item) {
+    <nav aria-label="breadcrumb" class="mb-4">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a routerLink="/" class="text-decoration-none">Home</a></li>
+        <li class="breadcrumb-item">
+          <a routerLink="/products" class="text-decoration-none">Products</a>
+        </li>
+        <li class="breadcrumb-item active text-truncate" aria-current="page" style="max-width: 280px">
+          {{ item.title }}
+        </li>
+      </ol>
+    </nav>
+
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-6">
+        <div class="card border-0 shadow-sm p-4 p-md-5 text-center bg-white">
+          <img [src]="item.image" [alt]="item.title" class="detail-image img-fluid mx-auto" />
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <span class="badge bg-dark text-warning text-uppercase px-3 py-2 mb-3">
+          {{ item.category }}
+        </span>
+        <h1 class="h2 fw-bold mb-3">{{ item.title }}</h1>
+
+        @if (item.rating) {
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="badge bg-warning text-dark">
+              <i class="bi bi-star-fill me-1"></i>{{ item.rating.rate }}
+            </span>
+            <span class="text-muted small">({{ item.rating.count }} customer reviews)</span>
+          </div>
+        }
+
+        <div class="d-flex align-items-center gap-3 mb-4">
+          <span class="display-6 fw-bold text-dark">\${{ item.price }}</span>
+          <span class="badge bg-success-subtle text-success border border-success-subtle">
+            In Stock
+          </span>
+        </div>
+
+        <p class="text-muted lh-lg mb-4">{{ item.description }}</p>
+
+        <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+          <div class="input-group" style="width: 130px">
+            <button
+              class="btn btn-outline-secondary"
+              type="button"
+              aria-label="Decrease quantity"
+              (click)="decrementQty()"
+            >
+              &minus;
+            </button>
+            <input
+              type="text"
+              class="form-control text-center fw-semibold"
+              [value]="quantity()"
+              readonly
+              aria-label="Quantity"
+            />
+            <button
+              class="btn btn-outline-secondary"
+              type="button"
+              aria-label="Increase quantity"
+              (click)="incrementQty()"
+            >
+              +
+            </button>
+          </div>
+
+          <button type="button" class="btn btn-dark btn-lg px-4" (click)="addToCart()">
+            <i class="bi bi-cart-plus me-2"></i>Add to Cart
+          </button>
+
+          <a routerLink="/products" class="btn btn-outline-secondary btn-lg">
+            Back to Products
+          </a>
+        </div>
+
+        @if (addedToCart()) {
+          <div class="alert alert-success py-2 px-3 d-inline-flex align-items-center gap-2">
+            <i class="bi bi-check-circle-fill"></i>
+            <span>Added {{ quantity() }} &times; "{{ item.title }}" to your cart.</span>
+          </div>
+        }
+
+        <hr class="my-4" />
+
+        <div class="row g-3 small text-muted">
+          <div class="col-sm-6">
+            <i class="bi bi-truck me-2 text-dark"></i>Free standard delivery over $50
+          </div>
+          <div class="col-sm-6">
+            <i class="bi bi-shield-check me-2 text-dark"></i>30-day return guarantee
+          </div>
+        </div>
+      </div>
+    </div>
+
+    @if (relatedProducts().length > 0) {
+      <section class="mt-5 pt-4 border-top">
+        <h2 class="h4 fw-bold mb-4">Related Products</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          @for (rel of relatedProducts(); track rel.id) {
+            <div class="col">
+              <div class="card h-100 border-0 shadow-sm related-card">
+                <img [src]="rel.image" class="card-img-top p-3" [alt]="rel.title" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fs-6 fw-semibold">
+                    <a
+                      [routerLink]="['/products', rel.id]"
+                      class="text-dark text-decoration-none"
+                    >
+                      {{ rel.title }}
+                    </a>
+                  </h5>
+                  <div class="mt-auto pt-2">
+                    <p class="fw-bold mb-2">\${{ rel.price }}</p>
+                    <a
+                      [routerLink]="['/products', rel.id]"
+                      class="btn btn-outline-dark btn-sm w-100 fw-semibold"
+                    >
+                      View Details
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          }
+        </div>
+      </section>
+    }
+  }
+</div>
+`,
+			styles: ["/* src/app/product-details/product-details.css */\n.detail-image {\n  max-height: 420px;\n  object-fit: contain;\n}\n.card-img-top {\n  height: 180px;\n  object-fit: contain;\n}\n.related-card {\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n.related-card:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;\n}\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_10__.ɵsetClassDebugInfo(ProductDetails, {
+		className: "ProductDetails",
+		filePath: "src/app/product-details/product-details.ts",
+		lineNumber: 12
+	});
+})();
+// src/app/product-details/product-details.spec.ts
+describe("ProductDetails", () => {
+	let component;
+	let fixture;
+	let httpMock;
+	beforeEach(async () => {
+		await __vite_ssr_import_4__.TestBed.configureTestingModule({
+			imports: [ProductDetails],
+			providers: [
+				(0,__vite_ssr_import_2__.provideHttpClient)(),
+				(0,__vite_ssr_import_3__.provideHttpClientTesting)(),
+				(0,__vite_ssr_import_5__.provideRouter)([]),
+				{
+					provide: __vite_ssr_import_5__.ActivatedRoute,
+					useValue: { paramMap: (0,__vite_ssr_import_6__.of)((0,__vite_ssr_import_5__.convertToParamMap)({ id: "1" })) }
+				}
+			]
+		}).compileComponents();
+		httpMock = __vite_ssr_import_4__.TestBed.inject((0,__vite_ssr_import_3__.HttpTestingController));
+		fixture = __vite_ssr_import_4__.TestBed.createComponent(ProductDetails);
+		component = fixture.componentInstance;
+		fixture.detectChanges();
+	});
+	it("should create and fetch product details", () => {
+		const req = httpMock.expectOne("https://fakestoreapi.com/products/1");
+		req.flush({
+			id: 1,
+			title: "Test Backpack",
+			price: 109.95,
+			description: "Durable everyday pack",
+			category: "men's clothing",
+			image: "https://example.com/img.png",
+			rating: {
+				rate: 4.5,
+				count: 120
+			}
+		});
+		const relatedReq = httpMock.expectOne("https://fakestoreapi.com/products");
+		relatedReq.flush([]);
+		expect(component).toBeTruthy();
+		expect(component.product()?.title).toBe("Test Backpack");
+	});
+	it("should update quantity and add to cart", () => {
+		component.incrementQty();
+		expect(component.quantity()).toBe(2);
+		component.decrementQty();
+		expect(component.quantity()).toBe(1);
+		component.addToCart();
+		expect(component.addedToCart()).toBe(true);
+	});
+});
+//# debugId=42bbddee-8891-5ff0-ac86-890992c4ccc0
+//# sourceMappingURL=spec-app-product-details-product-details.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL3Byb2R1Y3QtZGV0YWlscy9wcm9kdWN0LWRldGFpbHMuc3BlYy50cyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiIsIjEzIiwiMTQiLCIxNSJdLFtdLFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIiwiMTMiLCIxNCIsIjE1Il0se30sIi9jaHVuay00SVNUUjMyMy5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29tbW9uL2Zlc20yMDIyL2h0dHAubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb21tb24vZmVzbTIwMjIvaHR0cC10ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL3J4anMvZGlzdC9janMvaW5kZXguanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvcnhqcy1pbnRlcm9wLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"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;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;EAAA;EAAA;GAAA;ICX3B,uBAAAjB,eAAA;IACE,uBAAAY,oBAAA,0DAAiB,0DAOK;IA2IxB,uBAAAV,aAAA;;;;IAlJE,uBAAAC,UAAA;IAAA,uBAAAc,cAAA;;;iBDKU,gCAAU;EAAA;CAAA;;;6FAKT,gBAAc;QAN1B;;YACU,CAAC,gCAAU;GAAC,UACX;GAAqB;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;GAAA;EAAA;;;;8FAIpB,gBAAc;EAAA;EAAA;EAAA;CAAA;AAAA;;ADJ3B,SAAS,wBAAwB;CAC/B,IAAI;CACJ,IAAI;CACJ,IAAI;CAEJ,WAAW,YAAY;EACrB,MAAM,8BAAQ,uBAAuB;GACnC,SAAS,CAAC,cAAc;GACxB,WAAW;IACT,6CAAkB;IAClB,oDAAyB;IACzB,wCAAc,CAAC,CAAC;IAChB;KACE,SAASC;KACT,UAAU,EACR,UAAU,6BAAG,4CAAkB,EAAE,IAAI,IAAI,CAAC,CAAC,EAC7C;IACF;GACF;EACF,CAAC,EAAE,kBAAkB;EAErB,WAAW,8BAAQ,UAAO,4CAAqB;EAC/C,UAAU,8BAAQ,gBAAgB,cAAc;EAChD,YAAY,QAAQ;EACpB,QAAQ,cAAc;CACxB,CAAC;CAED,GAAG,iDAAiD;EAClD,MAAM,MAAM,SAAS,UAAU,qCAAqC;EACpE,IAAI,MAAM;GACR,IAAI;GACJ,OAAO;GACP,OAAO;GACP,aAAa;GACb,UAAU;GACV,OAAO;GACP,QAAQ;IAAE,MAAM;IAAK,OAAO;GAAI;EAClC,CAAC;EAED,MAAM,aAAa,SAAS,UAAU,mCAAmC;EACzE,WAAW,MAAM,CAAC,CAAC;EAEnB,OAAO,SAAS,EAAE,WAAW;EAC7B,OAAO,UAAU,QAAQ,GAAG,KAAK,EAAE,KAAK,eAAe;CACzD,CAAC;CAED,GAAG,gDAAgD;EACjD,UAAU,aAAa;EACvB,OAAO,UAAU,SAAS,CAAC,EAAE,KAAK,CAAC;EACnC,UAAU,aAAa;EACvB,OAAO,UAAU,SAAS,CAAC,EAAE,KAAK,CAAC;EACnC,UAAU,UAAU;EACpB,OAAO,UAAU,YAAY,CAAC,EAAE,KAAK,IAAI;CAC3C,CAAC;AACH,CAAC","names":["\\u0275\\u0275elementStart","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275advance","\\u0275\\u0275textInterpolate","\\u0275\\u0275element","\\u0275\\u0275textInterpolate1","\\u0275\\u0275textInterpolate2","\\u0275\\u0275property","\\u0275\\u0275pureFunction1","\\u0275\\u0275repeaterCreate","\\u0275\\u0275repeater","\\u0275\\u0275conditionalCreate","\\u0275\\u0275listener","\\u0275\\u0275restoreView","\\u0275\\u0275nextContext","\\u0275\\u0275resetView","\\u0275\\u0275conditional","ActivatedRoute"],"ignoreList":[],"sources":["product-details.spec.ts","product-details.ts","product-details.html"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { provideHttpClientTesting, HttpTestingController } from '@angular/common/http/testing';\nimport { ComponentFixture, TestBed } from '@angular/core/testing';\nimport { ActivatedRoute, convertToParamMap, provideRouter } from '@angular/router';\nimport { of } from 'rxjs';\nimport { ProductDetails } from './product-details';\n\ndescribe('ProductDetails', () => {\n  let component: ProductDetails;\n  let fixture: ComponentFixture<ProductDetails>;\n  let httpMock: HttpTestingController;\n\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [ProductDetails],\n      providers: [\n        provideHttpClient(),\n        provideHttpClientTesting(),\n        provideRouter([]),\n        {\n          provide: ActivatedRoute,\n          useValue: {\n            paramMap: of(convertToParamMap({ id: '1' })),\n          },\n        },\n      ],\n    }).compileComponents();\n\n    httpMock = TestBed.inject(HttpTestingController);\n    fixture = TestBed.createComponent(ProductDetails);\n    component = fixture.componentInstance;\n    fixture.detectChanges();\n  });\n\n  it('should create and fetch product details', () => {\n    const req = httpMock.expectOne('https://fakestoreapi.com/products/1');\n    req.flush({\n      id: 1,\n      title: 'Test Backpack',\n      price: 109.95,\n      description: 'Durable everyday pack',\n      category: \"men's clothing\",\n      image: 'https://example.com/img.png',\n      rating: { rate: 4.5, count: 120 },\n    });\n\n    const relatedReq = httpMock.expectOne('https://fakestoreapi.com/products');\n    relatedReq.flush([]);\n\n    expect(component).toBeTruthy();\n    expect(component.product()?.title).toBe('Test Backpack');\n  });\n\n  it('should update quantity and add to cart', () => {\n    component.incrementQty();\n    expect(component.quantity()).toBe(2);\n    component.decrementQty();\n    expect(component.quantity()).toBe(1);\n    component.addToCart();\n    expect(component.addedToCart()).toBe(true);\n  });\n});\n","import { Component, DestroyRef, OnInit, inject, signal } from '@angular/core';\nimport { takeUntilDestroyed } from '@angular/core/rxjs-interop';\nimport { ActivatedRoute, RouterLink } from '@angular/router';\nimport { Api, ProductItem } from '../api';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-product-details',\n  styleUrl: './product-details.css',\n  templateUrl: './product-details.html',\n})\nexport class ProductDetails implements OnInit {\n  private readonly route = inject(ActivatedRoute);\n  private readonly apiService = inject(Api);\n  private readonly destroyRef = inject(DestroyRef);\n\n  product = signal<ProductItem | null>(null);\n  relatedProducts = signal<ProductItem[]>([]);\n  loading = signal<boolean>(true);\n  error = signal<string | null>(null);\n  quantity = signal<number>(1);\n  addedToCart = signal<boolean>(false);\n\n  ngOnInit() {\n    this.route.paramMap\n      .pipe(takeUntilDestroyed(this.destroyRef))\n      .subscribe((params) => {\n        const id = params.get('id');\n        if (!id) {\n          this.error.set('Product not found.');\n          this.loading.set(false);\n          return;\n        }\n        this.loadProduct(id);\n      });\n  }\n\n  private loadProduct(id: string) {\n    this.loading.set(true);\n    this.error.set(null);\n    this.quantity.set(1);\n    this.addedToCart.set(false);\n\n    this.apiService.getProductById(id).subscribe({\n      next: (item) => {\n        if (!item) {\n          this.error.set('Product not found.');\n          this.loading.set(false);\n          return;\n        }\n        this.product.set(item);\n        this.loading.set(false);\n        this.loadRelatedProducts(item);\n      },\n      error: () => {\n        this.error.set('Unable to load product details. Please try again later.');\n        this.loading.set(false);\n      },\n    });\n  }\n\n  private loadRelatedProducts(current: ProductItem) {\n    this.apiService.getProducts().subscribe({\n      next: (all) => {\n        const related = all\n          .filter((p) => p.category === current.category && p.id !== current.id)\n          .slice(0, 4);\n        this.relatedProducts.set(related);\n      },\n      error: () => {\n        this.relatedProducts.set([]);\n      },\n    });\n  }\n\n  decrementQty() {\n    this.quantity.update((q) => Math.max(1, q - 1));\n  }\n\n  incrementQty() {\n    this.quantity.update((q) => q + 1);\n  }\n\n  addToCart() {\n    this.addedToCart.set(true);\n  }\n}\n","<div class=\"container my-5\">\n  @if (loading()) {\n    <div class=\"text-center py-5\">\n      <div class=\"spinner-border text-dark\" role=\"status\">\n        <span class=\"visually-hidden\">Loading product details...</span>\n      </div>\n      <p class=\"text-muted mt-3 mb-0\">Loading product details...</p>\n    </div>\n  } @else if (error()) {\n    <div class=\"alert alert-warning d-flex justify-content-between align-items-center\" role=\"alert\">\n      <span>{{ error() }}</span>\n      <a routerLink=\"/products\" class=\"btn btn-sm btn-outline-dark\">Back to Products</a>\n    </div>\n  } @else if (product(); as item) {\n    <nav aria-label=\"breadcrumb\" class=\"mb-4\">\n      <ol class=\"breadcrumb\">\n        <li class=\"breadcrumb-item\"><a routerLink=\"/\" class=\"text-decoration-none\">Home</a></li>\n        <li class=\"breadcrumb-item\">\n          <a routerLink=\"/products\" class=\"text-decoration-none\">Products</a>\n        </li>\n        <li class=\"breadcrumb-item active text-truncate\" aria-current=\"page\" style=\"max-width: 280px\">\n          {{ item.title }}\n        </li>\n      </ol>\n    </nav>\n\n    <div class=\"row g-5 align-items-start\">\n      <div class=\"col-lg-6\">\n        <div class=\"card border-0 shadow-sm p-4 p-md-5 text-center bg-white\">\n          <img [src]=\"item.image\" [alt]=\"item.title\" class=\"detail-image img-fluid mx-auto\" />\n        </div>\n      </div>\n\n      <div class=\"col-lg-6\">\n        <span class=\"badge bg-dark text-warning text-uppercase px-3 py-2 mb-3\">\n          {{ item.category }}\n        </span>\n        <h1 class=\"h2 fw-bold mb-3\">{{ item.title }}</h1>\n\n        @if (item.rating) {\n          <div class=\"d-flex align-items-center gap-2 mb-3\">\n            <span class=\"badge bg-warning text-dark\">\n              <i class=\"bi bi-star-fill me-1\"></i>{{ item.rating.rate }}\n            </span>\n            <span class=\"text-muted small\">({{ item.rating.count }} customer reviews)</span>\n          </div>\n        }\n\n        <div class=\"d-flex align-items-center gap-3 mb-4\">\n          <span class=\"display-6 fw-bold text-dark\">${{ item.price }}</span>\n          <span class=\"badge bg-success-subtle text-success border border-success-subtle\">\n            In Stock\n          </span>\n        </div>\n\n        <p class=\"text-muted lh-lg mb-4\">{{ item.description }}</p>\n\n        <div class=\"d-flex flex-wrap align-items-center gap-3 mb-4\">\n          <div class=\"input-group\" style=\"width: 130px\">\n            <button\n              class=\"btn btn-outline-secondary\"\n              type=\"button\"\n              aria-label=\"Decrease quantity\"\n              (click)=\"decrementQty()\"\n            >\n              &minus;\n            </button>\n            <input\n              type=\"text\"\n              class=\"form-control text-center fw-semibold\"\n              [value]=\"quantity()\"\n              readonly\n              aria-label=\"Quantity\"\n            />\n            <button\n              class=\"btn btn-outline-secondary\"\n              type=\"button\"\n              aria-label=\"Increase quantity\"\n              (click)=\"incrementQty()\"\n            >\n              +\n            </button>\n          </div>\n\n          <button type=\"button\" class=\"btn btn-dark btn-lg px-4\" (click)=\"addToCart()\">\n            <i class=\"bi bi-cart-plus me-2\"></i>Add to Cart\n          </button>\n\n          <a routerLink=\"/products\" class=\"btn btn-outline-secondary btn-lg\">\n            Back to Products\n          </a>\n        </div>\n\n        @if (addedToCart()) {\n          <div class=\"alert alert-success py-2 px-3 d-inline-flex align-items-center gap-2\">\n            <i class=\"bi bi-check-circle-fill\"></i>\n            <span>Added {{ quantity() }} &times; \"{{ item.title }}\" to your cart.</span>\n          </div>\n        }\n\n        <hr class=\"my-4\" />\n\n        <div class=\"row g-3 small text-muted\">\n          <div class=\"col-sm-6\">\n            <i class=\"bi bi-truck me-2 text-dark\"></i>Free standard delivery over $50\n          </div>\n          <div class=\"col-sm-6\">\n            <i class=\"bi bi-shield-check me-2 text-dark\"></i>30-day return guarantee\n          </div>\n        </div>\n      </div>\n    </div>\n\n    @if (relatedProducts().length > 0) {\n      <section class=\"mt-5 pt-4 border-top\">\n        <h2 class=\"h4 fw-bold mb-4\">Related Products</h2>\n        <div class=\"row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4\">\n          @for (rel of relatedProducts(); track rel.id) {\n            <div class=\"col\">\n              <div class=\"card h-100 border-0 shadow-sm related-card\">\n                <img [src]=\"rel.image\" class=\"card-img-top p-3\" [alt]=\"rel.title\" />\n                <div class=\"card-body d-flex flex-column\">\n                  <h5 class=\"card-title fs-6 fw-semibold\">\n                    <a\n                      [routerLink]=\"['/products', rel.id]\"\n                      class=\"text-dark text-decoration-none\"\n                    >\n                      {{ rel.title }}\n                    </a>\n                  </h5>\n                  <div class=\"mt-auto pt-2\">\n                    <p class=\"fw-bold mb-2\">${{ rel.price }}</p>\n                    <a\n                      [routerLink]=\"['/products', rel.id]\"\n                      class=\"btn btn-outline-dark btn-sm w-100 fw-semibold\"\n                    >\n                      View Details\n                    </a>\n                  </div>\n                </div>\n              </div>\n            </div>\n          }\n        </div>\n      </section>\n    }\n  }\n</div>\n"],"file":"/src/app/product-details/product-details.spec.ts"}

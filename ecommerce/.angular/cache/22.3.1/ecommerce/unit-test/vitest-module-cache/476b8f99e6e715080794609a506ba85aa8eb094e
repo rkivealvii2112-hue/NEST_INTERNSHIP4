@@ -1,0 +1,301 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-4ISTR323.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["HttpTestingController","provideHttpClientTesting"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["ActivatedRoute","convertToParamMap","provideRouter"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/rxjs/dist/cjs/index.js", {"importedNames":["of"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","DestroyRef","inject","signal"]});
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/rxjs-interop.mjs", {"importedNames":["takeUntilDestroyed"]});
+const __vite_ssr_import_9__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["ActivatedRoute","RouterLink"]});
+const __vite_ssr_import_10__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/product-details/product-details.spec.ts
+
+
+
+
+
+// src/app/product-details/product-details.ts
+
+
+
+
+function ProductDetails_Conditional_3_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "p", 2);
+		__vite_ssr_import_10__.ɵɵtext(1, "Loading product details...");
+		__vite_ssr_import_10__.ɵɵelementEnd();
+	}
+}
+function ProductDetails_Conditional_4_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "div", 3);
+		__vite_ssr_import_10__.ɵɵtext(1);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+	};
+	if (rf & 2) {
+		const ctx_r0 = __vite_ssr_import_10__.ɵɵnextContext();
+		__vite_ssr_import_10__.ɵɵadvance();
+		__vite_ssr_import_10__.ɵɵtextInterpolate1(" ", ctx_r0.error(), " ");
+	}
+}
+function ProductDetails_Conditional_5_Conditional_11_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "p", 12);
+		__vite_ssr_import_10__.ɵɵtext(1);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+	};
+	if (rf & 2) {
+		const item_r2 = __vite_ssr_import_10__.ɵɵnextContext();
+		__vite_ssr_import_10__.ɵɵadvance();
+		__vite_ssr_import_10__.ɵɵtextInterpolate2(" Rating: ", item_r2.rating.rate, " / 5 (", item_r2.rating.count, " reviews) ");
+	}
+}
+function ProductDetails_Conditional_5_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_10__.ɵɵelementStart(0, "div", 4)(1, "div", 5)(2, "div", 6);
+		__vite_ssr_import_10__.ɵɵelement(3, "img", 7);
+		__vite_ssr_import_10__.ɵɵelementEnd()();
+		__vite_ssr_import_10__.ɵɵelementStart(4, "div", 8)(5, "p", 9);
+		__vite_ssr_import_10__.ɵɵtext(6);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(7, "h1", 10);
+		__vite_ssr_import_10__.ɵɵtext(8);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵelementStart(9, "p", 11);
+		__vite_ssr_import_10__.ɵɵtext(10);
+		__vite_ssr_import_10__.ɵɵelementEnd();
+		__vite_ssr_import_10__.ɵɵconditionalCreate(11, ProductDetails_Conditional_5_Conditional_11_Template, 2, 2, "p", 12);
+		__vite_ssr_import_10__.ɵɵelementStart(12, "p", 13);
+		__vite_ssr_import_10__.ɵɵtext(13);
+		__vite_ssr_import_10__.ɵɵelementEnd()()();
+	};
+	if (rf & 2) {
+		const item_r2 = ctx;
+		__vite_ssr_import_10__.ɵɵadvance(3);
+		__vite_ssr_import_10__.ɵɵproperty("src", item_r2.image)("alt", item_r2.title);
+		__vite_ssr_import_10__.ɵɵadvance(3);
+		__vite_ssr_import_10__.ɵɵtextInterpolate(item_r2.category);
+		__vite_ssr_import_10__.ɵɵadvance(2);
+		__vite_ssr_import_10__.ɵɵtextInterpolate(item_r2.title);
+		__vite_ssr_import_10__.ɵɵadvance(2);
+		__vite_ssr_import_10__.ɵɵtextInterpolate1("$", item_r2.price);
+		__vite_ssr_import_10__.ɵɵadvance();
+		__vite_ssr_import_10__.ɵɵconditional(item_r2.rating ? 11 : -1);
+		__vite_ssr_import_10__.ɵɵadvance(2);
+		__vite_ssr_import_10__.ɵɵtextInterpolate(item_r2.description);
+	}
+}
+var ProductDetails = class _ProductDetails {
+	route = (0,__vite_ssr_import_7__.inject)((0,__vite_ssr_import_9__.ActivatedRoute));
+	apiService = (0,__vite_ssr_import_7__.inject)((0,__vite_ssr_import_0__.Api));
+	destroyRef = (0,__vite_ssr_import_7__.inject)((0,__vite_ssr_import_7__.DestroyRef));
+	product = (0,__vite_ssr_import_7__.signal)(null, ...ngDevMode ? [{ debugName: "product" }] : 
+	/* istanbul ignore next */
+	[]);
+	loading = (0,__vite_ssr_import_7__.signal)(true, ...ngDevMode ? [{ debugName: "loading" }] : 
+	/* istanbul ignore next */
+	[]);
+	error = (0,__vite_ssr_import_7__.signal)(null, ...ngDevMode ? [{ debugName: "error" }] : 
+	/* istanbul ignore next */
+	[]);
+	ngOnInit() {
+		this.route.paramMap.pipe((0,__vite_ssr_import_8__.takeUntilDestroyed)(this.destroyRef)).subscribe((params) => {
+			const id = params.get("id");
+			if (!id) {
+				this.error.set("Product not found.");
+				this.loading.set(false);
+				return;
+			};
+			this.loadProduct(id);
+		});
+	}
+	loadProduct(id) {
+		this.loading.set(true);
+		this.error.set(null);
+		this.apiService.getProductById(id).subscribe({
+			next: (item) => {
+				if (!item) {
+					this.error.set("Product not found.");
+					this.loading.set(false);
+					return;
+				};
+				this.product.set(item);
+				this.loading.set(false);
+			},
+			error: () => {
+				this.error.set("Unable to load product details.");
+				this.loading.set(false);
+			}
+		});
+	}
+	static ɵfac = function ProductDetails_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _ProductDetails)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_10__.ɵɵdefineComponent({
+		type: _ProductDetails,
+		selectors: [["app-product-details"]],
+		decls: 6,
+		vars: 1,
+		consts: [
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"btn",
+				"btn-outline-dark",
+				"btn-sm",
+				"mb-4"
+			],
+			[1, "text-muted"],
+			[
+				"role",
+				"alert",
+				1,
+				"alert",
+				"alert-light",
+				"border"
+			],
+			[
+				1,
+				"row",
+				"g-4",
+				"align-items-start"
+			],
+			[1, "col-md-5"],
+			[
+				1,
+				"card",
+				"bg-white",
+				"p-4",
+				"text-center"
+			],
+			[
+				1,
+				"detail-image",
+				"img-fluid",
+				"mx-auto",
+				3,
+				"src",
+				"alt"
+			],
+			[1, "col-md-7"],
+			[
+				1,
+				"text-muted",
+				"text-uppercase",
+				"small",
+				"mb-1"
+			],
+			[
+				1,
+				"h3",
+				"mb-3"
+			],
+			[
+				1,
+				"fs-4",
+				"fw-bold",
+				"mb-3"
+			],
+			[
+				1,
+				"small",
+				"text-muted",
+				"mb-3"
+			],
+			[
+				1,
+				"text-muted",
+				"mb-0"
+			]
+		],
+		template: function ProductDetails_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_10__.ɵɵelementStart(0, "div", 0)(1, "a", 1);
+				__vite_ssr_import_10__.ɵɵtext(2, "Back to Products");
+				__vite_ssr_import_10__.ɵɵelementEnd();
+				__vite_ssr_import_10__.ɵɵconditionalCreate(3, ProductDetails_Conditional_3_Template, 2, 0, "p", 2)(4, ProductDetails_Conditional_4_Template, 2, 1, "div", 3)(5, ProductDetails_Conditional_5_Template, 14, 7, "div", 4);
+				__vite_ssr_import_10__.ɵɵelementEnd();
+			};
+			if (rf & 2) {
+				let tmp_0_0;
+				__vite_ssr_import_10__.ɵɵadvance(3);
+				__vite_ssr_import_10__.ɵɵconditional(ctx.loading() ? 3 : ctx.error() ? 4 : (tmp_0_0 = ctx.product()) ? 5 : -1, tmp_0_0);
+			}
+		},
+		dependencies: [__vite_ssr_import_9__.RouterLink],
+		styles: ["\n.detail-image[_ngcontent-%COMP%] {\n  max-height: 380px;\n  object-fit: contain;\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_10__.ɵsetClassMetadata(ProductDetails, [{
+		type: __vite_ssr_import_7__.Component,
+		args: [{
+			imports: [__vite_ssr_import_9__.RouterLink],
+			selector: "app-product-details",
+			template: "<div class=\"container my-5\">\n  <a routerLink=\"/products\" class=\"btn btn-outline-dark btn-sm mb-4\">Back to Products</a>\n\n  @if (loading()) {\n    <p class=\"text-muted\">Loading product details...</p>\n  } @else if (error()) {\n    <div class=\"alert alert-light border\" role=\"alert\">\n      {{ error() }}\n    </div>\n  } @else if (product(); as item) {\n    <div class=\"row g-4 align-items-start\">\n      <div class=\"col-md-5\">\n        <div class=\"card bg-white p-4 text-center\">\n          <img [src]=\"item.image\" [alt]=\"item.title\" class=\"detail-image img-fluid mx-auto\" />\n        </div>\n      </div>\n\n      <div class=\"col-md-7\">\n        <p class=\"text-muted text-uppercase small mb-1\">{{ item.category }}</p>\n        <h1 class=\"h3 mb-3\">{{ item.title }}</h1>\n        <p class=\"fs-4 fw-bold mb-3\">${{ item.price }}</p>\n        @if (item.rating) {\n          <p class=\"small text-muted mb-3\">\n            Rating: {{ item.rating.rate }} / 5 ({{ item.rating.count }} reviews)\n          </p>\n        }\n        <p class=\"text-muted mb-0\">{{ item.description }}</p>\n      </div>\n    </div>\n  }\n</div>\n",
+			styles: ["/* src/app/product-details/product-details.css */\n.detail-image {\n  max-height: 380px;\n  object-fit: contain;\n}\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_10__.ɵsetClassDebugInfo(ProductDetails, {
+		className: "ProductDetails",
+		filePath: "src/app/product-details/product-details.ts",
+		lineNumber: 12
+	});
+})();
+// src/app/product-details/product-details.spec.ts
+describe("ProductDetails", () => {
+	let component;
+	let fixture;
+	let httpMock;
+	beforeEach(async () => {
+		await __vite_ssr_import_4__.TestBed.configureTestingModule({
+			imports: [ProductDetails],
+			providers: [
+				(0,__vite_ssr_import_2__.provideHttpClient)(),
+				(0,__vite_ssr_import_3__.provideHttpClientTesting)(),
+				(0,__vite_ssr_import_5__.provideRouter)([]),
+				{
+					provide: __vite_ssr_import_5__.ActivatedRoute,
+					useValue: { paramMap: (0,__vite_ssr_import_6__.of)((0,__vite_ssr_import_5__.convertToParamMap)({ id: "1" })) }
+				}
+			]
+		}).compileComponents();
+		httpMock = __vite_ssr_import_4__.TestBed.inject((0,__vite_ssr_import_3__.HttpTestingController));
+		fixture = __vite_ssr_import_4__.TestBed.createComponent(ProductDetails);
+		component = fixture.componentInstance;
+		fixture.detectChanges();
+	});
+	it("should create and fetch product details", () => {
+		const req = httpMock.expectOne("https://fakestoreapi.com/products/1");
+		req.flush({
+			id: 1,
+			title: "Test Backpack",
+			price: 109.95,
+			description: "Durable everyday pack",
+			category: "men's clothing",
+			image: "https://example.com/img.png",
+			rating: {
+				rate: 4.5,
+				count: 120
+			}
+		});
+		expect(component).toBeTruthy();
+		expect(component.product()?.title).toBe("Test Backpack");
+	});
+});
+//# debugId=1618bc88-c29d-5029-b8a4-9a9d255bc497
+//# sourceMappingURL=spec-app-product-details-product-details.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL3Byb2R1Y3QtZGV0YWlscy9wcm9kdWN0LWRldGFpbHMuc3BlYy50cyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiIsIjEzIiwiMTQiLCIxNSJdLFtdLFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIiwiMTMiLCIxNCIsIjE1Il0se30sIi9jaHVuay00SVNUUjMyMy5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29tbW9uL2Zlc20yMDIyL2h0dHAubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb21tb24vZmVzbTIwMjIvaHR0cC10ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL3J4anMvZGlzdC9janMvaW5kZXguanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvcnhqcy1pbnRlcm9wLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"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","names":["\\u0275\\u0275elementStart","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275advance","\\u0275\\u0275textInterpolate1","\\u0275\\u0275textInterpolate2","\\u0275\\u0275element","\\u0275\\u0275conditionalCreate","\\u0275\\u0275property","\\u0275\\u0275textInterpolate","\\u0275\\u0275conditional","ActivatedRoute"],"ignoreList":[],"sources":["product-details.spec.ts","product-details.ts","product-details.html"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';\nimport { ComponentFixture, TestBed } from '@angular/core/testing';\nimport { ActivatedRoute, convertToParamMap, provideRouter } from '@angular/router';\nimport { of } from 'rxjs';\nimport { ProductDetails } from './product-details';\n\ndescribe('ProductDetails', () => {\n  let component: ProductDetails;\n  let fixture: ComponentFixture<ProductDetails>;\n  let httpMock: HttpTestingController;\n\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [ProductDetails],\n      providers: [\n        provideHttpClient(),\n        provideHttpClientTesting(),\n        provideRouter([]),\n        {\n          provide: ActivatedRoute,\n          useValue: {\n            paramMap: of(convertToParamMap({ id: '1' })),\n          },\n        },\n      ],\n    }).compileComponents();\n\n    httpMock = TestBed.inject(HttpTestingController);\n    fixture = TestBed.createComponent(ProductDetails);\n    component = fixture.componentInstance;\n    fixture.detectChanges();\n  });\n\n  it('should create and fetch product details', () => {\n    const req = httpMock.expectOne('https://fakestoreapi.com/products/1');\n    req.flush({\n      id: 1,\n      title: 'Test Backpack',\n      price: 109.95,\n      description: 'Durable everyday pack',\n      category: \"men's clothing\",\n      image: 'https://example.com/img.png',\n      rating: { rate: 4.5, count: 120 },\n    });\n\n    expect(component).toBeTruthy();\n    expect(component.product()?.title).toBe('Test Backpack');\n  });\n});\n","import { Component, DestroyRef, OnInit, inject, signal } from '@angular/core';\nimport { takeUntilDestroyed } from '@angular/core/rxjs-interop';\nimport { ActivatedRoute, RouterLink } from '@angular/router';\nimport { Api, ProductItem } from '../api';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-product-details',\n  styleUrl: './product-details.css',\n  templateUrl: './product-details.html',\n})\nexport class ProductDetails implements OnInit {\n  private readonly route = inject(ActivatedRoute);\n  private readonly apiService = inject(Api);\n  private readonly destroyRef = inject(DestroyRef);\n\n  product = signal<ProductItem | null>(null);\n  loading = signal<boolean>(true);\n  error = signal<string | null>(null);\n\n  ngOnInit() {\n    this.route.paramMap\n      .pipe(takeUntilDestroyed(this.destroyRef))\n      .subscribe((params) => {\n        const id = params.get('id');\n        if (!id) {\n          this.error.set('Product not found.');\n          this.loading.set(false);\n          return;\n        }\n        this.loadProduct(id);\n      });\n  }\n\n  private loadProduct(id: string) {\n    this.loading.set(true);\n    this.error.set(null);\n\n    this.apiService.getProductById(id).subscribe({\n      next: (item) => {\n        if (!item) {\n          this.error.set('Product not found.');\n          this.loading.set(false);\n          return;\n        }\n        this.product.set(item);\n        this.loading.set(false);\n      },\n      error: () => {\n        this.error.set('Unable to load product details.');\n        this.loading.set(false);\n      },\n    });\n  }\n}\n","<div class=\"container my-5\">\n  <a routerLink=\"/products\" class=\"btn btn-outline-dark btn-sm mb-4\">Back to Products</a>\n\n  @if (loading()) {\n    <p class=\"text-muted\">Loading product details...</p>\n  } @else if (error()) {\n    <div class=\"alert alert-light border\" role=\"alert\">\n      {{ error() }}\n    </div>\n  } @else if (product(); as item) {\n    <div class=\"row g-4 align-items-start\">\n      <div class=\"col-md-5\">\n        <div class=\"card bg-white p-4 text-center\">\n          <img [src]=\"item.image\" [alt]=\"item.title\" class=\"detail-image img-fluid mx-auto\" />\n        </div>\n      </div>\n\n      <div class=\"col-md-7\">\n        <p class=\"text-muted text-uppercase small mb-1\">{{ item.category }}</p>\n        <h1 class=\"h3 mb-3\">{{ item.title }}</h1>\n        <p class=\"fs-4 fw-bold mb-3\">${{ item.price }}</p>\n        @if (item.rating) {\n          <p class=\"small text-muted mb-3\">\n            Rating: {{ item.rating.rate }} / 5 ({{ item.rating.count }} reviews)\n          </p>\n        }\n        <p class=\"text-muted mb-0\">{{ item.description }}</p>\n      </div>\n    </div>\n  }\n</div>\n"],"file":"/src/app/product-details/product-details.spec.ts"}

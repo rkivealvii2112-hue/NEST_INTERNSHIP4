@@ -1,0 +1,103 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-4XKU34CQ.js", {"importedNames":["Footer"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-KDKODAVM.js", {"importedNames":["Navbar"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterOutlet"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+
+// src/app/app.spec.ts
+
+
+// src/app/app.ts
+
+
+
+var App = class _App {
+	title = (0,__vite_ssr_import_5__.signal)("ShopSphere", ...ngDevMode ? [{ debugName: "title" }] : 
+	/* istanbul ignore next */
+	[]);
+	static ɵfac = function App_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _App)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_7__.ɵɵdefineComponent({
+		type: _App,
+		selectors: [["app-root"]],
+		decls: 5,
+		vars: 0,
+		consts: [[
+			1,
+			"d-flex",
+			"flex-column",
+			"min-vh-100"
+		], [1, "flex-grow-1"]],
+		template: function App_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_7__.ɵɵelementStart(0, "div", 0);
+				__vite_ssr_import_7__.ɵɵelement(1, "app-navbar");
+				__vite_ssr_import_7__.ɵɵelementStart(2, "main", 1);
+				__vite_ssr_import_7__.ɵɵelement(3, "router-outlet");
+				__vite_ssr_import_7__.ɵɵelementEnd();
+				__vite_ssr_import_7__.ɵɵelement(4, "app-footer");
+				__vite_ssr_import_7__.ɵɵelementEnd();
+			}
+		},
+		dependencies: [
+			__vite_ssr_import_6__.RouterOutlet,
+			__vite_ssr_import_1__.Navbar,
+			__vite_ssr_import_0__.Footer
+		],
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_7__.ɵsetClassMetadata(App, [{
+		type: __vite_ssr_import_5__.Component,
+		args: [{
+			imports: [
+				__vite_ssr_import_6__.RouterOutlet,
+				__vite_ssr_import_1__.Navbar,
+				__vite_ssr_import_0__.Footer
+			],
+			selector: "app-root",
+			template: "<div class=\"d-flex flex-column min-vh-100\">\n  <app-navbar />\n  <main class=\"flex-grow-1\">\n    <router-outlet />\n  </main>\n  <app-footer />\n</div>\n",
+			styles: ["/* src/app/app.css */\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_7__.ɵsetClassDebugInfo(App, {
+		className: "App",
+		filePath: "src/app/app.ts",
+		lineNumber: 12
+	});
+})();
+// src/app/app.spec.ts
+describe("App", () => {
+	beforeEach(async () => {
+		await __vite_ssr_import_3__.TestBed.configureTestingModule({
+			imports: [App],
+			providers: [(0,__vite_ssr_import_4__.provideRouter)([])]
+		}).compileComponents();
+	});
+	it("should create the app", () => {
+		const fixture = __vite_ssr_import_3__.TestBed.createComponent(App);
+		const app = fixture.componentInstance;
+		expect(app).toBeTruthy();
+	});
+	it("should render navbar and footer", async () => {
+		const fixture = __vite_ssr_import_3__.TestBed.createComponent(App);
+		await fixture.whenStable();
+		const compiled = fixture.nativeElement;
+		expect(compiled.querySelector("app-navbar")).toBeTruthy();
+		expect(compiled.querySelector("app-footer")).toBeTruthy();
+	});
+});
+//# debugId=401ce17e-4742-5995-b41d-7c359ddc68c4
+//# sourceMappingURL=spec-app-app.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL2FwcC5zcGVjLnRzIix7InVybHMiOiI1IiwiaWRzIjoiNiJ9LFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIl0sW10sWyI3IiwiOCIsIjkiLCIxMCIsIjExIiwiMTIiXSx7fSwiL2NodW5rLTRYS1UzNENRLmpzIiwiL2NodW5rLUtES09EQVZNLmpzIiwiL2NodW5rLUNHWkJWNkJELmpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb3JlL2Zlc20yMDIyL3Rlc3RpbmcubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9yb3V0ZXIvZmVzbTIwMjIvcm91dGVyLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi9jb3JlLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;;AAAA;AACA;ACDA;AACA;;;;;;;;;;;;AAUM,IAAO,MAAP,MAAO,KAAG;CACK,QAAQ,iCAAO;;;;mCADvB,MAAG;CAAA;;QAAH;EAAG;EAAA;EAAA;EAAA;GAAA;GAAA;GAAA;GAAA;EAAA;EAAA;GAAA;ICXhB,sBAAAA,eAAA;IACE,sBAAAC,UAAA;IACA,sBAAAD,eAAA;IACE,sBAAAC,UAAA;IACF,sBAAAC,aAAA;IACA,sBAAAD,UAAA;IACF,sBAAAC,aAAA;;;;GDAY;GAAc;GAAQ;EAAM;EAAA;CAAA;;;4FAK3B,KAAG;QANf;;YACU;IAAC;IAAc;IAAQ;GAAM;GAAC,UAC7B;GAAU;GAAA;EAAA;;;;6FAIT,KAAG;EAAA;EAAA;EAAA;CAAA;AAAA;;ADPhB,SAAS,aAAa;CACpB,WAAW,YAAY;EACrB,MAAM,8BAAQ,uBAAuB;GACnC,SAAS,CAAC,GAAG;GACb,WAAW,CAAC,wCAAc,CAAC,CAAC,CAAC;EAC/B,CAAC,EAAE,kBAAkB;CACvB,CAAC;CAED,GAAG,+BAA+B;EAChC,MAAM,UAAU,8BAAQ,gBAAgB,GAAG;EAC3C,MAAM,MAAM,QAAQ;EACpB,OAAO,GAAG,EAAE,WAAW;CACzB,CAAC;CAED,GAAG,mCAAmC,YAAY;EAChD,MAAM,UAAU,8BAAQ,gBAAgB,GAAG;EAC3C,MAAM,QAAQ,WAAW;EACzB,MAAM,WAAW,QAAQ;EACzB,OAAO,SAAS,cAAc,YAAY,CAAC,EAAE,WAAW;EACxD,OAAO,SAAS,cAAc,YAAY,CAAC,EAAE,WAAW;CAC1D,CAAC;AACH,CAAC","names":["\\u0275\\u0275elementStart","\\u0275\\u0275element","\\u0275\\u0275elementEnd"],"ignoreList":[],"sources":["app.spec.ts","app.ts","app.html"],"sourcesContent":["import { TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { App } from './app';\n\ndescribe('App', () => {\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [App],\n      providers: [provideRouter([])],\n    }).compileComponents();\n  });\n\n  it('should create the app', () => {\n    const fixture = TestBed.createComponent(App);\n    const app = fixture.componentInstance;\n    expect(app).toBeTruthy();\n  });\n\n  it('should render navbar and footer', async () => {\n    const fixture = TestBed.createComponent(App);\n    await fixture.whenStable();\n    const compiled = fixture.nativeElement as HTMLElement;\n    expect(compiled.querySelector('app-navbar')).toBeTruthy();\n    expect(compiled.querySelector('app-footer')).toBeTruthy();\n  });\n});\n","import { Component, signal } from '@angular/core';\nimport { RouterOutlet } from '@angular/router';\nimport { Footer } from './footer/footer';\nimport { Navbar } from './navbar/navbar';\n\n@Component({\n  imports: [RouterOutlet, Navbar, Footer],\n  selector: 'app-root',\n  styleUrl: './app.css',\n  templateUrl: './app.html',\n})\nexport class App {\n  protected readonly title = signal('ShopSphere');\n}\n","<div class=\"d-flex flex-column min-vh-100\">\n  <app-navbar />\n  <main class=\"flex-grow-1\">\n    <router-outlet />\n  </main>\n  <app-footer />\n</div>\n"],"file":"/src/app/app.spec.ts"}

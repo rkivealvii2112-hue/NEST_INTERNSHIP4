@@ -1,0 +1,1 @@
+component -> single page component : whatever card that should be displayed there !

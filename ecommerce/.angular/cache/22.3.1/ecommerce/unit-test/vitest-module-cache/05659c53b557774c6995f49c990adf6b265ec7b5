@@ -1,0 +1,398 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+// src/app/about/about.spec.ts
+
+
+// src/app/about/about.ts
+
+
+
+var _forTrack0 = ($index, $item) => $item.label;
+var _forTrack1 = ($index, $item) => $item.title;
+function About_For_13_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_5__.ɵɵelementStart(0, "div", 9)(1, "div", 20)(2, "div", 21);
+		__vite_ssr_import_5__.ɵɵtext(3);
+		__vite_ssr_import_5__.ɵɵelementEnd();
+		__vite_ssr_import_5__.ɵɵelementStart(4, "div", 22);
+		__vite_ssr_import_5__.ɵɵtext(5);
+		__vite_ssr_import_5__.ɵɵelementEnd()()();
+	};
+	if (rf & 2) {
+		const stat_r1 = ctx.$implicit;
+		__vite_ssr_import_5__.ɵɵadvance(3);
+		__vite_ssr_import_5__.ɵɵtextInterpolate(stat_r1.value);
+		__vite_ssr_import_5__.ɵɵadvance(2);
+		__vite_ssr_import_5__.ɵɵtextInterpolate(stat_r1.label);
+	}
+}
+function About_For_30_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_5__.ɵɵelementStart(0, "div", 19)(1, "div", 23);
+		__vite_ssr_import_5__.ɵɵelement(2, "i", 24);
+		__vite_ssr_import_5__.ɵɵelementEnd();
+		__vite_ssr_import_5__.ɵɵelementStart(3, "div")(4, "h4", 25);
+		__vite_ssr_import_5__.ɵɵtext(5);
+		__vite_ssr_import_5__.ɵɵelementEnd();
+		__vite_ssr_import_5__.ɵɵelementStart(6, "p", 26);
+		__vite_ssr_import_5__.ɵɵtext(7);
+		__vite_ssr_import_5__.ɵɵelementEnd()()();
+	};
+	if (rf & 2) {
+		const value_r2 = ctx.$implicit;
+		__vite_ssr_import_5__.ɵɵadvance(2);
+		__vite_ssr_import_5__.ɵɵclassMap(value_r2.icon);
+		__vite_ssr_import_5__.ɵɵadvance(3);
+		__vite_ssr_import_5__.ɵɵtextInterpolate(value_r2.title);
+		__vite_ssr_import_5__.ɵɵadvance(2);
+		__vite_ssr_import_5__.ɵɵtextInterpolate(value_r2.description);
+	}
+}
+var About = class _About {
+	highlights = [
+		{
+			label: "Curated Products",
+			value: "20+"
+		},
+		{
+			label: "Happy Customers",
+			value: "10K+"
+		},
+		{
+			label: "Average Rating",
+			value: "4.8/5"
+		},
+		{
+			label: "Support Availability",
+			value: "24/7"
+		}
+	];
+	values = [
+		{
+			icon: "bi-gem",
+			title: "Quality Without Compromise",
+			description: "Every item in our catalog is vetted for durability, everyday practicality, and honest material value."
+		},
+		{
+			icon: "bi-lightning-charge",
+			title: "Streamlined Shopping",
+			description: "Clean product discovery, clear specifications, and transparent pricing with zero clutter."
+		},
+		{
+			icon: "bi-heart",
+			title: "Customer-First Care",
+			description: "From fast dispatch to 30-day hassle-free returns, our team stands behind every order."
+		}
+	];
+	static ɵfac = function About_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _About)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_5__.ɵɵdefineComponent({
+		type: _About,
+		selectors: [["app-about"]],
+		decls: 31,
+		vars: 0,
+		consts: [
+			[
+				1,
+				"about-hero",
+				"bg-dark",
+				"text-white",
+				"py-5"
+			],
+			[
+				1,
+				"container",
+				"py-4"
+			],
+			[
+				1,
+				"row",
+				"align-items-center",
+				"g-4"
+			],
+			[1, "col-lg-8"],
+			[
+				1,
+				"badge",
+				"bg-warning",
+				"text-dark",
+				"text-uppercase",
+				"fw-semibold",
+				"px-3",
+				"py-2",
+				"mb-3"
+			],
+			[
+				1,
+				"display-5",
+				"fw-bold",
+				"mb-3"
+			],
+			[
+				1,
+				"lead",
+				"text-white-50",
+				"mb-0"
+			],
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				1,
+				"row",
+				"g-3",
+				"mb-5"
+			],
+			[
+				1,
+				"col-6",
+				"col-md-3"
+			],
+			[
+				1,
+				"row",
+				"align-items-center",
+				"g-5",
+				"mb-5"
+			],
+			[1, "col-lg-6"],
+			[
+				1,
+				"h3",
+				"fw-bold",
+				"mb-3"
+			],
+			[1, "text-muted"],
+			[
+				1,
+				"text-muted",
+				"mb-4"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"btn",
+				"btn-dark",
+				"px-4"
+			],
+			[
+				1,
+				"bg-light",
+				"rounded-4",
+				"p-4",
+				"p-md-5",
+				"border"
+			],
+			[
+				1,
+				"h5",
+				"fw-bold",
+				"mb-3"
+			],
+			[
+				1,
+				"d-flex",
+				"flex-column",
+				"gap-4"
+			],
+			[
+				1,
+				"d-flex",
+				"gap-3"
+			],
+			[
+				1,
+				"card",
+				"border-0",
+				"shadow-sm",
+				"text-center",
+				"p-4",
+				"h-100"
+			],
+			[
+				1,
+				"display-6",
+				"fw-bold",
+				"text-dark"
+			],
+			[
+				1,
+				"text-muted",
+				"small",
+				"mt-1"
+			],
+			[
+				1,
+				"value-icon",
+				"flex-shrink-0"
+			],
+			[1, "bi"],
+			[
+				1,
+				"h6",
+				"fw-bold",
+				"mb-1"
+			],
+			[
+				1,
+				"text-muted",
+				"small",
+				"mb-0"
+			]
+		],
+		template: function About_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_5__.ɵɵelementStart(0, "section", 0)(1, "div", 1)(2, "div", 2)(3, "div", 3)(4, "span", 4);
+				__vite_ssr_import_5__.ɵɵtext(5, " About ShopSphere ");
+				__vite_ssr_import_5__.ɵɵelementEnd();
+				__vite_ssr_import_5__.ɵɵelementStart(6, "h1", 5);
+				__vite_ssr_import_5__.ɵɵtext(7, "Everyday Essentials, Curated With Intention");
+				__vite_ssr_import_5__.ɵɵelementEnd();
+				__vite_ssr_import_5__.ɵɵelementStart(8, "p", 6);
+				__vite_ssr_import_5__.ɵɵtext(9, " We started ShopSphere with a simple idea: online shopping should feel calm, clear, and dependable—bringing together apparel, jewelry, and tech in one thoughtful storefront. ");
+				__vite_ssr_import_5__.ɵɵelementEnd()()()()();
+				__vite_ssr_import_5__.ɵɵelementStart(10, "section", 7)(11, "div", 8);
+				__vite_ssr_import_5__.ɵɵrepeaterCreate(12, About_For_13_Template, 6, 2, "div", 9, _forTrack0);
+				__vite_ssr_import_5__.ɵɵelementEnd();
+				__vite_ssr_import_5__.ɵɵelementStart(14, "div", 10)(15, "div", 11)(16, "h2", 12);
+				__vite_ssr_import_5__.ɵɵtext(17, "Our Story");
+				__vite_ssr_import_5__.ɵɵelementEnd();
+				__vite_ssr_import_5__.ɵɵelementStart(18, "p", 13);
+				__vite_ssr_import_5__.ɵɵtext(19, " Instead of overwhelming shoppers with endless lookalike listings, ShopSphere focuses on a concise catalog of practical, well-reviewed products across four core categories: men's clothing, women's clothing, electronics, and jewelry. ");
+				__vite_ssr_import_5__.ɵɵelementEnd();
+				__vite_ssr_import_5__.ɵɵelementStart(20, "p", 14);
+				__vite_ssr_import_5__.ɵɵtext(21, " Whether you are upgrading your desk setup or picking out a classic everyday piece, each product page gives you clear details, verified ratings, and straightforward pricing. ");
+				__vite_ssr_import_5__.ɵɵelementEnd();
+				__vite_ssr_import_5__.ɵɵelementStart(22, "a", 15);
+				__vite_ssr_import_5__.ɵɵtext(23, "Explore Our Products");
+				__vite_ssr_import_5__.ɵɵelementEnd()();
+				__vite_ssr_import_5__.ɵɵelementStart(24, "div", 11)(25, "div", 16)(26, "h3", 17);
+				__vite_ssr_import_5__.ɵɵtext(27, "What We Stand For");
+				__vite_ssr_import_5__.ɵɵelementEnd();
+				__vite_ssr_import_5__.ɵɵelementStart(28, "div", 18);
+				__vite_ssr_import_5__.ɵɵrepeaterCreate(29, About_For_30_Template, 8, 4, "div", 19, _forTrack1);
+				__vite_ssr_import_5__.ɵɵelementEnd()()()()();
+			};
+			if (rf & 2) {
+				__vite_ssr_import_5__.ɵɵadvance(12);
+				__vite_ssr_import_5__.ɵɵrepeater(ctx.highlights);
+				__vite_ssr_import_5__.ɵɵadvance(17);
+				__vite_ssr_import_5__.ɵɵrepeater(ctx.values);
+			}
+		},
+		dependencies: [__vite_ssr_import_4__.RouterLink],
+		styles: ["\n.value-icon[_ngcontent-%COMP%] {\n  width: 44px;\n  height: 44px;\n  border-radius: 12px;\n  background-color: #212529;\n  color: #ffc107;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 1.2rem;\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_5__.ɵsetClassMetadata(About, [{
+		type: __vite_ssr_import_3__.Component,
+		args: [{
+			imports: [__vite_ssr_import_4__.RouterLink],
+			selector: "app-about",
+			template: `<section class="about-hero bg-dark text-white py-5">
+  <div class="container py-4">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <span class="badge bg-warning text-dark text-uppercase fw-semibold px-3 py-2 mb-3">
+          About ShopSphere
+        </span>
+        <h1 class="display-5 fw-bold mb-3">Everyday Essentials, Curated With Intention</h1>
+        <p class="lead text-white-50 mb-0">
+          We started ShopSphere with a simple idea: online shopping should feel calm, clear, and
+          dependable\u2014bringing together apparel, jewelry, and tech in one thoughtful storefront.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="row g-3 mb-5">
+    @for (stat of highlights; track stat.label) {
+      <div class="col-6 col-md-3">
+        <div class="card border-0 shadow-sm text-center p-4 h-100">
+          <div class="display-6 fw-bold text-dark">{{ stat.value }}</div>
+          <div class="text-muted small mt-1">{{ stat.label }}</div>
+        </div>
+      </div>
+    }
+  </div>
+
+  <div class="row align-items-center g-5 mb-5">
+    <div class="col-lg-6">
+      <h2 class="h3 fw-bold mb-3">Our Story</h2>
+      <p class="text-muted">
+        Instead of overwhelming shoppers with endless lookalike listings, ShopSphere focuses on a
+        concise catalog of practical, well-reviewed products across four core categories: men's
+        clothing, women's clothing, electronics, and jewelry.
+      </p>
+      <p class="text-muted mb-4">
+        Whether you are upgrading your desk setup or picking out a classic everyday piece, each
+        product page gives you clear details, verified ratings, and straightforward pricing.
+      </p>
+      <a routerLink="/products" class="btn btn-dark px-4">Explore Our Products</a>
+    </div>
+    <div class="col-lg-6">
+      <div class="bg-light rounded-4 p-4 p-md-5 border">
+        <h3 class="h5 fw-bold mb-3">What We Stand For</h3>
+        <div class="d-flex flex-column gap-4">
+          @for (value of values; track value.title) {
+            <div class="d-flex gap-3">
+              <div class="value-icon flex-shrink-0">
+                <i class="bi" [class]="value.icon"></i>
+              </div>
+              <div>
+                <h4 class="h6 fw-bold mb-1">{{ value.title }}</h4>
+                <p class="text-muted small mb-0">{{ value.description }}</p>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+`,
+			styles: ["/* src/app/about/about.css */\n.value-icon {\n  width: 44px;\n  height: 44px;\n  border-radius: 12px;\n  background-color: #212529;\n  color: #ffc107;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 1.2rem;\n}\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_5__.ɵsetClassDebugInfo(About, {
+		className: "About",
+		filePath: "src/app/about/about.ts",
+		lineNumber: 10
+	});
+})();
+// src/app/about/about.spec.ts
+describe("About", () => {
+	let component;
+	let fixture;
+	beforeEach(async () => {
+		await __vite_ssr_import_1__.TestBed.configureTestingModule({
+			imports: [About],
+			providers: [(0,__vite_ssr_import_2__.provideRouter)([])]
+		}).compileComponents();
+		fixture = __vite_ssr_import_1__.TestBed.createComponent(About);
+		component = fixture.componentInstance;
+		await fixture.whenStable();
+	});
+	it("should create", () => {
+		expect(component).toBeTruthy();
+	});
+});
+//# debugId=bc3406ae-e632-5c07-b8d7-d540159fbd7e
+//# sourceMappingURL=spec-app-about-about.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL2Fib3V0L2Fib3V0LnNwZWMudHMiLHsidXJscyI6IjUiLCJpZHMiOiI2In0sWyI3IiwiOCIsIjkiLCIxMCJdLFtdLFsiNyIsIjgiLCI5IiwiMTAiXSx7fSwiL2NodW5rLUNHWkJWNkJELmpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb3JlL2Zlc20yMDIyL3Rlc3RpbmcubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9yb3V0ZXIvZmVzbTIwMjIvcm91dGVyLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi9jb3JlLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;AACA;ACDA;AACA;;;;;;;;;;;;;;ECmBM,sBAAAA,eAAA,aAA4B,cACiC;EAChB,sBAAAC,OAAA;EAAgB,sBAAAC,aAAA;EACzD,sBAAAF,eAAA;EAAmC,sBAAAC,OAAA;EAAgB,sBAAAC,aAAA,EAAM,EACrD;;;;EAFqC,sBAAAC,UAAA;EAAA,sBAAAC,kBAAA;EACN,sBAAAD,UAAA;EAAA,sBAAAC,kBAAA;;;;;EAyBjC,sBAAAJ,eAAA,cAA0B;EAEtB,sBAAAK,UAAA;EACF,sBAAAH,aAAA;EACA,sBAAAF,eAAA,UAAK;EACyB,sBAAAC,OAAA;EAAiB,sBAAAC,aAAA;EAC7C,sBAAAF,eAAA;EAAiC,sBAAAC,OAAA;EAAuB,sBAAAC,aAAA,EAAI,EACxD;;;;EALU,sBAAAC,UAAA;EAAA,sBAAAG,WAAA;EAGc,sBAAAH,UAAA;EAAA,sBAAAC,kBAAA;EACK,sBAAAD,UAAA;EAAA,sBAAAC,kBAAA;;;AD7C3C,IAAO,QAAP,MAAO,OAAK;CACP,aAAa;EACpB;GAAE,OAAO;GAAoB,OAAO;EAAK;EACzC;GAAE,OAAO;GAAmB,OAAO;EAAM;EACzC;GAAE,OAAO;GAAkB,OAAO;EAAO;EACzC;GAAE,OAAO;GAAwB,OAAO;EAAM;;CAGvC,SAAS;EAChB;GACE,MAAM;GACN,OAAO;GACP,aACE;;EAEJ;GACE,MAAM;GACN,OAAO;GACP,aACE;;EAEJ;GACE,MAAM;GACN,OAAO;GACP,aACE;;;;mCAzBK,QAAK;CAAA;;QAAL;EAAK;EAAA;EAAA;EAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;EAAA;EAAA;GAAA;ICTlB,sBAAAJ,eAAA,iBAAoD,aACtB,aACc,aAChB;IAElB,sBAAAC,OAAA;IACF,sBAAAC,aAAA;IACA,sBAAAF,eAAA;IAAmC,sBAAAC,OAAA;IAA2C,sBAAAC,aAAA;IAC9E,sBAAAF,eAAA;IACE,sBAAAC,OAAA;IAEF,sBAAAC,aAAA,EAAI,EACA,EACF,EACF;IAGR,sBAAAF,eAAA,kBAAgC;IAE5B,sBAAAO,iBAAA;IAQF,sBAAAL,aAAA;IAEA,sBAAAF,eAAA,eAA6C,eACrB;IACQ,sBAAAC,OAAA;IAAS,sBAAAC,aAAA;IACrC,sBAAAF,eAAA;IACE,sBAAAC,OAAA;IAGF,sBAAAC,aAAA;IACA,sBAAAF,eAAA;IACE,sBAAAC,OAAA;IAEF,sBAAAC,aAAA;IACA,sBAAAF,eAAA;IAAoD,sBAAAC,OAAA;IAAoB,sBAAAC,aAAA,EAAI;IAE9E,sBAAAF,eAAA,eAAsB,eAC8B;IACpB,sBAAAC,OAAA;IAAiB,sBAAAC,aAAA;IAC7C,sBAAAF,eAAA;IACE,sBAAAO,iBAAA;IAWF,sBAAAL,aAAA,EAAM,EACF,EACF,EACF;;;IA1CJ,sBAAAC,UAAA;IAAA,sBAAAK,WAAA;IA4BM,sBAAAL,UAAA;IAAA,sBAAAK,WAAA;;;iBD3CE,gCAAU;EAAA;CAAA;;;4FAKT,OAAK;QANjB;;YACU,CAAC,gCAAU;GAAC,UACX;GAAW;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;GAAA;EAAA;;;;6FAIV,OAAK;EAAA;EAAA;EAAA;CAAA;AAAA;;ADLlB,SAAS,eAAe;CACtB,IAAI;CACJ,IAAI;CAEJ,WAAW,YAAY;EACrB,MAAM,8BAAQ,uBAAuB;GACnC,SAAS,CAAC,KAAK;GACf,WAAW,CAAC,wCAAc,CAAC,CAAC,CAAC;EAC/B,CAAC,EAAE,kBAAkB;EAErB,UAAU,8BAAQ,gBAAgB,KAAK;EACvC,YAAY,QAAQ;EACpB,MAAM,QAAQ,WAAW;CAC3B,CAAC;CAED,GAAG,uBAAuB;EACxB,OAAO,SAAS,EAAE,WAAW;CAC/B,CAAC;AACH,CAAC","names":["\\u0275\\u0275elementStart","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275advance","\\u0275\\u0275textInterpolate","\\u0275\\u0275element","\\u0275\\u0275classMap","\\u0275\\u0275repeaterCreate","\\u0275\\u0275repeater"],"ignoreList":[],"sources":["about.spec.ts","about.ts","about.html"],"sourcesContent":["import { ComponentFixture, TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { About } from './about';\n\ndescribe('About', () => {\n  let component: About;\n  let fixture: ComponentFixture<About>;\n\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [About],\n      providers: [provideRouter([])],\n    }).compileComponents();\n\n    fixture = TestBed.createComponent(About);\n    component = fixture.componentInstance;\n    await fixture.whenStable();\n  });\n\n  it('should create', () => {\n    expect(component).toBeTruthy();\n  });\n});\n","import { Component } from '@angular/core';\nimport { RouterLink } from '@angular/router';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-about',\n  styleUrl: './about.css',\n  templateUrl: './about.html',\n})\nexport class About {\n  readonly highlights = [\n    { label: 'Curated Products', value: '20+' },\n    { label: 'Happy Customers', value: '10K+' },\n    { label: 'Average Rating', value: '4.8/5' },\n    { label: 'Support Availability', value: '24/7' },\n  ];\n\n  readonly values = [\n    {\n      icon: 'bi-gem',\n      title: 'Quality Without Compromise',\n      description:\n        'Every item in our catalog is vetted for durability, everyday practicality, and honest material value.',\n    },\n    {\n      icon: 'bi-lightning-charge',\n      title: 'Streamlined Shopping',\n      description:\n        'Clean product discovery, clear specifications, and transparent pricing with zero clutter.',\n    },\n    {\n      icon: 'bi-heart',\n      title: 'Customer-First Care',\n      description:\n        'From fast dispatch to 30-day hassle-free returns, our team stands behind every order.',\n    },\n  ];\n}\n","<section class=\"about-hero bg-dark text-white py-5\">\n  <div class=\"container py-4\">\n    <div class=\"row align-items-center g-4\">\n      <div class=\"col-lg-8\">\n        <span class=\"badge bg-warning text-dark text-uppercase fw-semibold px-3 py-2 mb-3\">\n          About ShopSphere\n        </span>\n        <h1 class=\"display-5 fw-bold mb-3\">Everyday Essentials, Curated With Intention</h1>\n        <p class=\"lead text-white-50 mb-0\">\n          We started ShopSphere with a simple idea: online shopping should feel calm, clear, and\n          dependable—bringing together apparel, jewelry, and tech in one thoughtful storefront.\n        </p>\n      </div>\n    </div>\n  </div>\n</section>\n\n<section class=\"container my-5\">\n  <div class=\"row g-3 mb-5\">\n    @for (stat of highlights; track stat.label) {\n      <div class=\"col-6 col-md-3\">\n        <div class=\"card border-0 shadow-sm text-center p-4 h-100\">\n          <div class=\"display-6 fw-bold text-dark\">{{ stat.value }}</div>\n          <div class=\"text-muted small mt-1\">{{ stat.label }}</div>\n        </div>\n      </div>\n    }\n  </div>\n\n  <div class=\"row align-items-center g-5 mb-5\">\n    <div class=\"col-lg-6\">\n      <h2 class=\"h3 fw-bold mb-3\">Our Story</h2>\n      <p class=\"text-muted\">\n        Instead of overwhelming shoppers with endless lookalike listings, ShopSphere focuses on a\n        concise catalog of practical, well-reviewed products across four core categories: men's\n        clothing, women's clothing, electronics, and jewelry.\n      </p>\n      <p class=\"text-muted mb-4\">\n        Whether you are upgrading your desk setup or picking out a classic everyday piece, each\n        product page gives you clear details, verified ratings, and straightforward pricing.\n      </p>\n      <a routerLink=\"/products\" class=\"btn btn-dark px-4\">Explore Our Products</a>\n    </div>\n    <div class=\"col-lg-6\">\n      <div class=\"bg-light rounded-4 p-4 p-md-5 border\">\n        <h3 class=\"h5 fw-bold mb-3\">What We Stand For</h3>\n        <div class=\"d-flex flex-column gap-4\">\n          @for (value of values; track value.title) {\n            <div class=\"d-flex gap-3\">\n              <div class=\"value-icon flex-shrink-0\">\n                <i class=\"bi\" [class]=\"value.icon\"></i>\n              </div>\n              <div>\n                <h4 class=\"h6 fw-bold mb-1\">{{ value.title }}</h4>\n                <p class=\"text-muted small mb-0\">{{ value.description }}</p>\n              </div>\n            </div>\n          }\n        </div>\n      </div>\n    </div>\n  </div>\n</section>\n"],"file":"/src/app/about/about.spec.ts"}

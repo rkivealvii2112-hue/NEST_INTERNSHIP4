@@ -1,0 +1,96 @@
+<section aria-label="Home carousel">
+  <div id="heroCarousel" class="carousel slide carousel-dark bg-white border-bottom" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      @for (slide of slides; track slide.id) {
+        <button
+          type="button"
+          data-bs-target="#heroCarousel"
+          [attr.data-bs-slide-to]="slide.id"
+          [class.active]="slide.id === 0"
+          [attr.aria-current]="slide.id === 0 ? 'true' : null"
+          [attr.aria-label]="'Slide ' + (slide.id + 1)"
+        ></button>
+      }
+    </div>
+
+    <div class="carousel-inner">
+      @for (slide of slides; track slide.id) {
+        <div class="carousel-item" [class.active]="slide.id === 0">
+          <div class="hero-slide d-flex align-items-center justify-content-center text-center px-4">
+            <div class="container py-5">
+              <h1 class="h2 fw-normal text-dark mb-2">{{ slide.title }}</h1>
+              <p class="text-muted mb-4">{{ slide.subtitle }}</p>
+              <a [routerLink]="slide.ctaLink" class="btn btn-outline-dark">
+                {{ slide.ctaLabel }}
+              </a>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#heroCarousel"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#heroCarousel"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="h4 fw-normal mb-0 text-dark">Featured Products</h2>
+    <a routerLink="/products" class="btn btn-outline-dark btn-sm">View All</a>
+  </div>
+
+  @if (loading()) {
+    <div class="text-center py-4">
+      <div class="spinner-border text-secondary" role="status">
+        <span class="visually-hidden">Loading featured products...</span>
+      </div>
+    </div>
+  } @else if (featuredProducts().length > 0) {
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+      @for (item of featuredProducts(); track item.id) {
+        <div class="col">
+          <div class="card h-100 bg-white">
+            <img [src]="item.image" class="card-img-top p-3" [alt]="item.title" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fs-6 fw-normal">
+                <a [routerLink]="['/products', item.id]" class="text-dark text-decoration-none">
+                  {{ item.title }}
+                </a>
+              </h5>
+              <div class="mt-auto pt-2">
+                <p class="fw-bold mb-2 text-dark">${{ item.price }}</p>
+                <a
+                  [routerLink]="['/products', item.id]"
+                  class="btn btn-outline-dark btn-sm w-100"
+                >
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  } @else {
+    <div class="border bg-white p-4 text-center text-muted">
+      Visit the <a routerLink="/products" class="text-dark">Products</a> page to browse all items.
+    </div>
+  }
+</section>

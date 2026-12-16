@@ -1,0 +1,53 @@
+__vite_ssr_exportName__("Navbar", () => { try { return Navbar } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink","RouterLinkActive"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+// src/app/navbar/navbar.ts
+
+
+
+var _c0 = () => ({ exact: true });
+var Navbar = class _Navbar {
+  static \u0275fac = function Navbar_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Navbar)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_2__.\u0275\u0275defineComponent({ type: _Navbar, selectors: [["app-navbar"]], decls: 17, vars: 2, consts: [[1, "navbar", "navbar-expand-lg", "navbar-light", "bg-light", "border-bottom"], [1, "container"], ["routerLink", "/", 1, "navbar-brand", "fw-semibold"], ["type", "button", "data-bs-toggle", "collapse", "data-bs-target", "#mainNavbar", "aria-controls", "mainNavbar", "aria-expanded", "false", "aria-label", "Toggle navigation", 1, "navbar-toggler"], [1, "navbar-toggler-icon"], ["id", "mainNavbar", 1, "collapse", "navbar-collapse"], [1, "navbar-nav", "ms-auto", "mb-2", "mb-lg-0"], [1, "nav-item"], ["routerLink", "/", "routerLinkActive", "active", 1, "nav-link", 3, "routerLinkActiveOptions"], ["routerLink", "/products", "routerLinkActive", "active", 1, "nav-link"], ["routerLink", "/about", "routerLinkActive", "active", 1, "nav-link"]], template: function Navbar_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_2__.\u0275\u0275elementStart(0, "nav", 0)(1, "div", 1)(2, "a", 2);
+      __vite_ssr_import_2__.\u0275\u0275text(3, "ShopSphere");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(4, "button", 3);
+      __vite_ssr_import_2__.\u0275\u0275element(5, "span", 4);
+      __vite_ssr_import_2__.\u0275\u0275elementEnd();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(6, "div", 5)(7, "ul", 6)(8, "li", 7)(9, "a", 8);
+      __vite_ssr_import_2__.\u0275\u0275text(10, " Home ");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(11, "li", 7)(12, "a", 9);
+      __vite_ssr_import_2__.\u0275\u0275text(13, " Products ");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(14, "li", 7)(15, "a", 10);
+      __vite_ssr_import_2__.\u0275\u0275text(16, " About Us ");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd()()()()()();
+    };
+    if (rf & 2) {
+      __vite_ssr_import_2__.\u0275\u0275advance(9);
+      __vite_ssr_import_2__.\u0275\u0275property("routerLinkActiveOptions", __vite_ssr_import_2__.\u0275\u0275pureFunction0(1, _c0));
+    }
+  }, dependencies: [__vite_ssr_import_1__.RouterLink, __vite_ssr_import_1__.RouterLinkActive], styles: ["\n.nav-link.active[_ngcontent-%COMP%] {\n  font-weight: 600;\n  text-decoration: underline;\n}"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_2__.\u0275setClassMetadata(Navbar, [{
+    type: __vite_ssr_import_0__.Component,
+    args: [{ imports: [__vite_ssr_import_1__.RouterLink, __vite_ssr_import_1__.RouterLinkActive], selector: "app-navbar", template: '<nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">\n  <div class="container">\n    <a class="navbar-brand fw-semibold" routerLink="/">ShopSphere</a>\n\n    <button\n      class="navbar-toggler"\n      type="button"\n      data-bs-toggle="collapse"\n      data-bs-target="#mainNavbar"\n      aria-controls="mainNavbar"\n      aria-expanded="false"\n      aria-label="Toggle navigation"\n    >\n      <span class="navbar-toggler-icon"></span>\n    </button>\n\n    <div class="collapse navbar-collapse" id="mainNavbar">\n      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">\n        <li class="nav-item">\n          <a\n            class="nav-link"\n            routerLink="/"\n            routerLinkActive="active"\n            [routerLinkActiveOptions]="{ exact: true }"\n          >\n            Home\n          </a>\n        </li>\n        <li class="nav-item">\n          <a class="nav-link" routerLink="/products" routerLinkActive="active">\n            Products\n          </a>\n        </li>\n        <li class="nav-item">\n          <a class="nav-link" routerLink="/about" routerLinkActive="active">\n            About Us\n          </a>\n        </li>\n      </ul>\n    </div>\n  </div>\n</nav>\n', styles: ["/* src/app/navbar/navbar.css */\n.nav-link.active {\n  font-weight: 600;\n  text-decoration: underline;\n}\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_2__.\u0275setClassDebugInfo(Navbar, { className: "Navbar", filePath: "src/app/navbar/navbar.ts", lineNumber: 10 });
+})();
+
+
+//# debugId=5106b04c-3caa-5a3e-89d7-381705f44023
+//# sourceMappingURL=chunk-VNI4EWCA.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9jaHVuay1WTkk0RVdDQS5qcyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4Il0sW10sWyI3IiwiOCJdLHt9LCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL3JvdXRlci9mZXNtMjAyMi9yb3V0ZXIubWpzIl0=
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;AACA;;;;;;;AAQM,IAAO,SAAP,MAAO,QAAM;;qCAAN,SAAM;EAAA;+FAAN,SAAM;AAAA;ACTnB,kEAAyE,aAChD;AAC8B;AAAU;AAE7D;AASE;AACF;AAEA,kEAAsD,YACR,YACrB;AAOjB;AACF,qDAAI;AAEN,kEAAqB;AAEjB;AACF,qDAAI;AAEN,kEAAqB;AAEjB;AACF,qDAAI,EACD,EACF,EACD,EACF;;;AAjBI;AAAA;;oBDnBA,kCAAY,sCAAgB;;;kGAK3B,QAAM;UANlB;sBACU,CAAC,kCAAY,sCAAgB,GAAC,UAC7B,cAAY;;;;mGAIX,QAAM;AAAA","names":[],"ignoreList":[],"sources":["src/app/navbar/navbar.ts","src/app/navbar/navbar.html"],"sourcesContent":["import { Component } from '@angular/core';\nimport { RouterLink, RouterLinkActive } from '@angular/router';\n\n@Component({\n  imports: [RouterLink, RouterLinkActive],\n  selector: 'app-navbar',\n  styleUrl: './navbar.css',\n  templateUrl: './navbar.html',\n})\nexport class Navbar {}\n","<nav class=\"navbar navbar-expand-lg navbar-light bg-light border-bottom\">\n  <div class=\"container\">\n    <a class=\"navbar-brand fw-semibold\" routerLink=\"/\">ShopSphere</a>\n\n    <button\n      class=\"navbar-toggler\"\n      type=\"button\"\n      data-bs-toggle=\"collapse\"\n      data-bs-target=\"#mainNavbar\"\n      aria-controls=\"mainNavbar\"\n      aria-expanded=\"false\"\n      aria-label=\"Toggle navigation\"\n    >\n      <span class=\"navbar-toggler-icon\"></span>\n    </button>\n\n    <div class=\"collapse navbar-collapse\" id=\"mainNavbar\">\n      <ul class=\"navbar-nav ms-auto mb-2 mb-lg-0\">\n        <li class=\"nav-item\">\n          <a\n            class=\"nav-link\"\n            routerLink=\"/\"\n            routerLinkActive=\"active\"\n            [routerLinkActiveOptions]=\"{ exact: true }\"\n          >\n            Home\n          </a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/products\" routerLinkActive=\"active\">\n            Products\n          </a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/about\" routerLinkActive=\"active\">\n            About Us\n          </a>\n        </li>\n      </ul>\n    </div>\n  </div>\n</nav>\n"],"file":"/chunk-VNI4EWCA.js"}

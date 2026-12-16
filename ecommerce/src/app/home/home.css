@@ -1,0 +1,8 @@
+.hero-slide {
+  min-height: 320px;
+}
+
+.card-img-top {
+  height: 190px;
+  object-fit: contain;
+}

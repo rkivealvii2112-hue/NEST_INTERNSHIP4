@@ -1,0 +1,570 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-4ISTR323.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["provideHttpClientTesting"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/home/home.spec.ts
+
+
+
+
+// src/app/home/home.ts
+
+
+
+var _c0 = (a0) => ["/products", a0];
+var _forTrack0 = ($index, $item) => $item.id;
+function Home_For_4_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelement(0, "button", 18);
+	};
+	if (rf & 2) {
+		const slide_r1 = ctx.$implicit;
+		__vite_ssr_import_8__.ɵɵclassProp("active", slide_r1.id === 0);
+		__vite_ssr_import_8__.ɵɵattribute("data-bs-slide-to", slide_r1.id)("aria-current", slide_r1.id === 0 ? "true" : null)("aria-label", "Slide " + (slide_r1.id + 1));
+	}
+}
+function Home_For_7_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 19)(1, "div", 20)(2, "div", 21)(3, "h1", 22);
+		__vite_ssr_import_8__.ɵɵtext(4);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(5, "p", 23);
+		__vite_ssr_import_8__.ɵɵtext(6);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(7, "a", 24);
+		__vite_ssr_import_8__.ɵɵtext(8);
+		__vite_ssr_import_8__.ɵɵelementEnd()()()();
+	};
+	if (rf & 2) {
+		const slide_r2 = ctx.$implicit;
+		__vite_ssr_import_8__.ɵɵclassProp("active", slide_r2.id === 0);
+		__vite_ssr_import_8__.ɵɵadvance(4);
+		__vite_ssr_import_8__.ɵɵtextInterpolate(slide_r2.title);
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵtextInterpolate(slide_r2.subtitle);
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", slide_r2.ctaLink);
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", slide_r2.ctaLabel, " ");
+	}
+}
+function Home_Conditional_22_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 15)(1, "div", 25)(2, "span", 8);
+		__vite_ssr_import_8__.ɵɵtext(3, "Loading featured products...");
+		__vite_ssr_import_8__.ɵɵelementEnd()()();
+	}
+}
+function Home_Conditional_23_For_2_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 26)(1, "div", 27);
+		__vite_ssr_import_8__.ɵɵelement(2, "img", 28);
+		__vite_ssr_import_8__.ɵɵelementStart(3, "div", 29)(4, "h5", 30)(5, "a", 31);
+		__vite_ssr_import_8__.ɵɵtext(6);
+		__vite_ssr_import_8__.ɵɵelementEnd()();
+		__vite_ssr_import_8__.ɵɵelementStart(7, "div", 32)(8, "p", 33);
+		__vite_ssr_import_8__.ɵɵtext(9);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(10, "a", 34);
+		__vite_ssr_import_8__.ɵɵtext(11, " View Details ");
+		__vite_ssr_import_8__.ɵɵelementEnd()()()()();
+	};
+	if (rf & 2) {
+		const item_r3 = ctx.$implicit;
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵproperty("src", item_r3.image)("alt", item_r3.title);
+		__vite_ssr_import_8__.ɵɵadvance(3);
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", __vite_ssr_import_8__.ɵɵpureFunction1(6, _c0, item_r3.id));
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", item_r3.title, " ");
+		__vite_ssr_import_8__.ɵɵadvance(3);
+		__vite_ssr_import_8__.ɵɵtextInterpolate1("$", item_r3.price);
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", __vite_ssr_import_8__.ɵɵpureFunction1(8, _c0, item_r3.id));
+	}
+}
+function Home_Conditional_23_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 16);
+		__vite_ssr_import_8__.ɵɵrepeaterCreate(1, Home_Conditional_23_For_2_Template, 12, 10, "div", 26, _forTrack0);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+	};
+	if (rf & 2) {
+		const ctx_r3 = __vite_ssr_import_8__.ɵɵnextContext();
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵrepeater(ctx_r3.featuredProducts());
+	}
+}
+function Home_Conditional_24_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 17);
+		__vite_ssr_import_8__.ɵɵtext(1, " Visit the ");
+		__vite_ssr_import_8__.ɵɵelementStart(2, "a", 35);
+		__vite_ssr_import_8__.ɵɵtext(3, "Products");
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵtext(4, " page to browse all items. ");
+		__vite_ssr_import_8__.ɵɵelementEnd();
+	}
+}
+var Home = class _Home {
+	constructor(apiService) {
+		this.apiService = apiService;
+	}
+	apiService;
+	slides = [
+		{
+			id: 0,
+			title: "Welcome to ShopSphere",
+			subtitle: "Simple everyday products across apparel, jewelry, and electronics.",
+			ctaLabel: "Browse Products",
+			ctaLink: "/products"
+		},
+		{
+			id: 1,
+			title: "Curated Essentials",
+			subtitle: "Clear pricing and straightforward details for every item.",
+			ctaLabel: "View Catalog",
+			ctaLink: "/products"
+		},
+		{
+			id: 2,
+			title: "About Our Store",
+			subtitle: "Learn more about how we select and deliver our products.",
+			ctaLabel: "About Us",
+			ctaLink: "/about"
+		}
+	];
+	featuredProducts = (0,__vite_ssr_import_6__.signal)([], ...ngDevMode ? [{ debugName: "featuredProducts" }] : 
+	/* istanbul ignore next */
+	[]);
+	loading = (0,__vite_ssr_import_6__.signal)(true, ...ngDevMode ? [{ debugName: "loading" }] : 
+	/* istanbul ignore next */
+	[]);
+	ngOnInit() {
+		this.apiService.getProducts().subscribe({
+			next: (res) => {
+				this.featuredProducts.set(res.slice(0, 4));
+				this.loading.set(false);
+			},
+			error: () => {
+				this.loading.set(false);
+			}
+		});
+	}
+	static ɵfac = function Home_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Home)(__vite_ssr_import_8__.ɵɵdirectiveInject((0,__vite_ssr_import_0__.Api)));
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_8__.ɵɵdefineComponent({
+		type: _Home,
+		selectors: [["app-home"]],
+		decls: 25,
+		vars: 1,
+		consts: [
+			["aria-label", "Home carousel"],
+			[
+				"id",
+				"heroCarousel",
+				"data-bs-ride",
+				"carousel",
+				1,
+				"carousel",
+				"slide",
+				"carousel-dark",
+				"bg-white",
+				"border-bottom"
+			],
+			[1, "carousel-indicators"],
+			[
+				"type",
+				"button",
+				"data-bs-target",
+				"#heroCarousel",
+				3,
+				"active"
+			],
+			[1, "carousel-inner"],
+			[
+				1,
+				"carousel-item",
+				3,
+				"active"
+			],
+			[
+				"type",
+				"button",
+				"data-bs-target",
+				"#heroCarousel",
+				"data-bs-slide",
+				"prev",
+				1,
+				"carousel-control-prev"
+			],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"carousel-control-prev-icon"
+			],
+			[1, "visually-hidden"],
+			[
+				"type",
+				"button",
+				"data-bs-target",
+				"#heroCarousel",
+				"data-bs-slide",
+				"next",
+				1,
+				"carousel-control-next"
+			],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"carousel-control-next-icon"
+			],
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				1,
+				"d-flex",
+				"justify-content-between",
+				"align-items-center",
+				"mb-4"
+			],
+			[
+				1,
+				"h4",
+				"fw-normal",
+				"mb-0",
+				"text-dark"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"btn",
+				"btn-outline-dark",
+				"btn-sm"
+			],
+			[
+				1,
+				"text-center",
+				"py-4"
+			],
+			[
+				1,
+				"row",
+				"row-cols-1",
+				"row-cols-sm-2",
+				"row-cols-lg-4",
+				"g-4"
+			],
+			[
+				1,
+				"border",
+				"bg-white",
+				"p-4",
+				"text-center",
+				"text-muted"
+			],
+			[
+				"type",
+				"button",
+				"data-bs-target",
+				"#heroCarousel"
+			],
+			[1, "carousel-item"],
+			[
+				1,
+				"hero-slide",
+				"d-flex",
+				"align-items-center",
+				"justify-content-center",
+				"text-center",
+				"px-4"
+			],
+			[
+				1,
+				"container",
+				"py-5"
+			],
+			[
+				1,
+				"h2",
+				"fw-normal",
+				"text-dark",
+				"mb-2"
+			],
+			[
+				1,
+				"text-muted",
+				"mb-4"
+			],
+			[
+				1,
+				"btn",
+				"btn-outline-dark",
+				3,
+				"routerLink"
+			],
+			[
+				"role",
+				"status",
+				1,
+				"spinner-border",
+				"text-secondary"
+			],
+			[1, "col"],
+			[
+				1,
+				"card",
+				"h-100",
+				"bg-white"
+			],
+			[
+				1,
+				"card-img-top",
+				"p-3",
+				3,
+				"src",
+				"alt"
+			],
+			[
+				1,
+				"card-body",
+				"d-flex",
+				"flex-column"
+			],
+			[
+				1,
+				"card-title",
+				"fs-6",
+				"fw-normal"
+			],
+			[
+				1,
+				"text-dark",
+				"text-decoration-none",
+				3,
+				"routerLink"
+			],
+			[
+				1,
+				"mt-auto",
+				"pt-2"
+			],
+			[
+				1,
+				"fw-bold",
+				"mb-2",
+				"text-dark"
+			],
+			[
+				1,
+				"btn",
+				"btn-outline-dark",
+				"btn-sm",
+				"w-100",
+				3,
+				"routerLink"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"text-dark"
+			]
+		],
+		template: function Home_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_8__.ɵɵelementStart(0, "section", 0)(1, "div", 1)(2, "div", 2);
+				__vite_ssr_import_8__.ɵɵrepeaterCreate(3, Home_For_4_Template, 1, 5, "button", 3, _forTrack0);
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(5, "div", 4);
+				__vite_ssr_import_8__.ɵɵrepeaterCreate(6, Home_For_7_Template, 9, 6, "div", 5, _forTrack0);
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(8, "button", 6);
+				__vite_ssr_import_8__.ɵɵelement(9, "span", 7);
+				__vite_ssr_import_8__.ɵɵelementStart(10, "span", 8);
+				__vite_ssr_import_8__.ɵɵtext(11, "Previous");
+				__vite_ssr_import_8__.ɵɵelementEnd()();
+				__vite_ssr_import_8__.ɵɵelementStart(12, "button", 9);
+				__vite_ssr_import_8__.ɵɵelement(13, "span", 10);
+				__vite_ssr_import_8__.ɵɵelementStart(14, "span", 8);
+				__vite_ssr_import_8__.ɵɵtext(15, "Next");
+				__vite_ssr_import_8__.ɵɵelementEnd()()()();
+				__vite_ssr_import_8__.ɵɵelementStart(16, "section", 11)(17, "div", 12)(18, "h2", 13);
+				__vite_ssr_import_8__.ɵɵtext(19, "Featured Products");
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(20, "a", 14);
+				__vite_ssr_import_8__.ɵɵtext(21, "View All");
+				__vite_ssr_import_8__.ɵɵelementEnd()();
+				__vite_ssr_import_8__.ɵɵconditionalCreate(22, Home_Conditional_22_Template, 4, 0, "div", 15)(23, Home_Conditional_23_Template, 3, 0, "div", 16)(24, Home_Conditional_24_Template, 5, 0, "div", 17);
+				__vite_ssr_import_8__.ɵɵelementEnd();
+			};
+			if (rf & 2) {
+				__vite_ssr_import_8__.ɵɵadvance(3);
+				__vite_ssr_import_8__.ɵɵrepeater(ctx.slides);
+				__vite_ssr_import_8__.ɵɵadvance(3);
+				__vite_ssr_import_8__.ɵɵrepeater(ctx.slides);
+				__vite_ssr_import_8__.ɵɵadvance(16);
+				__vite_ssr_import_8__.ɵɵconditional(ctx.loading() ? 22 : ctx.featuredProducts().length > 0 ? 23 : 24);
+			}
+		},
+		dependencies: [__vite_ssr_import_7__.RouterLink],
+		styles: ["\n.hero-slide[_ngcontent-%COMP%] {\n  min-height: 320px;\n}\n.card-img-top[_ngcontent-%COMP%] {\n  height: 190px;\n  object-fit: contain;\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.ɵsetClassMetadata(Home, [{
+		type: __vite_ssr_import_6__.Component,
+		args: [{
+			imports: [__vite_ssr_import_7__.RouterLink],
+			selector: "app-home",
+			template: `<section aria-label="Home carousel">
+  <div id="heroCarousel" class="carousel slide carousel-dark bg-white border-bottom" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      @for (slide of slides; track slide.id) {
+        <button
+          type="button"
+          data-bs-target="#heroCarousel"
+          [attr.data-bs-slide-to]="slide.id"
+          [class.active]="slide.id === 0"
+          [attr.aria-current]="slide.id === 0 ? 'true' : null"
+          [attr.aria-label]="'Slide ' + (slide.id + 1)"
+        ></button>
+      }
+    </div>
+
+    <div class="carousel-inner">
+      @for (slide of slides; track slide.id) {
+        <div class="carousel-item" [class.active]="slide.id === 0">
+          <div class="hero-slide d-flex align-items-center justify-content-center text-center px-4">
+            <div class="container py-5">
+              <h1 class="h2 fw-normal text-dark mb-2">{{ slide.title }}</h1>
+              <p class="text-muted mb-4">{{ slide.subtitle }}</p>
+              <a [routerLink]="slide.ctaLink" class="btn btn-outline-dark">
+                {{ slide.ctaLabel }}
+              </a>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#heroCarousel"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#heroCarousel"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="h4 fw-normal mb-0 text-dark">Featured Products</h2>
+    <a routerLink="/products" class="btn btn-outline-dark btn-sm">View All</a>
+  </div>
+
+  @if (loading()) {
+    <div class="text-center py-4">
+      <div class="spinner-border text-secondary" role="status">
+        <span class="visually-hidden">Loading featured products...</span>
+      </div>
+    </div>
+  } @else if (featuredProducts().length > 0) {
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+      @for (item of featuredProducts(); track item.id) {
+        <div class="col">
+          <div class="card h-100 bg-white">
+            <img [src]="item.image" class="card-img-top p-3" [alt]="item.title" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fs-6 fw-normal">
+                <a [routerLink]="['/products', item.id]" class="text-dark text-decoration-none">
+                  {{ item.title }}
+                </a>
+              </h5>
+              <div class="mt-auto pt-2">
+                <p class="fw-bold mb-2 text-dark">\${{ item.price }}</p>
+                <a
+                  [routerLink]="['/products', item.id]"
+                  class="btn btn-outline-dark btn-sm w-100"
+                >
+                  View Details
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  } @else {
+    <div class="border bg-white p-4 text-center text-muted">
+      Visit the <a routerLink="/products" class="text-dark">Products</a> page to browse all items.
+    </div>
+  }
+</section>
+`,
+			styles: ["/* src/app/home/home.css */\n.hero-slide {\n  min-height: 320px;\n}\n.card-img-top {\n  height: 190px;\n  object-fit: contain;\n}\n"]
+		}]
+	}], () => [{ type: __vite_ssr_import_0__.Api }], null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.ɵsetClassDebugInfo(Home, {
+		className: "Home",
+		filePath: "src/app/home/home.ts",
+		lineNumber: 19
+	});
+})();
+// src/app/home/home.spec.ts
+describe("Home", () => {
+	let component;
+	let fixture;
+	beforeEach(async () => {
+		await __vite_ssr_import_4__.TestBed.configureTestingModule({
+			imports: [Home],
+			providers: [
+				(0,__vite_ssr_import_2__.provideHttpClient)(),
+				(0,__vite_ssr_import_3__.provideHttpClientTesting)(),
+				(0,__vite_ssr_import_5__.provideRouter)([])
+			]
+		}).compileComponents();
+		fixture = __vite_ssr_import_4__.TestBed.createComponent(Home);
+		component = fixture.componentInstance;
+		await fixture.whenStable();
+	});
+	it("should create", () => {
+		expect(component).toBeTruthy();
+	});
+	it("should define 3 carousel slides", () => {
+		expect(component.slides.length).toBe(3);
+	});
+});
+//# debugId=282778d5-f8c2-5702-90d5-5ce300214af2
+//# sourceMappingURL=spec-app-home-home.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL2hvbWUvaG9tZS5zcGVjLnRzIix7InVybHMiOiI1IiwiaWRzIjoiNiJ9LFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIiwiMTMiXSxbXSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiIsIjEzIl0se30sIi9jaHVuay00SVNUUjMyMy5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29tbW9uL2Zlc20yMDIyL2h0dHAubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb21tb24vZmVzbTIwMjIvaHR0cC10ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiXQ==
+//# vitestSourceMap={"version":3,"mappings":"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","names":["\\u0275\\u0275element","\\u0275\\u0275classProp","\\u0275\\u0275elementStart","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275advance","\\u0275\\u0275textInterpolate","\\u0275\\u0275property","\\u0275\\u0275textInterpolate1","\\u0275\\u0275pureFunction1","\\u0275\\u0275repeaterCreate","\\u0275\\u0275repeater","\\u0275\\u0275directiveInject","\\u0275\\u0275conditionalCreate","\\u0275\\u0275conditional"],"ignoreList":[],"sources":["home.spec.ts","home.ts","home.html"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { provideHttpClientTesting } from '@angular/common/http/testing';\nimport { ComponentFixture, TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { Home } from './home';\n\ndescribe('Home', () => {\n  let component: Home;\n  let fixture: ComponentFixture<Home>;\n\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [Home],\n      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],\n    }).compileComponents();\n\n    fixture = TestBed.createComponent(Home);\n    component = fixture.componentInstance;\n    await fixture.whenStable();\n  });\n\n  it('should create', () => {\n    expect(component).toBeTruthy();\n  });\n\n  it('should define 3 carousel slides', () => {\n    expect(component.slides.length).toBe(3);\n  });\n});\n","import { Component, OnInit, signal } from '@angular/core';\nimport { RouterLink } from '@angular/router';\nimport { Api, ProductItem } from '../api';\n\ninterface CarouselSlide {\n  id: number;\n  title: string;\n  subtitle: string;\n  ctaLabel: string;\n  ctaLink: string;\n}\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-home',\n  styleUrl: './home.css',\n  templateUrl: './home.html',\n})\nexport class Home implements OnInit {\n  readonly slides: CarouselSlide[] = [\n    {\n      id: 0,\n      title: 'Welcome to ShopSphere',\n      subtitle: 'Simple everyday products across apparel, jewelry, and electronics.',\n      ctaLabel: 'Browse Products',\n      ctaLink: '/products',\n    },\n    {\n      id: 1,\n      title: 'Curated Essentials',\n      subtitle: 'Clear pricing and straightforward details for every item.',\n      ctaLabel: 'View Catalog',\n      ctaLink: '/products',\n    },\n    {\n      id: 2,\n      title: 'About Our Store',\n      subtitle: 'Learn more about how we select and deliver our products.',\n      ctaLabel: 'About Us',\n      ctaLink: '/about',\n    },\n  ];\n\n  featuredProducts = signal<ProductItem[]>([]);\n  loading = signal<boolean>(true);\n\n  constructor(private apiService: Api) {}\n\n  ngOnInit() {\n    this.apiService.getProducts().subscribe({\n      next: (res) => {\n        this.featuredProducts.set(res.slice(0, 4));\n        this.loading.set(false);\n      },\n      error: () => {\n        this.loading.set(false);\n      },\n    });\n  }\n}\n","<section aria-label=\"Home carousel\">\n  <div id=\"heroCarousel\" class=\"carousel slide carousel-dark bg-white border-bottom\" data-bs-ride=\"carousel\">\n    <div class=\"carousel-indicators\">\n      @for (slide of slides; track slide.id) {\n        <button\n          type=\"button\"\n          data-bs-target=\"#heroCarousel\"\n          [attr.data-bs-slide-to]=\"slide.id\"\n          [class.active]=\"slide.id === 0\"\n          [attr.aria-current]=\"slide.id === 0 ? 'true' : null\"\n          [attr.aria-label]=\"'Slide ' + (slide.id + 1)\"\n        ></button>\n      }\n    </div>\n\n    <div class=\"carousel-inner\">\n      @for (slide of slides; track slide.id) {\n        <div class=\"carousel-item\" [class.active]=\"slide.id === 0\">\n          <div class=\"hero-slide d-flex align-items-center justify-content-center text-center px-4\">\n            <div class=\"container py-5\">\n              <h1 class=\"h2 fw-normal text-dark mb-2\">{{ slide.title }}</h1>\n              <p class=\"text-muted mb-4\">{{ slide.subtitle }}</p>\n              <a [routerLink]=\"slide.ctaLink\" class=\"btn btn-outline-dark\">\n                {{ slide.ctaLabel }}\n              </a>\n            </div>\n          </div>\n        </div>\n      }\n    </div>\n\n    <button\n      class=\"carousel-control-prev\"\n      type=\"button\"\n      data-bs-target=\"#heroCarousel\"\n      data-bs-slide=\"prev\"\n    >\n      <span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"></span>\n      <span class=\"visually-hidden\">Previous</span>\n    </button>\n    <button\n      class=\"carousel-control-next\"\n      type=\"button\"\n      data-bs-target=\"#heroCarousel\"\n      data-bs-slide=\"next\"\n    >\n      <span class=\"carousel-control-next-icon\" aria-hidden=\"true\"></span>\n      <span class=\"visually-hidden\">Next</span>\n    </button>\n  </div>\n</section>\n\n<section class=\"container my-5\">\n  <div class=\"d-flex justify-content-between align-items-center mb-4\">\n    <h2 class=\"h4 fw-normal mb-0 text-dark\">Featured Products</h2>\n    <a routerLink=\"/products\" class=\"btn btn-outline-dark btn-sm\">View All</a>\n  </div>\n\n  @if (loading()) {\n    <div class=\"text-center py-4\">\n      <div class=\"spinner-border text-secondary\" role=\"status\">\n        <span class=\"visually-hidden\">Loading featured products...</span>\n      </div>\n    </div>\n  } @else if (featuredProducts().length > 0) {\n    <div class=\"row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4\">\n      @for (item of featuredProducts(); track item.id) {\n        <div class=\"col\">\n          <div class=\"card h-100 bg-white\">\n            <img [src]=\"item.image\" class=\"card-img-top p-3\" [alt]=\"item.title\" />\n            <div class=\"card-body d-flex flex-column\">\n              <h5 class=\"card-title fs-6 fw-normal\">\n                <a [routerLink]=\"['/products', item.id]\" class=\"text-dark text-decoration-none\">\n                  {{ item.title }}\n                </a>\n              </h5>\n              <div class=\"mt-auto pt-2\">\n                <p class=\"fw-bold mb-2 text-dark\">${{ item.price }}</p>\n                <a\n                  [routerLink]=\"['/products', item.id]\"\n                  class=\"btn btn-outline-dark btn-sm w-100\"\n                >\n                  View Details\n                </a>\n              </div>\n            </div>\n          </div>\n        </div>\n      }\n    </div>\n  } @else {\n    <div class=\"border bg-white p-4 text-center text-muted\">\n      Visit the <a routerLink=\"/products\" class=\"text-dark\">Products</a> page to browse all items.\n    </div>\n  }\n</section>\n"],"file":"/src/app/home/home.spec.ts"}

@@ -1,0 +1,799 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-4ISTR323.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["provideHttpClientTesting"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/home/home.spec.ts
+
+
+
+
+// src/app/home/home.ts
+
+
+
+var _c0 = (a0) => ["/products", a0];
+var _forTrack0 = ($index, $item) => $item.id;
+function Home_For_4_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelement(0, "button", 30);
+	};
+	if (rf & 2) {
+		const slide_r1 = ctx.$implicit;
+		__vite_ssr_import_8__.ɵɵclassProp("active", slide_r1.id === 0);
+		__vite_ssr_import_8__.ɵɵattribute("data-bs-slide-to", slide_r1.id)("aria-current", slide_r1.id === 0 ? "true" : null)("aria-label", "Slide " + (slide_r1.id + 1));
+	}
+}
+function Home_For_7_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 31)(1, "div", 32)(2, "div", 33)(3, "div", 34)(4, "div", 35)(5, "span", 36);
+		__vite_ssr_import_8__.ɵɵtext(6);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(7, "h1", 37);
+		__vite_ssr_import_8__.ɵɵtext(8);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(9, "p", 38);
+		__vite_ssr_import_8__.ɵɵtext(10);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(11, "div", 39)(12, "a", 40);
+		__vite_ssr_import_8__.ɵɵtext(13);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(14, "a", 41);
+		__vite_ssr_import_8__.ɵɵtext(15, " Explore Catalog ");
+		__vite_ssr_import_8__.ɵɵelementEnd()()();
+		__vite_ssr_import_8__.ɵɵelementStart(16, "div", 42)(17, "div", 43);
+		__vite_ssr_import_8__.ɵɵelement(18, "i", 44);
+		__vite_ssr_import_8__.ɵɵelementEnd()()()()()();
+	};
+	if (rf & 2) {
+		const slide_r2 = ctx.$implicit;
+		__vite_ssr_import_8__.ɵɵclassProp("active", slide_r2.id === 0);
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵclassMap(slide_r2.themeClass);
+		__vite_ssr_import_8__.ɵɵadvance(5);
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", slide_r2.badge, " ");
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵtextInterpolate(slide_r2.title);
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵtextInterpolate(slide_r2.subtitle);
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", slide_r2.ctaLink);
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", slide_r2.ctaLabel, " ");
+		__vite_ssr_import_8__.ɵɵadvance(5);
+		__vite_ssr_import_8__.ɵɵclassMap(slide_r2.iconClass);
+	}
+}
+function Home_Conditional_53_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 27)(1, "div", 45)(2, "span", 8);
+		__vite_ssr_import_8__.ɵɵtext(3, "Loading featured products...");
+		__vite_ssr_import_8__.ɵɵelementEnd()()();
+	}
+}
+function Home_Conditional_54_For_2_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 46)(1, "div", 47);
+		__vite_ssr_import_8__.ɵɵelement(2, "img", 48);
+		__vite_ssr_import_8__.ɵɵelementStart(3, "div", 49)(4, "span", 50);
+		__vite_ssr_import_8__.ɵɵtext(5);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(6, "h5", 51)(7, "a", 52);
+		__vite_ssr_import_8__.ɵɵtext(8);
+		__vite_ssr_import_8__.ɵɵelementEnd()();
+		__vite_ssr_import_8__.ɵɵelementStart(9, "div", 53)(10, "span", 54);
+		__vite_ssr_import_8__.ɵɵtext(11);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(12, "span", 55);
+		__vite_ssr_import_8__.ɵɵtext(13, "Details →");
+		__vite_ssr_import_8__.ɵɵelementEnd()()()()();
+	};
+	if (rf & 2) {
+		const item_r3 = ctx.$implicit;
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵproperty("src", item_r3.image)("alt", item_r3.title);
+		__vite_ssr_import_8__.ɵɵadvance(3);
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", item_r3.category, " ");
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", __vite_ssr_import_8__.ɵɵpureFunction1(6, _c0, item_r3.id));
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵtextInterpolate1(" ", item_r3.title, " ");
+		__vite_ssr_import_8__.ɵɵadvance(3);
+		__vite_ssr_import_8__.ɵɵtextInterpolate1("$", item_r3.price);
+	}
+}
+function Home_Conditional_54_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 28);
+		__vite_ssr_import_8__.ɵɵrepeaterCreate(1, Home_Conditional_54_For_2_Template, 14, 8, "div", 46, _forTrack0);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+	};
+	if (rf & 2) {
+		const ctx_r3 = __vite_ssr_import_8__.ɵɵnextContext();
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵrepeater(ctx_r3.featuredProducts());
+	}
+}
+function Home_Conditional_55_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 29);
+		__vite_ssr_import_8__.ɵɵtext(1, " Browse our ");
+		__vite_ssr_import_8__.ɵɵelementStart(2, "a", 56);
+		__vite_ssr_import_8__.ɵɵtext(3, "full product catalog");
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵtext(4, " to explore available items. ");
+		__vite_ssr_import_8__.ɵɵelementEnd();
+	}
+}
+var Home = class _Home {
+	constructor(apiService) {
+		this.apiService = apiService;
+	}
+	apiService;
+	slides = [
+		{
+			id: 0,
+			badge: "New Season Collection",
+			title: "Elevate Your Everyday Wardrobe & Gear",
+			subtitle: "Discover timeless apparel, precision electronics, and fine accessories curated for daily reliability.",
+			ctaLabel: "Shop All Products",
+			ctaLink: "/products",
+			themeClass: "slide-dark",
+			iconClass: "bi-stars"
+		},
+		{
+			id: 1,
+			badge: "Smart Electronics",
+			title: "Performance Tech Built to Keep Up",
+			subtitle: "Explore high-capacity storage, crisp displays, and everyday workspace essentials at honest prices.",
+			ctaLabel: "Browse Catalog",
+			ctaLink: "/products",
+			themeClass: "slide-ocean",
+			iconClass: "bi-cpu"
+		},
+		{
+			id: 2,
+			badge: "Craft & Transparency",
+			title: "Thoughtfully Sourced, Backed by Care",
+			subtitle: "Learn how we select every product and deliver a seamless shopping experience from click to doorstep.",
+			ctaLabel: "Read About Us",
+			ctaLink: "/about",
+			themeClass: "slide-warm",
+			iconClass: "bi-award"
+		}
+	];
+	featuredProducts = (0,__vite_ssr_import_6__.signal)([], ...ngDevMode ? [{ debugName: "featuredProducts" }] : 
+	/* istanbul ignore next */
+	[]);
+	loading = (0,__vite_ssr_import_6__.signal)(true, ...ngDevMode ? [{ debugName: "loading" }] : 
+	/* istanbul ignore next */
+	[]);
+	ngOnInit() {
+		this.apiService.getProducts().subscribe({
+			next: (res) => {
+				this.featuredProducts.set(res.slice(0, 4));
+				this.loading.set(false);
+			},
+			error: () => {
+				this.loading.set(false);
+			}
+		});
+	}
+	static ɵfac = function Home_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Home)(__vite_ssr_import_8__.ɵɵdirectiveInject((0,__vite_ssr_import_0__.Api)));
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_8__.ɵɵdefineComponent({
+		type: _Home,
+		selectors: [["app-home"]],
+		decls: 56,
+		vars: 1,
+		consts: [
+			["aria-label", "Featured collections"],
+			[
+				"id",
+				"heroCarousel",
+				"data-bs-ride",
+				"carousel",
+				1,
+				"carousel",
+				"slide"
+			],
+			[1, "carousel-indicators"],
+			[
+				"type",
+				"button",
+				"data-bs-target",
+				"#heroCarousel",
+				3,
+				"active"
+			],
+			[1, "carousel-inner"],
+			[
+				1,
+				"carousel-item",
+				3,
+				"active"
+			],
+			[
+				"type",
+				"button",
+				"data-bs-target",
+				"#heroCarousel",
+				"data-bs-slide",
+				"prev",
+				1,
+				"carousel-control-prev"
+			],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"carousel-control-prev-icon"
+			],
+			[1, "visually-hidden"],
+			[
+				"type",
+				"button",
+				"data-bs-target",
+				"#heroCarousel",
+				"data-bs-slide",
+				"next",
+				1,
+				"carousel-control-next"
+			],
+			[
+				"aria-hidden",
+				"true",
+				1,
+				"carousel-control-next-icon"
+			],
+			[
+				1,
+				"bg-light",
+				"py-4",
+				"border-bottom"
+			],
+			[1, "container"],
+			[
+				1,
+				"row",
+				"g-3",
+				"text-center",
+				"text-md-start"
+			],
+			[1, "col-md-4"],
+			[
+				1,
+				"d-flex",
+				"align-items-center",
+				"justify-content-center",
+				"justify-content-md-start",
+				"gap-3"
+			],
+			[
+				1,
+				"bi",
+				"bi-truck",
+				"fs-3",
+				"text-dark"
+			],
+			[
+				1,
+				"fw-bold",
+				"mb-0"
+			],
+			[1, "text-muted"],
+			[
+				1,
+				"bi",
+				"bi-shield-check",
+				"fs-3",
+				"text-dark"
+			],
+			[
+				1,
+				"bi",
+				"bi-arrow-counterclockwise",
+				"fs-3",
+				"text-dark"
+			],
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				1,
+				"d-flex",
+				"justify-content-between",
+				"align-items-end",
+				"mb-4"
+			],
+			[
+				1,
+				"h3",
+				"fw-bold",
+				"mb-1"
+			],
+			[
+				1,
+				"text-muted",
+				"mb-0"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"btn",
+				"btn-outline-dark",
+				"btn-sm",
+				"fw-semibold"
+			],
+			[
+				1,
+				"bi",
+				"bi-arrow-right",
+				"ms-1"
+			],
+			[
+				1,
+				"text-center",
+				"py-4"
+			],
+			[
+				1,
+				"row",
+				"row-cols-1",
+				"row-cols-sm-2",
+				"row-cols-lg-4",
+				"g-4"
+			],
+			[
+				1,
+				"alert",
+				"alert-light",
+				"border",
+				"text-center"
+			],
+			[
+				"type",
+				"button",
+				"data-bs-target",
+				"#heroCarousel"
+			],
+			[1, "carousel-item"],
+			[
+				1,
+				"hero-slide",
+				"d-flex",
+				"align-items-center",
+				"text-white"
+			],
+			[
+				1,
+				"container",
+				"py-5"
+			],
+			[
+				1,
+				"row",
+				"align-items-center",
+				"g-4"
+			],
+			[1, "col-lg-7"],
+			[
+				1,
+				"badge",
+				"bg-warning",
+				"text-dark",
+				"text-uppercase",
+				"fw-semibold",
+				"px-3",
+				"py-2",
+				"mb-3"
+			],
+			[
+				1,
+				"display-5",
+				"fw-bold",
+				"mb-3"
+			],
+			[
+				1,
+				"lead",
+				"text-white-50",
+				"mb-4"
+			],
+			[
+				1,
+				"d-flex",
+				"flex-wrap",
+				"gap-3"
+			],
+			[
+				1,
+				"btn",
+				"btn-warning",
+				"btn-lg",
+				"fw-semibold",
+				"px-4",
+				3,
+				"routerLink"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"btn",
+				"btn-outline-light",
+				"btn-lg",
+				"px-4"
+			],
+			[
+				1,
+				"col-lg-5",
+				"d-none",
+				"d-lg-flex",
+				"justify-content-center"
+			],
+			[
+				1,
+				"hero-icon-badge",
+				"d-flex",
+				"align-items-center",
+				"justify-content-center"
+			],
+			[1, "bi"],
+			[
+				"role",
+				"status",
+				1,
+				"spinner-border",
+				"text-dark"
+			],
+			[1, "col"],
+			[
+				1,
+				"card",
+				"h-100",
+				"border-0",
+				"shadow-sm",
+				"featured-card"
+			],
+			[
+				1,
+				"card-img-top",
+				"p-3",
+				3,
+				"src",
+				"alt"
+			],
+			[
+				1,
+				"card-body",
+				"d-flex",
+				"flex-column"
+			],
+			[
+				1,
+				"badge",
+				"bg-light",
+				"text-secondary",
+				"text-capitalize",
+				"align-self-start",
+				"mb-2"
+			],
+			[
+				1,
+				"card-title",
+				"fs-6",
+				"fw-semibold"
+			],
+			[
+				1,
+				"text-dark",
+				"text-decoration-none",
+				"stretched-link",
+				3,
+				"routerLink"
+			],
+			[
+				1,
+				"d-flex",
+				"justify-content-between",
+				"align-items-center",
+				"mt-auto",
+				"pt-2"
+			],
+			[
+				1,
+				"fw-bold",
+				"fs-5"
+			],
+			[
+				1,
+				"text-primary",
+				"small",
+				"fw-semibold"
+			],
+			[
+				"routerLink",
+				"/products",
+				1,
+				"alert-link"
+			]
+		],
+		template: function Home_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_8__.ɵɵelementStart(0, "section", 0)(1, "div", 1)(2, "div", 2);
+				__vite_ssr_import_8__.ɵɵrepeaterCreate(3, Home_For_4_Template, 1, 5, "button", 3, _forTrack0);
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(5, "div", 4);
+				__vite_ssr_import_8__.ɵɵrepeaterCreate(6, Home_For_7_Template, 19, 11, "div", 5, _forTrack0);
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(8, "button", 6);
+				__vite_ssr_import_8__.ɵɵelement(9, "span", 7);
+				__vite_ssr_import_8__.ɵɵelementStart(10, "span", 8);
+				__vite_ssr_import_8__.ɵɵtext(11, "Previous");
+				__vite_ssr_import_8__.ɵɵelementEnd()();
+				__vite_ssr_import_8__.ɵɵelementStart(12, "button", 9);
+				__vite_ssr_import_8__.ɵɵelement(13, "span", 10);
+				__vite_ssr_import_8__.ɵɵelementStart(14, "span", 8);
+				__vite_ssr_import_8__.ɵɵtext(15, "Next");
+				__vite_ssr_import_8__.ɵɵelementEnd()()()();
+				__vite_ssr_import_8__.ɵɵelementStart(16, "section", 11)(17, "div", 12)(18, "div", 13)(19, "div", 14)(20, "div", 15);
+				__vite_ssr_import_8__.ɵɵelement(21, "i", 16);
+				__vite_ssr_import_8__.ɵɵelementStart(22, "div")(23, "h6", 17);
+				__vite_ssr_import_8__.ɵɵtext(24, "Fast & Free Shipping");
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(25, "small", 18);
+				__vite_ssr_import_8__.ɵɵtext(26, "On all orders over $50");
+				__vite_ssr_import_8__.ɵɵelementEnd()()()();
+				__vite_ssr_import_8__.ɵɵelementStart(27, "div", 14)(28, "div", 15);
+				__vite_ssr_import_8__.ɵɵelement(29, "i", 19);
+				__vite_ssr_import_8__.ɵɵelementStart(30, "div")(31, "h6", 17);
+				__vite_ssr_import_8__.ɵɵtext(32, "Quality Guaranteed");
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(33, "small", 18);
+				__vite_ssr_import_8__.ɵɵtext(34, "Verified items & secure checkout");
+				__vite_ssr_import_8__.ɵɵelementEnd()()()();
+				__vite_ssr_import_8__.ɵɵelementStart(35, "div", 14)(36, "div", 15);
+				__vite_ssr_import_8__.ɵɵelement(37, "i", 20);
+				__vite_ssr_import_8__.ɵɵelementStart(38, "div")(39, "h6", 17);
+				__vite_ssr_import_8__.ɵɵtext(40, "30-Day Returns");
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(41, "small", 18);
+				__vite_ssr_import_8__.ɵɵtext(42, "Simple, no-questions-asked policy");
+				__vite_ssr_import_8__.ɵɵelementEnd()()()()()()();
+				__vite_ssr_import_8__.ɵɵelementStart(43, "section", 21)(44, "div", 22)(45, "div")(46, "h2", 23);
+				__vite_ssr_import_8__.ɵɵtext(47, "Featured Products");
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(48, "p", 24);
+				__vite_ssr_import_8__.ɵɵtext(49, "Handpicked favorites from our current catalog.");
+				__vite_ssr_import_8__.ɵɵelementEnd()();
+				__vite_ssr_import_8__.ɵɵelementStart(50, "a", 25);
+				__vite_ssr_import_8__.ɵɵtext(51, " View All ");
+				__vite_ssr_import_8__.ɵɵelement(52, "i", 26);
+				__vite_ssr_import_8__.ɵɵelementEnd()();
+				__vite_ssr_import_8__.ɵɵconditionalCreate(53, Home_Conditional_53_Template, 4, 0, "div", 27)(54, Home_Conditional_54_Template, 3, 0, "div", 28)(55, Home_Conditional_55_Template, 5, 0, "div", 29);
+				__vite_ssr_import_8__.ɵɵelementEnd();
+			};
+			if (rf & 2) {
+				__vite_ssr_import_8__.ɵɵadvance(3);
+				__vite_ssr_import_8__.ɵɵrepeater(ctx.slides);
+				__vite_ssr_import_8__.ɵɵadvance(3);
+				__vite_ssr_import_8__.ɵɵrepeater(ctx.slides);
+				__vite_ssr_import_8__.ɵɵadvance(47);
+				__vite_ssr_import_8__.ɵɵconditional(ctx.loading() ? 53 : ctx.featuredProducts().length > 0 ? 54 : 55);
+			}
+		},
+		dependencies: [__vite_ssr_import_7__.RouterLink],
+		styles: ["\n.hero-slide[_ngcontent-%COMP%] {\n  min-height: 430px;\n}\n.slide-dark[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #161b22 0%,\n      #2b3035 100%);\n}\n.slide-ocean[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #0f2942 0%,\n      #1d4e78 100%);\n}\n.slide-warm[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #3b2314 0%,\n      #6f4226 100%);\n}\n.hero-icon-badge[_ngcontent-%COMP%] {\n  width: 210px;\n  height: 210px;\n  border-radius: 50%;\n  background: rgba(255, 255, 255, 0.08);\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  font-size: 5rem;\n  color: #ffc107;\n}\n.card-img-top[_ngcontent-%COMP%] {\n  height: 190px;\n  object-fit: contain;\n}\n.featured-card[_ngcontent-%COMP%] {\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n.featured-card[_ngcontent-%COMP%]:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.ɵsetClassMetadata(Home, [{
+		type: __vite_ssr_import_6__.Component,
+		args: [{
+			imports: [__vite_ssr_import_7__.RouterLink],
+			selector: "app-home",
+			template: `<section aria-label="Featured collections">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      @for (slide of slides; track slide.id) {
+        <button
+          type="button"
+          data-bs-target="#heroCarousel"
+          [attr.data-bs-slide-to]="slide.id"
+          [class.active]="slide.id === 0"
+          [attr.aria-current]="slide.id === 0 ? 'true' : null"
+          [attr.aria-label]="'Slide ' + (slide.id + 1)"
+        ></button>
+      }
+    </div>
+
+    <div class="carousel-inner">
+      @for (slide of slides; track slide.id) {
+        <div class="carousel-item" [class.active]="slide.id === 0">
+          <div class="hero-slide d-flex align-items-center text-white" [class]="slide.themeClass">
+            <div class="container py-5">
+              <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                  <span class="badge bg-warning text-dark text-uppercase fw-semibold px-3 py-2 mb-3">
+                    {{ slide.badge }}
+                  </span>
+                  <h1 class="display-5 fw-bold mb-3">{{ slide.title }}</h1>
+                  <p class="lead text-white-50 mb-4">{{ slide.subtitle }}</p>
+                  <div class="d-flex flex-wrap gap-3">
+                    <a [routerLink]="slide.ctaLink" class="btn btn-warning btn-lg fw-semibold px-4">
+                      {{ slide.ctaLabel }}
+                    </a>
+                    <a routerLink="/products" class="btn btn-outline-light btn-lg px-4">
+                      Explore Catalog
+                    </a>
+                  </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-flex justify-content-center">
+                  <div class="hero-icon-badge d-flex align-items-center justify-content-center">
+                    <i class="bi" [class]="slide.iconClass"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#heroCarousel"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#heroCarousel"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+<section class="bg-light py-4 border-bottom">
+  <div class="container">
+    <div class="row g-3 text-center text-md-start">
+      <div class="col-md-4">
+        <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
+          <i class="bi bi-truck fs-3 text-dark"></i>
+          <div>
+            <h6 class="fw-bold mb-0">Fast &amp; Free Shipping</h6>
+            <small class="text-muted">On all orders over $50</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
+          <i class="bi bi-shield-check fs-3 text-dark"></i>
+          <div>
+            <h6 class="fw-bold mb-0">Quality Guaranteed</h6>
+            <small class="text-muted">Verified items &amp; secure checkout</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
+          <i class="bi bi-arrow-counterclockwise fs-3 text-dark"></i>
+          <div>
+            <h6 class="fw-bold mb-0">30-Day Returns</h6>
+            <small class="text-muted">Simple, no-questions-asked policy</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="d-flex justify-content-between align-items-end mb-4">
+    <div>
+      <h2 class="h3 fw-bold mb-1">Featured Products</h2>
+      <p class="text-muted mb-0">Handpicked favorites from our current catalog.</p>
+    </div>
+    <a routerLink="/products" class="btn btn-outline-dark btn-sm fw-semibold">
+      View All <i class="bi bi-arrow-right ms-1"></i>
+    </a>
+  </div>
+
+  @if (loading()) {
+    <div class="text-center py-4">
+      <div class="spinner-border text-dark" role="status">
+        <span class="visually-hidden">Loading featured products...</span>
+      </div>
+    </div>
+  } @else if (featuredProducts().length > 0) {
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+      @for (item of featuredProducts(); track item.id) {
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm featured-card">
+            <img [src]="item.image" class="card-img-top p-3" [alt]="item.title" />
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-light text-secondary text-capitalize align-self-start mb-2">
+                {{ item.category }}
+              </span>
+              <h5 class="card-title fs-6 fw-semibold">
+                <a
+                  [routerLink]="['/products', item.id]"
+                  class="text-dark text-decoration-none stretched-link"
+                >
+                  {{ item.title }}
+                </a>
+              </h5>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2">
+                <span class="fw-bold fs-5">\${{ item.price }}</span>
+                <span class="text-primary small fw-semibold">Details &rarr;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  } @else {
+    <div class="alert alert-light border text-center">
+      Browse our <a routerLink="/products" class="alert-link">full product catalog</a> to explore available items.
+    </div>
+  }
+</section>
+`,
+			styles: ["/* src/app/home/home.css */\n.hero-slide {\n  min-height: 430px;\n}\n.slide-dark {\n  background:\n    linear-gradient(\n      135deg,\n      #161b22 0%,\n      #2b3035 100%);\n}\n.slide-ocean {\n  background:\n    linear-gradient(\n      135deg,\n      #0f2942 0%,\n      #1d4e78 100%);\n}\n.slide-warm {\n  background:\n    linear-gradient(\n      135deg,\n      #3b2314 0%,\n      #6f4226 100%);\n}\n.hero-icon-badge {\n  width: 210px;\n  height: 210px;\n  border-radius: 50%;\n  background: rgba(255, 255, 255, 0.08);\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  font-size: 5rem;\n  color: #ffc107;\n}\n.card-img-top {\n  height: 190px;\n  object-fit: contain;\n}\n.featured-card {\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n.featured-card:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;\n}\n"]
+		}]
+	}], () => [{ type: __vite_ssr_import_0__.Api }], null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.ɵsetClassDebugInfo(Home, {
+		className: "Home",
+		filePath: "src/app/home/home.ts",
+		lineNumber: 22
+	});
+})();
+// src/app/home/home.spec.ts
+describe("Home", () => {
+	let component;
+	let fixture;
+	beforeEach(async () => {
+		await __vite_ssr_import_4__.TestBed.configureTestingModule({
+			imports: [Home],
+			providers: [
+				(0,__vite_ssr_import_2__.provideHttpClient)(),
+				(0,__vite_ssr_import_3__.provideHttpClientTesting)(),
+				(0,__vite_ssr_import_5__.provideRouter)([])
+			]
+		}).compileComponents();
+		fixture = __vite_ssr_import_4__.TestBed.createComponent(Home);
+		component = fixture.componentInstance;
+		await fixture.whenStable();
+	});
+	it("should create", () => {
+		expect(component).toBeTruthy();
+	});
+	it("should define 3 carousel slides", () => {
+		expect(component.slides.length).toBe(3);
+	});
+});
+//# debugId=8a560083-9509-5fc7-86a8-c5d9a13047dc
+//# sourceMappingURL=spec-app-home-home.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL2hvbWUvaG9tZS5zcGVjLnRzIix7InVybHMiOiI1IiwiaWRzIjoiNiJ9LFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIiwiMTMiXSxbXSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiIsIjEzIl0se30sIi9jaHVuay00SVNUUjMyMy5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29tbW9uL2Zlc20yMDIyL2h0dHAubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb21tb24vZmVzbTIwMjIvaHR0cC10ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiXQ==
+//# vitestSourceMap={"version":3,"mappings":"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GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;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","names":["\\u0275\\u0275element","\\u0275\\u0275classProp","\\u0275\\u0275elementStart","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275advance","\\u0275\\u0275classMap","\\u0275\\u0275textInterpolate1","\\u0275\\u0275textInterpolate","\\u0275\\u0275property","\\u0275\\u0275pureFunction1","\\u0275\\u0275repeaterCreate","\\u0275\\u0275repeater","\\u0275\\u0275directiveInject","\\u0275\\u0275conditionalCreate","\\u0275\\u0275conditional"],"ignoreList":[],"sources":["home.spec.ts","home.ts","home.html"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { provideHttpClientTesting } from '@angular/common/http/testing';\nimport { ComponentFixture, TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { Home } from './home';\n\ndescribe('Home', () => {\n  let component: Home;\n  let fixture: ComponentFixture<Home>;\n\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [Home],\n      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],\n    }).compileComponents();\n\n    fixture = TestBed.createComponent(Home);\n    component = fixture.componentInstance;\n    await fixture.whenStable();\n  });\n\n  it('should create', () => {\n    expect(component).toBeTruthy();\n  });\n\n  it('should define 3 carousel slides', () => {\n    expect(component.slides.length).toBe(3);\n  });\n});\n","import { Component, OnInit, signal } from '@angular/core';\nimport { RouterLink } from '@angular/router';\nimport { Api, ProductItem } from '../api';\n\ninterface CarouselSlide {\n  id: number;\n  badge: string;\n  title: string;\n  subtitle: string;\n  ctaLabel: string;\n  ctaLink: string;\n  themeClass: string;\n  iconClass: string;\n}\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-home',\n  styleUrl: './home.css',\n  templateUrl: './home.html',\n})\nexport class Home implements OnInit {\n  readonly slides: CarouselSlide[] = [\n    {\n      id: 0,\n      badge: 'New Season Collection',\n      title: 'Elevate Your Everyday Wardrobe & Gear',\n      subtitle:\n        'Discover timeless apparel, precision electronics, and fine accessories curated for daily reliability.',\n      ctaLabel: 'Shop All Products',\n      ctaLink: '/products',\n      themeClass: 'slide-dark',\n      iconClass: 'bi-stars',\n    },\n    {\n      id: 1,\n      badge: 'Smart Electronics',\n      title: 'Performance Tech Built to Keep Up',\n      subtitle:\n        'Explore high-capacity storage, crisp displays, and everyday workspace essentials at honest prices.',\n      ctaLabel: 'Browse Catalog',\n      ctaLink: '/products',\n      themeClass: 'slide-ocean',\n      iconClass: 'bi-cpu',\n    },\n    {\n      id: 2,\n      badge: 'Craft & Transparency',\n      title: 'Thoughtfully Sourced, Backed by Care',\n      subtitle:\n        'Learn how we select every product and deliver a seamless shopping experience from click to doorstep.',\n      ctaLabel: 'Read About Us',\n      ctaLink: '/about',\n      themeClass: 'slide-warm',\n      iconClass: 'bi-award',\n    },\n  ];\n\n  featuredProducts = signal<ProductItem[]>([]);\n  loading = signal<boolean>(true);\n\n  constructor(private apiService: Api) {}\n\n  ngOnInit() {\n    this.apiService.getProducts().subscribe({\n      next: (res) => {\n        this.featuredProducts.set(res.slice(0, 4));\n        this.loading.set(false);\n      },\n      error: () => {\n        this.loading.set(false);\n      },\n    });\n  }\n}\n","<section aria-label=\"Featured collections\">\n  <div id=\"heroCarousel\" class=\"carousel slide\" data-bs-ride=\"carousel\">\n    <div class=\"carousel-indicators\">\n      @for (slide of slides; track slide.id) {\n        <button\n          type=\"button\"\n          data-bs-target=\"#heroCarousel\"\n          [attr.data-bs-slide-to]=\"slide.id\"\n          [class.active]=\"slide.id === 0\"\n          [attr.aria-current]=\"slide.id === 0 ? 'true' : null\"\n          [attr.aria-label]=\"'Slide ' + (slide.id + 1)\"\n        ></button>\n      }\n    </div>\n\n    <div class=\"carousel-inner\">\n      @for (slide of slides; track slide.id) {\n        <div class=\"carousel-item\" [class.active]=\"slide.id === 0\">\n          <div class=\"hero-slide d-flex align-items-center text-white\" [class]=\"slide.themeClass\">\n            <div class=\"container py-5\">\n              <div class=\"row align-items-center g-4\">\n                <div class=\"col-lg-7\">\n                  <span class=\"badge bg-warning text-dark text-uppercase fw-semibold px-3 py-2 mb-3\">\n                    {{ slide.badge }}\n                  </span>\n                  <h1 class=\"display-5 fw-bold mb-3\">{{ slide.title }}</h1>\n                  <p class=\"lead text-white-50 mb-4\">{{ slide.subtitle }}</p>\n                  <div class=\"d-flex flex-wrap gap-3\">\n                    <a [routerLink]=\"slide.ctaLink\" class=\"btn btn-warning btn-lg fw-semibold px-4\">\n                      {{ slide.ctaLabel }}\n                    </a>\n                    <a routerLink=\"/products\" class=\"btn btn-outline-light btn-lg px-4\">\n                      Explore Catalog\n                    </a>\n                  </div>\n                </div>\n                <div class=\"col-lg-5 d-none d-lg-flex justify-content-center\">\n                  <div class=\"hero-icon-badge d-flex align-items-center justify-content-center\">\n                    <i class=\"bi\" [class]=\"slide.iconClass\"></i>\n                  </div>\n                </div>\n              </div>\n            </div>\n          </div>\n        </div>\n      }\n    </div>\n\n    <button\n      class=\"carousel-control-prev\"\n      type=\"button\"\n      data-bs-target=\"#heroCarousel\"\n      data-bs-slide=\"prev\"\n    >\n      <span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"></span>\n      <span class=\"visually-hidden\">Previous</span>\n    </button>\n    <button\n      class=\"carousel-control-next\"\n      type=\"button\"\n      data-bs-target=\"#heroCarousel\"\n      data-bs-slide=\"next\"\n    >\n      <span class=\"carousel-control-next-icon\" aria-hidden=\"true\"></span>\n      <span class=\"visually-hidden\">Next</span>\n    </button>\n  </div>\n</section>\n\n<section class=\"bg-light py-4 border-bottom\">\n  <div class=\"container\">\n    <div class=\"row g-3 text-center text-md-start\">\n      <div class=\"col-md-4\">\n        <div class=\"d-flex align-items-center justify-content-center justify-content-md-start gap-3\">\n          <i class=\"bi bi-truck fs-3 text-dark\"></i>\n          <div>\n            <h6 class=\"fw-bold mb-0\">Fast &amp; Free Shipping</h6>\n            <small class=\"text-muted\">On all orders over $50</small>\n          </div>\n        </div>\n      </div>\n      <div class=\"col-md-4\">\n        <div class=\"d-flex align-items-center justify-content-center justify-content-md-start gap-3\">\n          <i class=\"bi bi-shield-check fs-3 text-dark\"></i>\n          <div>\n            <h6 class=\"fw-bold mb-0\">Quality Guaranteed</h6>\n            <small class=\"text-muted\">Verified items &amp; secure checkout</small>\n          </div>\n        </div>\n      </div>\n      <div class=\"col-md-4\">\n        <div class=\"d-flex align-items-center justify-content-center justify-content-md-start gap-3\">\n          <i class=\"bi bi-arrow-counterclockwise fs-3 text-dark\"></i>\n          <div>\n            <h6 class=\"fw-bold mb-0\">30-Day Returns</h6>\n            <small class=\"text-muted\">Simple, no-questions-asked policy</small>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>\n\n<section class=\"container my-5\">\n  <div class=\"d-flex justify-content-between align-items-end mb-4\">\n    <div>\n      <h2 class=\"h3 fw-bold mb-1\">Featured Products</h2>\n      <p class=\"text-muted mb-0\">Handpicked favorites from our current catalog.</p>\n    </div>\n    <a routerLink=\"/products\" class=\"btn btn-outline-dark btn-sm fw-semibold\">\n      View All <i class=\"bi bi-arrow-right ms-1\"></i>\n    </a>\n  </div>\n\n  @if (loading()) {\n    <div class=\"text-center py-4\">\n      <div class=\"spinner-border text-dark\" role=\"status\">\n        <span class=\"visually-hidden\">Loading featured products...</span>\n      </div>\n    </div>\n  } @else if (featuredProducts().length > 0) {\n    <div class=\"row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4\">\n      @for (item of featuredProducts(); track item.id) {\n        <div class=\"col\">\n          <div class=\"card h-100 border-0 shadow-sm featured-card\">\n            <img [src]=\"item.image\" class=\"card-img-top p-3\" [alt]=\"item.title\" />\n            <div class=\"card-body d-flex flex-column\">\n              <span class=\"badge bg-light text-secondary text-capitalize align-self-start mb-2\">\n                {{ item.category }}\n              </span>\n              <h5 class=\"card-title fs-6 fw-semibold\">\n                <a\n                  [routerLink]=\"['/products', item.id]\"\n                  class=\"text-dark text-decoration-none stretched-link\"\n                >\n                  {{ item.title }}\n                </a>\n              </h5>\n              <div class=\"d-flex justify-content-between align-items-center mt-auto pt-2\">\n                <span class=\"fw-bold fs-5\">${{ item.price }}</span>\n                <span class=\"text-primary small fw-semibold\">Details &rarr;</span>\n              </div>\n            </div>\n          </div>\n        </div>\n      }\n    </div>\n  } @else {\n    <div class=\"alert alert-light border text-center\">\n      Browse our <a routerLink=\"/products\" class=\"alert-link\">full product catalog</a> to explore available items.\n    </div>\n  }\n</section>\n"],"file":"/src/app/home/home.spec.ts"}

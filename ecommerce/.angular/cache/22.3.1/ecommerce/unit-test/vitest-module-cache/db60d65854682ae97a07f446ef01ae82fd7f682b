@@ -1,0 +1,237 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-4ISTR323.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["HttpTestingController","provideHttpClientTesting"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/product/product.spec.ts
+
+
+
+
+// src/app/product/product.ts
+
+
+
+var _c0 = (a0) => ["/products", a0];
+var _forTrack0 = ($index, $item) => $item.id;
+function Product_For_5_Template(rf, ctx) {
+	if (rf & 1) {
+		__vite_ssr_import_8__.ɵɵelementStart(0, "div", 3)(1, "div", 4);
+		__vite_ssr_import_8__.ɵɵelement(2, "img", 5);
+		__vite_ssr_import_8__.ɵɵelementStart(3, "div", 6)(4, "h5", 7);
+		__vite_ssr_import_8__.ɵɵtext(5);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(6, "p", 8);
+		__vite_ssr_import_8__.ɵɵtext(7);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(8, "div", 9)(9, "p", 10);
+		__vite_ssr_import_8__.ɵɵtext(10);
+		__vite_ssr_import_8__.ɵɵelementEnd();
+		__vite_ssr_import_8__.ɵɵelementStart(11, "a", 11);
+		__vite_ssr_import_8__.ɵɵtext(12, " View Details ");
+		__vite_ssr_import_8__.ɵɵelementEnd()()()()();
+	};
+	if (rf & 2) {
+		const item_r1 = ctx.$implicit;
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵproperty("src", item_r1.image)("alt", item_r1.title);
+		__vite_ssr_import_8__.ɵɵadvance(3);
+		__vite_ssr_import_8__.ɵɵtextInterpolate(item_r1.title);
+		__vite_ssr_import_8__.ɵɵadvance(2);
+		__vite_ssr_import_8__.ɵɵtextInterpolate(item_r1.description);
+		__vite_ssr_import_8__.ɵɵadvance(3);
+		__vite_ssr_import_8__.ɵɵtextInterpolate1("$", item_r1.price);
+		__vite_ssr_import_8__.ɵɵadvance();
+		__vite_ssr_import_8__.ɵɵproperty("routerLink", __vite_ssr_import_8__.ɵɵpureFunction1(6, _c0, item_r1.id));
+	}
+}
+var Product = class _Product {
+	constructor(apiService) {
+		this.apiService = apiService;
+	}
+	apiService;
+	cards = (0,__vite_ssr_import_6__.signal)([], ...ngDevMode ? [{ debugName: "cards" }] : 
+	/* istanbul ignore next */
+	[]);
+	ngOnInit() {
+		this.apiService.getProducts().subscribe((res) => {
+			this.cards.set(res);
+		});
+	}
+	static ɵfac = function Product_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Product)(__vite_ssr_import_8__.ɵɵdirectiveInject((0,__vite_ssr_import_0__.Api)));
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_8__.ɵɵdefineComponent({
+		type: _Product,
+		selectors: [["app-product"]],
+		decls: 6,
+		vars: 0,
+		consts: [
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				1,
+				"h4",
+				"mb-4"
+			],
+			[
+				1,
+				"row",
+				"row-cols-1",
+				"row-cols-sm-2",
+				"row-cols-md-3",
+				"row-cols-lg-4",
+				"g-4"
+			],
+			[1, "col"],
+			[
+				1,
+				"card",
+				"h-100",
+				"bg-white"
+			],
+			[
+				1,
+				"card-img-top",
+				"p-3",
+				3,
+				"src",
+				"alt"
+			],
+			[
+				1,
+				"card-body",
+				"d-flex",
+				"flex-column"
+			],
+			[1, "card-title"],
+			[
+				1,
+				"card-text",
+				"text-muted",
+				"small"
+			],
+			[1, "mt-auto"],
+			[
+				1,
+				"fw-bold",
+				"mb-2"
+			],
+			[
+				1,
+				"btn",
+				"btn-outline-dark",
+				"btn-sm",
+				"w-100",
+				3,
+				"routerLink"
+			]
+		],
+		template: function Product_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_8__.ɵɵelementStart(0, "div", 0)(1, "h2", 1);
+				__vite_ssr_import_8__.ɵɵtext(2, "Products");
+				__vite_ssr_import_8__.ɵɵelementEnd();
+				__vite_ssr_import_8__.ɵɵelementStart(3, "div", 2);
+				__vite_ssr_import_8__.ɵɵrepeaterCreate(4, Product_For_5_Template, 13, 8, "div", 3, _forTrack0);
+				__vite_ssr_import_8__.ɵɵelementEnd()();
+			};
+			if (rf & 2) {
+				__vite_ssr_import_8__.ɵɵadvance(4);
+				__vite_ssr_import_8__.ɵɵrepeater(ctx.cards());
+			}
+		},
+		dependencies: [__vite_ssr_import_7__.RouterLink],
+		styles: ["\n.card-img-top[_ngcontent-%COMP%] {\n  height: 200px;\n  object-fit: contain;\n}\n.card-text[_ngcontent-%COMP%] {\n  display: -webkit-box;\n  -webkit-line-clamp: 3;\n  -webkit-box-orient: vertical;\n  overflow: hidden;\n}"]
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.ɵsetClassMetadata(Product, [{
+		type: __vite_ssr_import_6__.Component,
+		args: [{
+			imports: [__vite_ssr_import_7__.RouterLink],
+			selector: "app-product",
+			template: `<div class="container my-5">
+  <h2 class="h4 mb-4">Products</h2>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+    @for (item of cards(); track item.id) {
+      <div class="col">
+        <div class="card h-100 bg-white">
+          <img [src]="item.image" class="card-img-top p-3" [alt]="item.title" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">{{ item.title }}</h5>
+            <p class="card-text text-muted small">{{ item.description }}</p>
+            <div class="mt-auto">
+              <p class="fw-bold mb-2">\${{ item.price }}</p>
+              <a [routerLink]="['/products', item.id]" class="btn btn-outline-dark btn-sm w-100">
+                View Details
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
+`,
+			styles: ["/* src/app/product/product.css */\n.card-img-top {\n  height: 200px;\n  object-fit: contain;\n}\n.card-text {\n  display: -webkit-box;\n  -webkit-line-clamp: 3;\n  -webkit-box-orient: vertical;\n  overflow: hidden;\n}\n"]
+		}]
+	}], () => [{ type: __vite_ssr_import_0__.Api }], null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_8__.ɵsetClassDebugInfo(Product, {
+		className: "Product",
+		filePath: "src/app/product/product.ts",
+		lineNumber: 11
+	});
+})();
+// src/app/product/product.spec.ts
+describe("Product", () => {
+	let component;
+	let fixture;
+	let httpMock;
+	beforeEach(async () => {
+		await __vite_ssr_import_4__.TestBed.configureTestingModule({
+			imports: [Product],
+			providers: [
+				(0,__vite_ssr_import_2__.provideHttpClient)(),
+				(0,__vite_ssr_import_3__.provideHttpClientTesting)(),
+				(0,__vite_ssr_import_5__.provideRouter)([])
+			]
+		}).compileComponents();
+		httpMock = __vite_ssr_import_4__.TestBed.inject((0,__vite_ssr_import_3__.HttpTestingController));
+		fixture = __vite_ssr_import_4__.TestBed.createComponent(Product);
+		component = fixture.componentInstance;
+		fixture.detectChanges();
+	});
+	it("should create and render a View Details button for each product", () => {
+		const req = httpMock.expectOne("https://fakestoreapi.com/products");
+		req.flush([{
+			id: 7,
+			title: "Test Ring",
+			price: 9.99,
+			description: "Silver ring",
+			category: "jewelery",
+			image: "https://example.com/ring.png"
+		}]);
+		fixture.detectChanges();
+		expect(component).toBeTruthy();
+		const compiled = fixture.nativeElement;
+		const detailBtn = compiled.querySelector("a.btn[href=\"/products/7\"]");
+		expect(detailBtn?.textContent?.trim()).toBe("View Details");
+	});
+});
+//# debugId=e366c321-d76c-53c6-976b-2ae28cbaed6e
+//# sourceMappingURL=spec-app-product-product.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9zcmMvYXBwL3Byb2R1Y3QvcHJvZHVjdC5zcGVjLnRzIix7InVybHMiOiI1IiwiaWRzIjoiNiJ9LFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIiwiMTMiXSxbXSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiIsIjEzIl0se30sIi9jaHVuay00SVNUUjMyMy5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29tbW9uL2Zlc20yMDIyL2h0dHAubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb21tb24vZmVzbTIwMjIvaHR0cC10ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiXQ==
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;AAAA;AACA;AACA;AACA;ACHA;AACA;;;;;;;;;;;;;;;;;ECGM,sBAAAA,eAAA,aAAiB;EAEb,sBAAAC,UAAA;EACA,sBAAAD,eAAA,aAA0C;EACjB,sBAAAE,OAAA;EAAgB,sBAAAC,aAAA;EACvC,sBAAAH,eAAA;EAAsC,sBAAAE,OAAA;EAAsB,sBAAAC,aAAA;EAC5D,sBAAAH,eAAA,aAAqB;EACK,sBAAAE,OAAA;EAAiB,sBAAAC,aAAA;EACzC,sBAAAH,eAAA;EACE,sBAAAE,OAAA;EACF,sBAAAC,aAAA,EAAI,EACA,EACF,EACF;;;;EAXC,sBAAAC,UAAA;EAAA,sBAAAC,WAAA,sBAAkB;EAEE,sBAAAD,UAAA;EAAA,sBAAAE,kBAAA;EACe,sBAAAF,UAAA;EAAA,sBAAAE,kBAAA;EAEZ,sBAAAF,UAAA;EAAA,sBAAAG,mBAAA;EACrB,sBAAAH,UAAA;EAAA,sBAAAC,WAAA,oCAAAG,gBAAA;;;ADFX,IAAO,UAAP,MAAO,SAAyB;CAGpC,YAAoB,YAAe;EAAf;CAAkB;CAAlB;CAFpB,QAAQ,iCAAsB;;;CAI9B,WAAQ;EACN,KAAK,WAAW,YAAW,EAAG,WAAW,QAAO;GAC9C,KAAK,MAAM,IAAI,GAAG;EACpB,CAAC;CACH;;mCATW,UAAO,sBAAAC,qBAAA;CAAA;;QAAP;EAAO;EAAA;EAAA;EAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;GAAA;GAAA;GAAA;IAAA;IAAA;IAAA;GAAA;GAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;IAAA;GAAA;EAAA;EAAA;GAAA;ICVpB,sBAAAT,eAAA,aAA4B;IACN,sBAAAE,OAAA;IAAQ,sBAAAC,aAAA;IAC5B,sBAAAH,eAAA;IACE,sBAAAU,iBAAA;IAiBF,sBAAAP,aAAA,EAAM;;;IAjBJ,sBAAAC,UAAA;IAAA,sBAAAO,WAAA,WAAO;;;iBDEC,gCAAU;EAAA;CAAA;;;4FAKT,SAAO;QANnB;;YACU,CAAC,gCAAU;GAAC,UACX;GAAa;;;;;;;;;;;;;;;;;;;;;;;GAAA;EAAA;;;;6FAIZ,SAAO;EAAA;EAAA;EAAA;CAAA;AAAA;;ADJpB,SAAS,iBAAiB;CACxB,IAAI;CACJ,IAAI;CACJ,IAAI;CAEJ,WAAW,YAAY;EACrB,MAAM,8BAAQ,uBAAuB;GACnC,SAAS,CAAC,OAAO;GACjB,WAAW;IAAC,6CAAkB;IAAG,oDAAyB;IAAG,wCAAc,CAAC,CAAC;GAAC;EAChF,CAAC,EAAE,kBAAkB;EAErB,WAAW,8BAAQ,UAAO,4CAAqB;EAC/C,UAAU,8BAAQ,gBAAgB,OAAO;EACzC,YAAY,QAAQ;EACpB,QAAQ,cAAc;CACxB,CAAC;CAED,GAAG,yEAAyE;EAC1E,MAAM,MAAM,SAAS,UAAU,mCAAmC;EAClE,IAAI,MAAM,CACR;GACE,IAAI;GACJ,OAAO;GACP,OAAO;GACP,aAAa;GACb,UAAU;GACV,OAAO;EACT,CACF,CAAC;EACD,QAAQ,cAAc;EAEtB,OAAO,SAAS,EAAE,WAAW;EAC7B,MAAM,WAAW,QAAQ;EACzB,MAAM,YAAY,SAAS,cAAc,6BAA2B;EACpE,OAAO,WAAW,aAAa,KAAK,CAAC,EAAE,KAAK,cAAc;CAC5D,CAAC;AACH,CAAC","names":["\\u0275\\u0275elementStart","\\u0275\\u0275element","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275advance","\\u0275\\u0275property","\\u0275\\u0275textInterpolate","\\u0275\\u0275textInterpolate1","\\u0275\\u0275pureFunction1","\\u0275\\u0275directiveInject","\\u0275\\u0275repeaterCreate","\\u0275\\u0275repeater"],"ignoreList":[],"sources":["product.spec.ts","product.ts","product.html"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';\nimport { ComponentFixture, TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { Product } from './product';\n\ndescribe('Product', () => {\n  let component: Product;\n  let fixture: ComponentFixture<Product>;\n  let httpMock: HttpTestingController;\n\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [Product],\n      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],\n    }).compileComponents();\n\n    httpMock = TestBed.inject(HttpTestingController);\n    fixture = TestBed.createComponent(Product);\n    component = fixture.componentInstance;\n    fixture.detectChanges();\n  });\n\n  it('should create and render a View Details button for each product', () => {\n    const req = httpMock.expectOne('https://fakestoreapi.com/products');\n    req.flush([\n      {\n        id: 7,\n        title: 'Test Ring',\n        price: 9.99,\n        description: 'Silver ring',\n        category: 'jewelery',\n        image: 'https://example.com/ring.png',\n      },\n    ]);\n    fixture.detectChanges();\n\n    expect(component).toBeTruthy();\n    const compiled = fixture.nativeElement as HTMLElement;\n    const detailBtn = compiled.querySelector('a.btn[href=\"/products/7\"]');\n    expect(detailBtn?.textContent?.trim()).toBe('View Details');\n  });\n});\n","import { Component, OnInit, signal } from '@angular/core';\nimport { RouterLink } from '@angular/router';\nimport { Api, ProductItem } from '../api';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-product',\n  styleUrl: './product.css',\n  templateUrl: './product.html',\n})\nexport class Product implements OnInit {\n  cards = signal<ProductItem[]>([]);\n\n  constructor(private apiService: Api) {}\n\n  ngOnInit() {\n    this.apiService.getProducts().subscribe((res) => {\n      this.cards.set(res);\n    });\n  }\n}\n","<div class=\"container my-5\">\n  <h2 class=\"h4 mb-4\">Products</h2>\n  <div class=\"row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4\">\n    @for (item of cards(); track item.id) {\n      <div class=\"col\">\n        <div class=\"card h-100 bg-white\">\n          <img [src]=\"item.image\" class=\"card-img-top p-3\" [alt]=\"item.title\" />\n          <div class=\"card-body d-flex flex-column\">\n            <h5 class=\"card-title\">{{ item.title }}</h5>\n            <p class=\"card-text text-muted small\">{{ item.description }}</p>\n            <div class=\"mt-auto\">\n              <p class=\"fw-bold mb-2\">${{ item.price }}</p>\n              <a [routerLink]=\"['/products', item.id]\" class=\"btn btn-outline-dark btn-sm w-100\">\n                View Details\n              </a>\n            </div>\n          </div>\n        </div>\n      </div>\n    }\n  </div>\n</div>\n"],"file":"/src/app/product/product.spec.ts"}

@@ -1,0 +1,156 @@
+__vite_ssr_exportName__("Footer", () => { try { return Footer } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/forms/fesm2022/forms.mjs", {"importedNames":["FormsModule"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/forms/fesm2022/forms.mjs");
+// src/app/footer/footer.ts
+
+
+
+
+
+function Footer_Conditional_55_Template(rf, ctx) {
+  if (rf & 1) {
+    __vite_ssr_import_3__.\u0275\u0275elementStart(0, "p", 30);
+    __vite_ssr_import_3__.\u0275\u0275element(1, "i", 34);
+    __vite_ssr_import_3__.\u0275\u0275text(2, "Thanks for subscribing! ");
+    __vite_ssr_import_3__.\u0275\u0275elementEnd();
+  }
+}
+var Footer = class _Footer {
+  currentYear = (/* @__PURE__ */ new Date()).getFullYear();
+  newsletterEmail = "";
+  subscribed = (0,__vite_ssr_import_0__.signal)(
+    false,
+    ...ngDevMode ? [{ debugName: "subscribed" }] : (
+      /* istanbul ignore next */
+      []
+    )
+  );
+  subscribe() {
+    if (!this.newsletterEmail.trim()) {
+      return;
+    };
+    this.subscribed.set(true);
+    this.newsletterEmail = "";
+  }
+  static \u0275fac = function Footer_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Footer)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_3__.\u0275\u0275defineComponent({ type: _Footer, selectors: [["app-footer"]], decls: 62, vars: 3, consts: [[1, "bg-dark", "text-light", "pt-5", "pb-4", "mt-auto"], [1, "container"], [1, "row", "g-4"], [1, "col-lg-4", "col-md-6"], ["routerLink", "/", 1, "text-decoration-none", "text-white", "d-inline-flex", "align-items-center", "gap-2", "fs-4", "fw-bold", "mb-3"], [1, "bi", "bi-bag-heart-fill", "text-warning"], [1, "text-secondary", "small", "mb-3"], [1, "d-flex", "gap-3"], ["href", "#", "aria-label", "Instagram", 1, "text-secondary", "footer-social", 3, "click"], [1, "bi", "bi-instagram", "fs-5"], ["href", "#", "aria-label", "Twitter", 1, "text-secondary", "footer-social", 3, "click"], [1, "bi", "bi-twitter-x", "fs-5"], ["href", "#", "aria-label", "Facebook", 1, "text-secondary", "footer-social", 3, "click"], [1, "bi", "bi-facebook", "fs-5"], [1, "col-lg-2", "col-md-6"], [1, "text-uppercase", "fw-semibold", "mb-3", "text-warning"], [1, "list-unstyled", "small", "d-flex", "flex-column", "gap-2"], ["routerLink", "/", 1, "footer-link"], ["routerLink", "/products", 1, "footer-link"], ["routerLink", "/about", 1, "footer-link"], [1, "col-lg-3", "col-md-6"], [1, "list-unstyled", "small", "text-secondary", "d-flex", "flex-column", "gap-2"], [1, "bi", "bi-truck", "me-2", "text-light"], [1, "bi", "bi-arrow-repeat", "me-2", "text-light"], [1, "bi", "bi-envelope", "me-2", "text-light"], [1, "bi", "bi-geo-alt", "me-2", "text-light"], [1, "text-secondary", "small"], [1, "input-group", "input-group-sm", 3, "ngSubmit"], ["type", "email", "placeholder", "Your email address", "name", "newsletterEmail", "required", "", 1, "form-control", 3, "ngModelChange", "ngModel"], ["type", "submit", 1, "btn", "btn-warning", "fw-semibold"], [1, "text-success", "small", "mt-2", "mb-0"], [1, "border-secondary", "my-4"], [1, "d-flex", "flex-column", "flex-sm-row", "justify-content-between", "align-items-center", "gap-2", "small", "text-secondary"], [1, "mb-0"], [1, "bi", "bi-check-circle-fill", "me-1"]], template: function Footer_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_3__.\u0275\u0275elementStart(0, "footer", 0)(1, "div", 1)(2, "div", 2)(3, "div", 3)(4, "a", 4);
+      __vite_ssr_import_3__.\u0275\u0275element(5, "i", 5);
+      __vite_ssr_import_3__.\u0275\u0275elementStart(6, "span");
+      __vite_ssr_import_3__.\u0275\u0275text(7, "ShopSphere");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(8, "p", 6);
+      __vite_ssr_import_3__.\u0275\u0275text(9, " Curated essentials across fashion, electronics, and jewelry. Designed for effortless discovery, transparent pricing, and reliable delivery. ");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(10, "div", 7)(11, "a", 8);
+      __vite_ssr_import_3__.\u0275\u0275listener("click", function Footer_Template_a_click_11_listener($event) {
+        return $event.preventDefault();
+      });
+      __vite_ssr_import_3__.\u0275\u0275element(12, "i", 9);
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(13, "a", 10);
+      __vite_ssr_import_3__.\u0275\u0275listener("click", function Footer_Template_a_click_13_listener($event) {
+        return $event.preventDefault();
+      });
+      __vite_ssr_import_3__.\u0275\u0275element(14, "i", 11);
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(15, "a", 12);
+      __vite_ssr_import_3__.\u0275\u0275listener("click", function Footer_Template_a_click_15_listener($event) {
+        return $event.preventDefault();
+      });
+      __vite_ssr_import_3__.\u0275\u0275element(16, "i", 13);
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()()();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(17, "div", 14)(18, "h6", 15);
+      __vite_ssr_import_3__.\u0275\u0275text(19, "Explore");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(20, "ul", 16)(21, "li")(22, "a", 17);
+      __vite_ssr_import_3__.\u0275\u0275text(23, "Home");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(24, "li")(25, "a", 18);
+      __vite_ssr_import_3__.\u0275\u0275text(26, "Products");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(27, "li")(28, "a", 19);
+      __vite_ssr_import_3__.\u0275\u0275text(29, "About Us");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()()()();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(30, "div", 20)(31, "h6", 15);
+      __vite_ssr_import_3__.\u0275\u0275text(32, "Customer Care");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(33, "ul", 21)(34, "li");
+      __vite_ssr_import_3__.\u0275\u0275element(35, "i", 22);
+      __vite_ssr_import_3__.\u0275\u0275text(36, "Free Shipping Over $50");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(37, "li");
+      __vite_ssr_import_3__.\u0275\u0275element(38, "i", 23);
+      __vite_ssr_import_3__.\u0275\u0275text(39, "30-Day Hassle-Free Returns");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(40, "li");
+      __vite_ssr_import_3__.\u0275\u0275element(41, "i", 24);
+      __vite_ssr_import_3__.\u0275\u0275text(42, "support@shopsphere.example");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(43, "li");
+      __vite_ssr_import_3__.\u0275\u0275element(44, "i", 25);
+      __vite_ssr_import_3__.\u0275\u0275text(45, "120 Market Street, Suite 400");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()()();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(46, "div", 20)(47, "h6", 15);
+      __vite_ssr_import_3__.\u0275\u0275text(48, "Newsletter");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(49, "p", 26);
+      __vite_ssr_import_3__.\u0275\u0275text(50, "Get updates on new arrivals and seasonal offers.");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(51, "form", 27);
+      __vite_ssr_import_3__.\u0275\u0275listener("ngSubmit", function Footer_Template_form_ngSubmit_51_listener() {
+        return ctx.subscribe();
+      });
+      __vite_ssr_import_3__.\u0275\u0275elementStart(52, "input", 28);
+      __vite_ssr_import_3__.\u0275\u0275controlCreate();
+      __vite_ssr_import_3__.\u0275\u0275twoWayListener("ngModelChange", function Footer_Template_input_ngModelChange_52_listener($event) {
+        __vite_ssr_import_3__.\u0275\u0275twoWayBindingSet(ctx.newsletterEmail, $event) || (ctx.newsletterEmail = $event);
+        return $event;
+      });
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(53, "button", 29);
+      __vite_ssr_import_3__.\u0275\u0275text(54, "Join");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_3__.\u0275\u0275conditionalCreate(55, Footer_Conditional_55_Template, 3, 0, "p", 30);
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_3__.\u0275\u0275element(56, "hr", 31);
+      __vite_ssr_import_3__.\u0275\u0275elementStart(57, "div", 32)(58, "p", 33);
+      __vite_ssr_import_3__.\u0275\u0275text(59);
+      __vite_ssr_import_3__.\u0275\u0275elementEnd();
+      __vite_ssr_import_3__.\u0275\u0275elementStart(60, "p", 33);
+      __vite_ssr_import_3__.\u0275\u0275text(61, "Built with Angular & Bootstrap");
+      __vite_ssr_import_3__.\u0275\u0275elementEnd()()()();
+    };
+    if (rf & 2) {
+      __vite_ssr_import_3__.\u0275\u0275advance(52);
+      __vite_ssr_import_3__.\u0275\u0275twoWayProperty("ngModel", ctx.newsletterEmail);
+      __vite_ssr_import_3__.\u0275\u0275control();
+      __vite_ssr_import_3__.\u0275\u0275advance(3);
+      __vite_ssr_import_3__.\u0275\u0275conditional(ctx.subscribed() ? 55 : -1);
+      __vite_ssr_import_3__.\u0275\u0275advance(4);
+      __vite_ssr_import_3__.\u0275\u0275textInterpolate1("\xA9 ", ctx.currentYear, " ShopSphere. All rights reserved.");
+    }
+  }, dependencies: [__vite_ssr_import_2__.RouterLink, __vite_ssr_import_1__.FormsModule, __vite_ssr_import_4__.\u0275NgNoValidate, __vite_ssr_import_4__.DefaultValueAccessor, __vite_ssr_import_4__.NgControlStatus, __vite_ssr_import_4__.NgControlStatusGroup, __vite_ssr_import_4__.RequiredValidator, __vite_ssr_import_4__.NgModel, __vite_ssr_import_4__.NgForm], styles: ["\n.footer-link[_ngcontent-%COMP%] {\n  color: #adb5bd;\n  text-decoration: none;\n  transition: color 0.15s ease;\n}\n.footer-link[_ngcontent-%COMP%]:hover {\n  color: #ffffff;\n}\n.footer-social[_ngcontent-%COMP%]:hover {\n  color: #ffc107 !important;\n}"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_3__.\u0275setClassMetadata(Footer, [{
+    type: __vite_ssr_import_0__.Component,
+    args: [{ imports: [__vite_ssr_import_2__.RouterLink, __vite_ssr_import_1__.FormsModule], selector: "app-footer", template: '<footer class="bg-dark text-light pt-5 pb-4 mt-auto">\n  <div class="container">\n    <div class="row g-4">\n      <div class="col-lg-4 col-md-6">\n        <a\n          routerLink="/"\n          class="text-decoration-none text-white d-inline-flex align-items-center gap-2 fs-4 fw-bold mb-3"\n        >\n          <i class="bi bi-bag-heart-fill text-warning"></i>\n          <span>ShopSphere</span>\n        </a>\n        <p class="text-secondary small mb-3">\n          Curated essentials across fashion, electronics, and jewelry. Designed for effortless\n          discovery, transparent pricing, and reliable delivery.\n        </p>\n        <div class="d-flex gap-3">\n          <a href="#" class="text-secondary footer-social" aria-label="Instagram" (click)="$event.preventDefault()">\n            <i class="bi bi-instagram fs-5"></i>\n          </a>\n          <a href="#" class="text-secondary footer-social" aria-label="Twitter" (click)="$event.preventDefault()">\n            <i class="bi bi-twitter-x fs-5"></i>\n          </a>\n          <a href="#" class="text-secondary footer-social" aria-label="Facebook" (click)="$event.preventDefault()">\n            <i class="bi bi-facebook fs-5"></i>\n          </a>\n        </div>\n      </div>\n\n      <div class="col-lg-2 col-md-6">\n        <h6 class="text-uppercase fw-semibold mb-3 text-warning">Explore</h6>\n        <ul class="list-unstyled small d-flex flex-column gap-2">\n          <li><a routerLink="/" class="footer-link">Home</a></li>\n          <li><a routerLink="/products" class="footer-link">Products</a></li>\n          <li><a routerLink="/about" class="footer-link">About Us</a></li>\n        </ul>\n      </div>\n\n      <div class="col-lg-3 col-md-6">\n        <h6 class="text-uppercase fw-semibold mb-3 text-warning">Customer Care</h6>\n        <ul class="list-unstyled small text-secondary d-flex flex-column gap-2">\n          <li><i class="bi bi-truck me-2 text-light"></i>Free Shipping Over $50</li>\n          <li><i class="bi bi-arrow-repeat me-2 text-light"></i>30-Day Hassle-Free Returns</li>\n          <li><i class="bi bi-envelope me-2 text-light"></i>support&#64;shopsphere.example</li>\n          <li><i class="bi bi-geo-alt me-2 text-light"></i>120 Market Street, Suite 400</li>\n        </ul>\n      </div>\n\n      <div class="col-lg-3 col-md-6">\n        <h6 class="text-uppercase fw-semibold mb-3 text-warning">Newsletter</h6>\n        <p class="text-secondary small">Get updates on new arrivals and seasonal offers.</p>\n        <form class="input-group input-group-sm" (ngSubmit)="subscribe()">\n          <input\n            type="email"\n            class="form-control"\n            placeholder="Your email address"\n            name="newsletterEmail"\n            [(ngModel)]="newsletterEmail"\n            required\n          />\n          <button class="btn btn-warning fw-semibold" type="submit">Join</button>\n        </form>\n        @if (subscribed()) {\n          <p class="text-success small mt-2 mb-0">\n            <i class="bi bi-check-circle-fill me-1"></i>Thanks for subscribing!\n          </p>\n        }\n      </div>\n    </div>\n\n    <hr class="border-secondary my-4" />\n\n    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-secondary">\n      <p class="mb-0">&copy; {{ currentYear }} ShopSphere. All rights reserved.</p>\n      <p class="mb-0">Built with Angular &amp; Bootstrap</p>\n    </div>\n  </div>\n</footer>\n', styles: ["/* src/app/footer/footer.css */\n.footer-link {\n  color: #adb5bd;\n  text-decoration: none;\n  transition: color 0.15s ease;\n}\n.footer-link:hover {\n  color: #ffffff;\n}\n.footer-social:hover {\n  color: #ffc107 !important;\n}\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_3__.\u0275setClassDebugInfo(Footer, { className: "Footer", filePath: "src/app/footer/footer.ts", lineNumber: 11 });
+})();
+
+
+//# debugId=d9c053a7-60b3-575c-bc4a-87b173b8a42f
+//# sourceMappingURL=chunk-4XKU34CQ.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9jaHVuay00WEtVMzRDUS5qcyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSJdLFtdLFsiNyIsIjgiLCI5Il0se30sIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi9jb3JlLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvZm9ybXMvZmVzbTIwMjIvZm9ybXMubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9yb3V0ZXIvZmVzbTIwMjIvcm91dGVyLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;AACA;AACA;;;;;;;;;;;AC4DU;AACE;AAA4C;AAC9C;;;ADtDJ,IAAO,SAAP,MAAO,QAAM;EACR,eAAc,oBAAI,KAAI,GAAG,YAAW;EAC7C,kBAAkB;EAClB,aAAa;AAAA,IAAO;;;;;;EAEpB,YAAS;AACP,QAAI,CAAC,KAAK,gBAAgB,KAAI,GAAI;AAChC;IACF;AACA,SAAK,WAAW,IAAI,IAAI;AACxB,SAAK,kBAAkB;EACzB;;qCAXW,SAAM;EAAA;+FAAN,SAAM;AAAA;ACVnB,qEAAqD,aAC5B,aACA,aACY;AAK3B;AACA;AAAM;AAAU,qDAAO;AAEzB;AACE;AAEF;AACA,mEAA0B;AACgD;AAAA,eAAS;MAAuB;AACtG;AACF;AACA;AAAsE;AAAA,eAAS;MAAuB;AACpG;AACF;AACA;AAAuE;AAAA,eAAS;MAAuB;AACrG;AACF,qDAAI,EACA;AAGR,oEAA+B;AAC4B;AAAO;AAChE,mEAAyD,UACnD;AAAsC;AAAI,qDAAI;AAClD,+DAAI;AAA8C;AAAQ,qDAAI;AAC9D,+DAAI;AAA2C;AAAQ,qDAAI,EAAK,EAC7D;AAGP,oEAA+B;AAC4B;AAAa;AACtE,mEAAwE;AAClE;AAA2C;AAAsB;AACrE;AAAI;AAAkD;AAA0B;AAChF;AAAI;AAA8C;AAA8B;AAChF;AAAI;AAA6C;AAA4B,qDAAK,EAC/E;AAGP,oEAA+B;AAC4B;AAAU;AACnE;AAAgC;AAAgD;AAChF;AAAyC;AAAA,eAAY;MAAW;AAC9D;AAKE;AAAA;AAAA;AAAA;MAAA;AALF;AAQA;AAA0D;AAAI,qDAAS;AAEzE;AAKF,qDAAM;AAGR;AAEA,oEAAkH;AAChG;AAAyD;AACzE;AAAgB;AAAkC,qDAAI,EAClD,EACF;;;AAnBI;AAAA;AAAA;AAKJ;AAAA;AAWc;AAAA;;oBDnEV,kCAAY,mCAAW;;;kGAKtB,QAAM;UANlB;sBACU,CAAC,kCAAY,iCAAW,GAAC,UACxB,cAAY;;;;mGAIX,QAAM;AAAA","names":[],"ignoreList":[],"sources":["src/app/footer/footer.ts","src/app/footer/footer.html"],"sourcesContent":["import { Component, signal } from '@angular/core';\nimport { FormsModule } from '@angular/forms';\nimport { RouterLink } from '@angular/router';\n\n@Component({\n  imports: [RouterLink, FormsModule],\n  selector: 'app-footer',\n  styleUrl: './footer.css',\n  templateUrl: './footer.html',\n})\nexport class Footer {\n  readonly currentYear = new Date().getFullYear();\n  newsletterEmail = '';\n  subscribed = signal(false);\n\n  subscribe() {\n    if (!this.newsletterEmail.trim()) {\n      return;\n    }\n    this.subscribed.set(true);\n    this.newsletterEmail = '';\n  }\n}\n","<footer class=\"bg-dark text-light pt-5 pb-4 mt-auto\">\n  <div class=\"container\">\n    <div class=\"row g-4\">\n      <div class=\"col-lg-4 col-md-6\">\n        <a\n          routerLink=\"/\"\n          class=\"text-decoration-none text-white d-inline-flex align-items-center gap-2 fs-4 fw-bold mb-3\"\n        >\n          <i class=\"bi bi-bag-heart-fill text-warning\"></i>\n          <span>ShopSphere</span>\n        </a>\n        <p class=\"text-secondary small mb-3\">\n          Curated essentials across fashion, electronics, and jewelry. Designed for effortless\n          discovery, transparent pricing, and reliable delivery.\n        </p>\n        <div class=\"d-flex gap-3\">\n          <a href=\"#\" class=\"text-secondary footer-social\" aria-label=\"Instagram\" (click)=\"$event.preventDefault()\">\n            <i class=\"bi bi-instagram fs-5\"></i>\n          </a>\n          <a href=\"#\" class=\"text-secondary footer-social\" aria-label=\"Twitter\" (click)=\"$event.preventDefault()\">\n            <i class=\"bi bi-twitter-x fs-5\"></i>\n          </a>\n          <a href=\"#\" class=\"text-secondary footer-social\" aria-label=\"Facebook\" (click)=\"$event.preventDefault()\">\n            <i class=\"bi bi-facebook fs-5\"></i>\n          </a>\n        </div>\n      </div>\n\n      <div class=\"col-lg-2 col-md-6\">\n        <h6 class=\"text-uppercase fw-semibold mb-3 text-warning\">Explore</h6>\n        <ul class=\"list-unstyled small d-flex flex-column gap-2\">\n          <li><a routerLink=\"/\" class=\"footer-link\">Home</a></li>\n          <li><a routerLink=\"/products\" class=\"footer-link\">Products</a></li>\n          <li><a routerLink=\"/about\" class=\"footer-link\">About Us</a></li>\n        </ul>\n      </div>\n\n      <div class=\"col-lg-3 col-md-6\">\n        <h6 class=\"text-uppercase fw-semibold mb-3 text-warning\">Customer Care</h6>\n        <ul class=\"list-unstyled small text-secondary d-flex flex-column gap-2\">\n          <li><i class=\"bi bi-truck me-2 text-light\"></i>Free Shipping Over $50</li>\n          <li><i class=\"bi bi-arrow-repeat me-2 text-light\"></i>30-Day Hassle-Free Returns</li>\n          <li><i class=\"bi bi-envelope me-2 text-light\"></i>support&#64;shopsphere.example</li>\n          <li><i class=\"bi bi-geo-alt me-2 text-light\"></i>120 Market Street, Suite 400</li>\n        </ul>\n      </div>\n\n      <div class=\"col-lg-3 col-md-6\">\n        <h6 class=\"text-uppercase fw-semibold mb-3 text-warning\">Newsletter</h6>\n        <p class=\"text-secondary small\">Get updates on new arrivals and seasonal offers.</p>\n        <form class=\"input-group input-group-sm\" (ngSubmit)=\"subscribe()\">\n          <input\n            type=\"email\"\n            class=\"form-control\"\n            placeholder=\"Your email address\"\n            name=\"newsletterEmail\"\n            [(ngModel)]=\"newsletterEmail\"\n            required\n          />\n          <button class=\"btn btn-warning fw-semibold\" type=\"submit\">Join</button>\n        </form>\n        @if (subscribed()) {\n          <p class=\"text-success small mt-2 mb-0\">\n            <i class=\"bi bi-check-circle-fill me-1\"></i>Thanks for subscribing!\n          </p>\n        }\n      </div>\n    </div>\n\n    <hr class=\"border-secondary my-4\" />\n\n    <div class=\"d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-secondary\">\n      <p class=\"mb-0\">&copy; {{ currentYear }} ShopSphere. All rights reserved.</p>\n      <p class=\"mb-0\">Built with Angular &amp; Bootstrap</p>\n    </div>\n  </div>\n</footer>\n"],"file":"/chunk-4XKU34CQ.js"}

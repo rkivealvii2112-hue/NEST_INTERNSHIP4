@@ -1,0 +1,56 @@
+__vite_ssr_exportName__("Footer", () => { try { return Footer } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+// src/app/footer/footer.ts
+
+
+
+var Footer = class _Footer {
+  currentYear = (/* @__PURE__ */ new Date()).getFullYear();
+  static \u0275fac = function Footer_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Footer)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_2__.\u0275\u0275defineComponent({ type: _Footer, selectors: [["app-footer"]], decls: 21, vars: 1, consts: [[1, "bg-light", "border-top", "py-4", "mt-auto"], [1, "container"], [1, "row", "gy-3", "align-items-center"], [1, "col-md-6"], [1, "fw-semibold", "mb-1"], [1, "text-muted", "small", "mb-0"], [1, "col-md-6", "text-md-end"], [1, "list-inline", "mb-1", "small"], [1, "list-inline-item"], ["routerLink", "/", 1, "text-dark"], ["routerLink", "/products", 1, "text-dark"], ["routerLink", "/about", 1, "text-dark"]], template: function Footer_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_2__.\u0275\u0275elementStart(0, "footer", 0)(1, "div", 1)(2, "div", 2)(3, "div", 3)(4, "p", 4);
+      __vite_ssr_import_2__.\u0275\u0275text(5, "ShopSphere");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(6, "p", 5);
+      __vite_ssr_import_2__.\u0275\u0275text(7, " Simple everyday products across apparel, jewelry, and electronics. ");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(8, "div", 6)(9, "ul", 7)(10, "li", 8)(11, "a", 9);
+      __vite_ssr_import_2__.\u0275\u0275text(12, "Home");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(13, "li", 8)(14, "a", 10);
+      __vite_ssr_import_2__.\u0275\u0275text(15, "Products");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd()();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(16, "li", 8)(17, "a", 11);
+      __vite_ssr_import_2__.\u0275\u0275text(18, "About Us");
+      __vite_ssr_import_2__.\u0275\u0275elementEnd()()();
+      __vite_ssr_import_2__.\u0275\u0275elementStart(19, "p", 5);
+      __vite_ssr_import_2__.\u0275\u0275text(20);
+      __vite_ssr_import_2__.\u0275\u0275elementEnd()()()()();
+    };
+    if (rf & 2) {
+      __vite_ssr_import_2__.\u0275\u0275advance(20);
+      __vite_ssr_import_2__.\u0275\u0275textInterpolate1("\xA9 ", ctx.currentYear, " ShopSphere. All rights reserved.");
+    }
+  }, dependencies: [__vite_ssr_import_1__.RouterLink], encapsulation: 2 });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_2__.\u0275setClassMetadata(Footer, [{
+    type: __vite_ssr_import_0__.Component,
+    args: [{ imports: [__vite_ssr_import_1__.RouterLink], selector: "app-footer", template: '<footer class="bg-light border-top py-4 mt-auto">\n  <div class="container">\n    <div class="row gy-3 align-items-center">\n      <div class="col-md-6">\n        <p class="fw-semibold mb-1">ShopSphere</p>\n        <p class="text-muted small mb-0">\n          Simple everyday products across apparel, jewelry, and electronics.\n        </p>\n      </div>\n      <div class="col-md-6 text-md-end">\n        <ul class="list-inline mb-1 small">\n          <li class="list-inline-item"><a routerLink="/" class="text-dark">Home</a></li>\n          <li class="list-inline-item"><a routerLink="/products" class="text-dark">Products</a></li>\n          <li class="list-inline-item"><a routerLink="/about" class="text-dark">About Us</a></li>\n        </ul>\n        <p class="text-muted small mb-0">&copy; {{ currentYear }} ShopSphere. All rights reserved.</p>\n      </div>\n    </div>\n  </div>\n</footer>\n', styles: ["/* src/app/footer/footer.css */\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_2__.\u0275setClassDebugInfo(Footer, { className: "Footer", filePath: "src/app/footer/footer.ts", lineNumber: 10 });
+})();
+
+
+//# debugId=01a70f48-4dd5-5cde-a491-edea016b5d7c
+//# sourceMappingURL=chunk-W4BY2BAY.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXk0L2Vjb21tZXJjZS9jaHVuay1XNEJZMkJBWS5qcyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4Il0sW10sWyI3IiwiOCJdLHt9LCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL3JvdXRlci9mZXNtMjAyMi9yb3V0ZXIubWpzIl0=
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;AACA;;;;;;AAQM,IAAO,SAAP,MAAO,QAAM;EACR,eAAc,oBAAI,KAAI,GAAG,YAAW;;qCADlC,SAAM;EAAA;+FAAN,SAAM;AAAA;ACTnB,qEAAiD,aACxB,aACoB,aACjB;AACQ;AAAU;AACtC;AACE;AACF,qDAAI;AAEN,kEAAkC,YACG,aACJ;AAAoC;AAAI,qDAAI;AACzE,kEAA6B;AAA4C;AAAQ,qDAAI;AACrF,kEAA6B;AAAyC;AAAQ,qDAAI,EAAK;AAEzF;AAAiC;AAAyD,qDAAI,EAC1F,EACF,EACF;;;AAHiC;AAAA;;oBDX7B,gCAAU;;;kGAKT,QAAM;UANlB;sBACU,CAAC,gCAAU,GAAC,UACX,cAAY;;;;mGAIX,QAAM;AAAA","names":[],"ignoreList":[],"sources":["src/app/footer/footer.ts","src/app/footer/footer.html"],"sourcesContent":["import { Component } from '@angular/core';\nimport { RouterLink } from '@angular/router';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-footer',\n  styleUrl: './footer.css',\n  templateUrl: './footer.html',\n})\nexport class Footer {\n  readonly currentYear = new Date().getFullYear();\n}\n","<footer class=\"bg-light border-top py-4 mt-auto\">\n  <div class=\"container\">\n    <div class=\"row gy-3 align-items-center\">\n      <div class=\"col-md-6\">\n        <p class=\"fw-semibold mb-1\">ShopSphere</p>\n        <p class=\"text-muted small mb-0\">\n          Simple everyday products across apparel, jewelry, and electronics.\n        </p>\n      </div>\n      <div class=\"col-md-6 text-md-end\">\n        <ul class=\"list-inline mb-1 small\">\n          <li class=\"list-inline-item\"><a routerLink=\"/\" class=\"text-dark\">Home</a></li>\n          <li class=\"list-inline-item\"><a routerLink=\"/products\" class=\"text-dark\">Products</a></li>\n          <li class=\"list-inline-item\"><a routerLink=\"/about\" class=\"text-dark\">About Us</a></li>\n        </ul>\n        <p class=\"text-muted small mb-0\">&copy; {{ currentYear }} ShopSphere. All rights reserved.</p>\n      </div>\n    </div>\n  </div>\n</footer>\n"],"file":"/chunk-W4BY2BAY.js"}

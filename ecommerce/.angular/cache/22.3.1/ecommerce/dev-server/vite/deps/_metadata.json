@@ -1,0 +1,82 @@
+{
+  "hash": "07b26de4",
+  "configHash": "793e9936",
+  "lockfileHash": "6de5d6dc",
+  "browserHash": "a57a0252",
+  "optimized": {
+    "@angular/common/http": {
+      "src": "../../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "d15eb179",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "4db0cc76",
+      "needsInterop": false
+    },
+    "@angular/core/rxjs-interop": {
+      "src": "../../../../../../../node_modules/@angular/core/fesm2022/rxjs-interop.mjs",
+      "file": "@angular_core_rxjs-interop.js",
+      "fileHash": "cea3025b",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "3a7f6a33",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "7e73f430",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "4b558d93",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "_platform_location-chunk-DrNggNag": {
+      "file": "_platform_location-chunk-DrNggNag.js",
+      "isDynamicEntry": false
+    },
+    "_resource-chunk-DHtjLh45": {
+      "file": "_resource-chunk-DHtjLh45.js",
+      "isDynamicEntry": false
+    },
+    "common-CaPYwI8h": {
+      "file": "common-CaPYwI8h.js",
+      "isDynamicEntry": false
+    },
+    "core-CYNSTxbL": {
+      "file": "core-CYNSTxbL.js",
+      "isDynamicEntry": false
+    },
+    "createObject-VxcagRu6": {
+      "file": "createObject-VxcagRu6.js",
+      "isDynamicEntry": false
+    },
+    "http-BLuQxJ-j": {
+      "file": "http-BLuQxJ-j.js",
+      "isDynamicEntry": false
+    },
+    "innerFrom-BAwMbAOL": {
+      "file": "innerFrom-BAwMbAOL.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-ptDOKquY": {
+      "file": "platform-browser-ptDOKquY.js",
+      "isDynamicEntry": false
+    },
+    "takeUntil-BtS6-p6I": {
+      "file": "takeUntil-BtS6-p6I.js",
+      "isDynamicEntry": false
+    }
+  }
+}

@@ -1,0 +1,4 @@
+.detail-image {
+  max-height: 380px;
+  object-fit: contain;
+}

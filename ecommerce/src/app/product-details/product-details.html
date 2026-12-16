@@ -1,0 +1,31 @@
+<div class="container my-5">
+  <a routerLink="/products" class="btn btn-outline-dark btn-sm mb-4">Back to Products</a>
+
+  @if (loading()) {
+    <p class="text-muted">Loading product details...</p>
+  } @else if (error()) {
+    <div class="alert alert-light border" role="alert">
+      {{ error() }}
+    </div>
+  } @else if (product(); as item) {
+    <div class="row g-4 align-items-start">
+      <div class="col-md-5">
+        <div class="card bg-white p-4 text-center">
+          <img [src]="item.image" [alt]="item.title" class="detail-image img-fluid mx-auto" />
+        </div>
+      </div>
+
+      <div class="col-md-7">
+        <p class="text-muted text-uppercase small mb-1">{{ item.category }}</p>
+        <h1 class="h3 mb-3">{{ item.title }}</h1>
+        <p class="fs-4 fw-bold mb-3">${{ item.price }}</p>
+        @if (item.rating) {
+          <p class="small text-muted mb-3">
+            Rating: {{ item.rating.rate }} / 5 ({{ item.rating.count }} reviews)
+          </p>
+        }
+        <p class="text-muted mb-0">{{ item.description }}</p>
+      </div>
+    </div>
+  }
+</div>
